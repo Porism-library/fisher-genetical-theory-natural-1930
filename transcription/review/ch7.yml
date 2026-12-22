@@ -1,0 +1,17 @@
+entry: ch7
+decisions:
+  - pdf_page: 166
+    where: "Introduction, second paragraph ('as has been mentioned on page 54')"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "ch3 is transcribed, so the page reference is now a live xref with the printed words 'page 54' as its text, pointing to ch3-section-dominance-wild-genes, whose closing paragraph (pp. 53-54) is the passage cited (Bateson, Robson, mimetic patterns of butterflies). That paragraph has no xml:id of its own and ch3 is outside this job, so the xref targets the section, as ch5 does for 'p. 102'."
+  - pdf_page: 176
+    where: "Plate I image description ('a black band on the abdomen', 'a band of yellow spots')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "'band' is in the transcriber's own description of the coloured plate (PDF 181), not text printed in the book, and it describes the wasp's and butterfly's markings correctly; 'hand' would make no sense. The plate leaf text on PDF 178 was also checked against the zoomed scan and agrees."
+summary: "One real finding: the page reference into the transcribed Chapter III is now a live xref. The 'band' check finding is a false alarm. It comes from the transcriber's own description of a plate, not from OCR."
