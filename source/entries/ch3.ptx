@@ -2,7 +2,1043 @@
 <!-- Original: III. The evolution of dominance -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The evolution of dominance</title>
-    <p>
-        Not yet transcribed (printed pages 48-69).
-    </p>
+
+    <!-- page 48 (PDF 68) -->
+    <introduction>
+        <!-- Original: the chapter's summary list of its section titles, in small type -->
+        <p>
+            The dominance of wild genes.
+            Modification of the effects of Mendelian factors.
+            Modification of the heterozygote.
+            Special applications of the theory.
+            The process of modification.
+            Inferences from the theory of the evolution of dominance.
+            Summary.
+        </p>
+
+        <!-- Original: one epigraph, set in italic, the author's name in small capitals. -->
+        <blockquote>
+            <p>
+                <em>The very object of hypothesis is to inquire whether a real cause has not had
+                a wider operation than there is any direct evidence for.</em>
+            </p>
+            <attribution>Robertson Smith.</attribution>
+        </blockquote>
+    </introduction>
+
+    <!-- Original: unnumbered section, page 48 -->
+    <section xml:id="ch3-section-dominance-wild-genes">
+        <title>The dominance of wild genes</title>
+
+        <p>
+            It has been seen in Chapter I<!-- XREF: ch1 --> that it is scarcely possible, in the light
+            of the particulate nature of inheritance, to ascribe to mutations any
+            importance in determining the direction of evolutionary change;
+            their importance in evolution lies in playing the very different role
+            of maintaining the stock of genetic variance at a certain level, which
+            level in its turn is a factor in determining the speed, though not the
+            direction, of evolutionary progress. Before attempting to consider in
+            detail the relations between the amount of the stock of genetic
+            variability in a species, the rates of mutation, and the size of the
+            population, as will be done in Chapter IV<!-- XREF: ch4 -->, it is necessary to examine,
+            as far as the present state of the evidence allows, into the character
+            of the genetic changes known as mutations.
+        </p>
+
+        <p>
+            It will certainly be felt by some, especially by those to whom the
+            relevant evidence is still to a large extent unfamiliar, that at the
+            present time it is altogether premature to put forward, as a basis for
+            further argument, a theory of the evolution of dominance; seeing that,
+            until quite recently, dominance was accepted by geneticists as an
+            unexplained fact which, in our ignorance of its causes, could be
+            dismissed as without theoretical importance. Nevertheless, it would
+            scarcely have been defensible to develop a theory of the role of
+            mutations in evolution, without regard to the cases of mutations
+            actually observed. A study of these changes reveals a body of
+            evidence, concordant so far as it goes, though far less complete than
+            it will doubtless soon become, now that attention has been drawn to
+            <!-- "to": the letters are worn on the page (PDF 68); the reading is not in doubt. -->
+            the subject; it will scarcely be thought wrong, therefore, to put
+            before the reader both the salient points of the evidence, and my
+            inferences from them. The statement of the evidence is entirely
+            provisional, and will, I hope, before long be largely superseded by
+            more direct and complete observation; whilst my theory will, I believe,
+            <!-- page 49 (PDF 69) -->
+            appear under examination to be at present sufficiently well
+            founded to serve as a guide to the direction of our further inquiries.
+            The validity of later Chapters will not be impugned, though their
+            relevance will be, if I am wrong in the inferences drawn in this
+            Chapter.
+        </p>
+
+        <p>
+            The term mutation has been applied to a number of different kinds
+            of intracellular events, having in common the production of heritable
+            novelties. Cases are known of the doubling of the entire chromosome
+            outfit, the doubling of single chromosomes, and of parts of chromosomes;
+            in other cases a part of a chromosome appears to be translocated
+            from its habitual site and attached to some other chromosome;
+            and these are all mutations in the wide and primitive meaning
+            of the term. Nevertheless, the evolutionary possibilities of these
+            kinds of change are evidently extremely limited compared to those
+            of the type of change to which the term gene-mutation is applied.
+            This consists in a change in a single hereditary particle, or gene, into
+            a gene of a new type, occupying the same locus in the germinal
+            structure. The grosser forms of mutation may indeed play a special
+            evolutionary role in supplying a mechanism of reproductive incompatibility,
+            which may be of importance when physiological isolation
+            is in question, but only in very special cases could they contribute
+            appreciably to the genetic diversity of an interbreeding population.
+        </p>
+
+        <p>
+            With respect to any pair of alternative or allelomorphic genes,
+            the one may be distinguished from the other in four different respects,
+            which, in order to examine their relationships, it is important to
+            keep conceptually distinct. We may distinguish (<em>a</em>) the rarer from
+            the more common, (<em>b</em>) the less advantageous from the more advantageous,
+            (<em>c</em>) the mutant gene from the relatively primitive gene from
+            which it arose, and finally (<em>d</em>) the recessive gene from the dominant.
+            It is only when these four means of contrast are kept distinct that we
+            can appreciate the associations between them which arise from
+            different causes.
+        </p>
+
+        <p>
+            In connexion with the nature of adaptation it has been seen that
+            mutant genes will more often than not be disadvantageous, and that
+            this will be most conspicuously the case with the factors having a large
+            effect, and which consequently are more easily detected and studied.
+            Distinctions (<em>b</em>) and (<em>c</em>) are thus closely associated. Moreover, in a
+            freely mixing population, but not in an aggregate of genotypes kept
+            as separate breeds, the less advantageous genes will tend to become
+            <!-- page 50 (PDF 70) -->
+            the rarer, and if this tendency is checked at any point by occasional
+            mutations, such mutant and less advantageous genes will at the same
+            time generally be the rarer. Finally, if we suppose provisionally that
+            the mutant genes are dominant just as often as they are recessive,
+            <!-- "mutant", "selection": worn type on the page (PDF 70); the readings are not in doubt. -->
+            selection will be far more severe in eliminating the disadvantageous
+            dominants than in eliminating the disadvantageous recessives. This
+            may be seen most easily by considering cases of equal rarity of the
+            two types. If 1 gene in 100 represents a dominant defect, each
+            10,000 of the population will contain on the average 199 defectives,
+            exposed to unfavourable selection, whereas if 1 gene in 100 represents
+            a recessive defect, the defect will appear on the average in only 1 in
+            10,000. Consequently, the rare recessive is much sheltered from the
+            action of selection, and in such a population we might expect to find
+            many cases of rare recessive defects (<em>a</em>, <em>b</em>, <em>d</em>), and but few rare
+            dominant defects. The fact that the rare recessives exposed by
+            inbreeding prove themselves to be defective does not then demonstrate
+            that mutant defects are generally recessive. On the other hand,
+            if evolution had proceeded by steps comparable in size with the effects
+            of factors which it is convenient to study, one might expect to find
+            among the rare recessives a few primitive genes superseded in the
+            bulk of the population by more advantageous genes which had arisen
+            from them by mutation. Such cases appear to be entirely unknown;
+            we may interpret this as indicating either that the evolutionary steps
+            are not ordinarily so large as the effects of the factors which we can
+            study, or that the mutant gene is rarely or never completely dominant
+            to its predecessor. Since I believe both statements to be true,
+            it is not permissible to use this observation to prove either.
+        </p>
+
+        <p>
+            Among species of plants propagated, like sweet peas, in distinct
+            varieties, genetical analysis shows that the genes which on morphological
+            grounds must be regarded as mutants, are, in an immense
+            preponderance, recessives. In sweet peas complete recessiveness
+            seems to be the invariable rule, as judged from the fifteen or twenty
+            factors so far successfully elucidated. In the majority of such cases
+            the occurrence of the mutation has not itself been observed, but the
+            mutant gene is recognized as such by producing effects unknown
+            in the older varieties, or wild prototypes. This is very substantial
+            and extensive evidence of the tendency of mutant genes to be
+            recessive, for dominant mutants would be as eagerly seized upon
+            and perpetuated as novelties, and would be more quickly detected
+            <!-- page 51 (PDF 71) -->
+            than are recessives. The greater ease of detection is especially to be
+            emphasized in the case of Man, where the recognition of a rare defect
+            as due to a single Mendelian factor depends upon genealogical
+            evidence; for the simplest pedigree, such as is almost always available,
+            will reveal the character of a dominant defect, while the collation
+            <!-- The ends of the first five lines of p. 51 (PDF 71) are partly obscured on the scan  -->
+            <!-- ("especi?lly", "rare ?efect", "geneal? ?ical", "a? ?ost always a??ail-", "colla-"); -->
+            <!-- the words are not in doubt.                                                         -->
+            of the statistical evidence of extensive pedigree collections is
+            usually necessary to demonstrate the Mendelian character of a
+            simple recessive. For example, the Mendelian character even of
+            albinism in Man has been disputed. In consequence of this difficulty
+            it is probable that more dominant defects are known in Man than
+            recessives, although there can be no doubt that the great bulk of
+            human defects, physical and mental, are, as in other animals, recessive.
+            This view is confirmed by the fact that sex-linked mutants, which
+            <em>a priori</em> in an organism with 24 pairs of chromosomes should be
+            a small minority, are prominent in the list of human defects; here
+            the recessives are nearly as easily detected as dominants, and all
+            known cases are recessive. Further, in the case of so-called dominant
+            defects in Man we only know that the heterozygote differs from the
+            normal; we cannot ordinarily know what is the appearance of the
+            homozygote mutant, or even if it is viable.
+        </p>
+
+        <p>
+            The imposing body of genetical researches devoted to the fruit-fly,
+            <em>Drosophila</em>, in this as in other genetical questions has supplied the
+            most decisive evidence. Something like 500 mutants have been
+            actually observed in cultures of this fly, and, setting aside the large
+            class of lethals, and all those which produce no visible effect, there
+            remain 221 cases in which we can classify the mutation as Recessive,
+            Intermediate, or, as it is usually called, Incompletely Dominant, or
+            finally completely Dominant. The table shows the distribution into
+            these three classes, respectively for the autosomal and the sex-linked
+            mutations.
+        </p>
+
+        <!-- Original: Table 1, with no caption beyond its label; the column heads are italic,  -->
+        <!-- each followed by a period; a leader dot follows each row label. PreTeXt numbers it  -->
+        <!-- in the chapter (3.1).                                                                -->
+        <table xml:id="ch3-table-1">
+            <title/>
+            <tabular>
+                <row header="yes" bottom="minor">
+                    <cell/>
+                    <cell halign="center"><em>Recessive.</em></cell>
+                    <cell halign="center"><em>Intermediate.</em></cell>
+                    <cell halign="center"><em>Completely Dominant.</em></cell>
+                    <cell halign="center"><em>Total.</em></cell>
+                </row>
+                <row><cell>Autosomal .</cell><cell halign="center">130</cell><cell halign="center">9</cell><cell halign="center">0</cell><cell halign="center">139</cell></row>
+                <row><cell>Sex-linked .</cell><cell halign="center">78</cell><cell halign="center">4</cell><cell halign="center">0</cell><cell halign="center">82</cell></row>
+            </tabular>
+        </table>
+
+        <p>
+            The classification has been compiled from the magnificent article
+            on <em>Drosophila</em> in <pubtitle>Bibliographica Genetica</pubtitle>. In several individual
+            instances my classification may be mistaken, either because the
+            observations are affected by some uncertainty, or because they are
+            not in every case explicitly stated. No one will doubt the extreme
+            <!-- page 52 (PDF 72) -->
+            thoroughness with which the genetics of this fly has been investigated;
+            it is, however, perhaps worth mentioning that whereas recessives
+            are so common that the loss of one without investigation would seem
+            no great tragedy, mutations which can be <sq>used as a dominant</sq>, that
+            is, the Intermediates, are of the greatest service to further research,
+            <!-- A mark lies across the starts of lines 3-6 of p. 52 (PDF 72): "so common", "great",  -->
+            <!-- "is, the" (the comma and "th" covered) and "and" are partly obscured; the reading of  -->
+            <!-- "that is, the Intermediates" is the only one the sense and the visible letters allow. -->
+            and are much valued. They are, moreover, exposed to detection
+            immediately upon their occurrence, whereas recessives are only
+            noticed when they appear as homozygotes. For both reasons the
+            proportion of recessives, high as it is, is likely to be an underestimate
+            of the actual frequency of occurrence.
+        </p>
+
+        <p>
+            Lethal factors, which have been excluded from the enumeration
+            set out above, provide independent though slightly equivocal confirmation
+            of the same conclusion. The majority of so-called dominants
+            are lethal in the homozygous condition, and must for this reason be
+            properly classed as Intermediate. It is more remarkable that recessive
+            lethals, which can produce no visible changes, were soon discovered
+            by their effect in disturbing the frequency ratios of other factors, and
+            especially of sex. It has since been demonstrated that both in normal
+            conditions, and when mutations are artificially stimulated by X-rays,
+            the recessive lethals are by far the most frequent class of mutation.
+            Something like two per cent. of untreated fruit-flies must be mutants
+            for some recessive lethal, and the frequency of mutations of this
+            class must be quite tenfold that of all visible mutations. Whereas,
+            among the latter, one in seventeen has been classed as intermediate
+            in respect of dominance, the proportion must be even lower
+            among lethals, unless indeed some of the obscure, though probably
+            large, class of mutants which are lethal when heterozygous, be counted
+            as dominant.
+        </p>
+
+        <p>
+            The pronounced tendency of the mutant gene to be recessive, to
+            the gene of wild type from which it arises, calls for explanation, and
+            there is fortunately an important group of observations available, to
+            show that in this connexion we should stress the prevalence in the
+            wild state of the dominant gene, rather than its relation of predecessor
+            to the mutant which arises from it. Numerous cases are now known
+            in which several different mutations have occurred to the same gene,
+            and each of the mutant types can replace each other, and the wild
+            type, in the same locus. In rodents, for example, several members of
+            the albino series of genes have been found, ranging in effect from
+            a slight dilution of pigmentation to its complete suppression. Using
+            <!-- page 53 (PDF 73) -->
+            a set of five such alternative genes in the cavy or guinea pig, Sewall
+            Wright has formed all of the fifteen possible combinations, five
+            homozygous and ten heterozygous, which a set of five allelomorphs
+            make possible. These he has examined in sufficient numbers to
+            determine the average, and normal variation in depth of pigment
+            both of the areas which range from black through sepia to white,
+            and those which range from red through yellow. The four heterozygous
+            forms containing the wild type gene are indistinguishable in
+            <!-- The right-hand ends of lines 1-8 of p. 53 (PDF 73) are displaced and partly broken -->
+            <!-- on the scan ("combin?ions", "nu??ers", "pi?ment", "?hite", "he??ro-", "?" for "in"); -->
+            <!-- the words are not in doubt.                                                          -->
+            depth of pigment from the homozygous wild type, from which all the
+            other four homozygotes differ considerably. The remaining six
+            heterozygous forms, which contain no gene of the wild type, all are
+            clearly intermediate in both colours between the two homozygotes
+            for the genes which they contain. This case, remarkable for the
+            thoroughness with which it has been examined, is by no means
+            exceptional. A number of similar series have been found in <em>Drosophila</em>,
+            and the rule that the wild type gene dominates all others, but
+            that these others show no mutual dominance, is stated as general by
+            Morgan, Bridges, and Sturtevant.
+        </p>
+
+        <p>
+            The exceptional position in respect to dominance of the genes of
+            the wild type among their allelomorphs is not owing to their
+            being the originals from which the others arose by mutation, for one
+            mutant allelomorph has been observed to arise from another, and
+            mutant genes to mutate back to the wild type. We are driven
+            therefore to see in dominance a characteristic proper, not to the predecessor
+            as opposed to the successor in a series of mutational changes,
+            but to the prevalent wild type as opposed to its unsuccessful competitors.
+            Moreover, unless we are to abandon altogether the evolutionary
+            conception of the modification of species by the occasional
+            substitution of one gene for the predecessor from which it arose, the
+            existence of the rule which gives genetical dominance to genes of the
+            prevalent wild type requires that the successful new gene should in
+            some way <em>become</em> dominant to its competitors, and if back mutations
+            occur, to its predecessor also. The means by which this can occur are
+            of special interest in the theory of Natural Selection, for they reveal
+            an effect of selection which has nothing to do with its well-understood
+            action in fitting a species to its place in nature. As has been indicated
+            in Chapter II<!-- XREF: ch2 -->, it is scarcely possible to imagine a problem more intricate,
+            or requiring so inconceivably detailed a knowledge of the
+            bionomic situation, as that of tracing the net gain in fitness of any
+            <!-- page 54 (PDF 74) -->
+            particular genetic change. Our knowledge in this respect, while
+            sufficient to enable us to appreciate the adaptive significance of the
+            differences in organization which distinguish whole orders or families,
+            is almost always inadequate to put a similar interpretation on specific
+            differences, and still more on intraspecific variation. This circumstance
+            which has been felt as a difficulty to the theory of Natural
+            Selection by writers such as Bateson (1894) and Robson (1927),
+            while admitting of notable exceptions, such as external colour, and
+            especially the mimetic patterns of butterflies, does yet give an added
+            interest to a case in which our quantitative information, while far
+            from exact, is yet substantial and approximate.
+            <!-- The first ten lines of p. 54 (PDF 74) are broken in places on the scan ("gen??ic",   -->
+            <!-- "?able", "i? organization", "almost-?lways", "differer?es", "Sele?ion", "wh??",       -->
+            <!-- "esp?ially", "?nterest"); the words are not in doubt. After "circumstance" the page   -->
+            <!-- is broken where a comma could stand; none is visible, and none is supplied.           -->
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 54 -->
+    <section xml:id="ch3-section-modification-effects">
+        <title>Modification of the effects of Mendelian factors</title>
+
+        <p>
+            The fashion of speaking of a given factor, or gene substitution, as
+            causing a given somatic change, which was prevalent among the
+            earlier geneticists, has largely given way to a realization that the
+            change, although genetically determined, may be influenced or
+            governed either by the environment in which the substitution is
+            examined, or by the other elements in the genetic composition. Cases
+            were fairly early noticed in which a factor, <m>B</m>, produced an effect
+            when a second factor, <m>A</m>, was represented by its recessive gene, but
+            not when the dominant gene was present. Factor <m>A</m> was then said
+            to be epistatic to factor <m>B</m>, or more recently <m>B</m> would be said to be
+            a specific modifier of <m>A</m>. There are other cases in which neither <m>A</m>
+            nor <m>B</m> produce any effect when the other is recessive, in which cases
+            we speak of the two factors as complementary; again neither may
+            produce any effect if the other is dominant, when we speak of the
+            two factors as duplicate. These are evidently only particular examples
+            of the more general fact that the visible effect of a gene substitution
+            depends both on the gene substitution itself and on the genetic
+            complex, or organism, in which this gene substitution is made. We
+            may perhaps find a form of words which reduces to a minimum the
+            discrepancy between the complexity of the actual relationships, and
+            the simplicity of those presupposed by ordinary grammatical forms,
+            by speaking of the observed somatic change as the reaction of the
+            organism to the gene substitution in question. We should then at
+            least avoid any impression of vagueness or contradiction if differently
+            constituted organisms should be found to react differently. It is,
+            once the matter is viewed thus, far from inconceivable that an
+            <!-- page 55 (PDF 75) -->
+            organism should evolve, if so required, in such a way as to modify its
+            reaction to any particular gene substitution.
+        </p>
+
+        <p>
+            There are several cases in which such modification has been
+            observed to occur in experimental stocks. It has been rather frequently
+            observed, when a new and sharply distinct mutant in <em>Drosophila</em>
+            has been put aside to breed in stock bottles for some generations,
+            that when it is required again for use, the mutant form appears
+            to be appreciably less distinct from the wild type than it had at first
+            seemed. The reality of this tendency to revert to the wild form, as
+            well as its cause, has been demonstrated in several cases by the
+            simple but crucial experiment of mating the modified mutants to
+            unrelated wild stock, and, from the hybrid, extracting the mutant
+            form by inbreeding. The mutant form so recovered is found to have
+            regained much of its original intensity; and thus shows that the
+            modification has not been due to any change in the mutant gene, but
+            to a change in the genetic complex of the organism with which it
+            reacts. This change is now open to a simple explanation. The flies
+            from which the stock was formed were variable in genetic qualities
+            which affected the violence of their reaction to the mutant gene. In
+            the competitive conditions of the stock bottle those hereditary units
+            which favoured a mild reaction produced flies less defective than
+            their competitors, and the selection of these modifying factors rapidly
+            modified the average intensity of the reaction to the mutant gene,
+            and consequently its average divergence in appearance from the
+            wild fly. A similar case of the partial recovery of a mutation in the
+            nasturtium, handicapped by partial sterility, has been observed by
+            Professor Weiss; and Mr. E. B. Ford informs me that the mutant types
+            found in the shrimp, <em>Gammarus chevreuxi</em>, have frequently made in
+            culture a noticeable improvement in viability. The effect of preserving
+            a mutation in a number of individuals breeding preferentially from
+            the least defective, is thus to modify the organism in such a way as
+            to mitigate the disadvantageous effects of the mutation. It is not
+            only the frequency of a gene, but the reaction of the organism to it,
+            which is at the mercy of Natural Selection. To understand the effect
+            of a gene on members of a given population, that is, the reaction of
+            such organisms to it, we must consider what part that gene has
+            played in their ancestry.
+        </p>
+
+        <p>
+            The great majority, if not all, of the mutations which we can hope
+            to observe in experimental culture must, unless these mutations can
+            <!-- page 56 (PDF 76) -->
+            be ascribed to our cultural methods, have occurred in the history of
+            the species in enormous numbers: many of the <em>Drosophila</em> mutations
+            have occurred repeatedly in culture, and, large as the numbers
+            observed have been, they are trifling compared to the total ancestry
+            of any individual wild fly. Our knowledge of the frequency of
+            individual mutations is at present slender; but it is sufficient to
+            establish that many mutations must occur with a frequency of 1 in
+            100,000, or 1 in 1,000,000; and, indeed, the probability of mutations
+            much rarer than this appearing in cultures is extremely small. We
+            have, of course, no direct knowledge of the mutation rates prevalent
+            in nature, but what has been discovered so far of the causes affecting
+            mutation rate gives no ground for supposing that they are lower than
+            in the laboratory. As to the extent of the ancestry of an individual
+            fly over which a given mutation has been liable to occur, we have
+            good grounds for assuming that it may often be longer than the
+            separate existence of specific types; for different species of <em>Drosophila</em>
+            have shown several mutations which can be identified by hybridization.
+            Beyond this, direct tests of identity fail us; but it is not an
+            unreasonable conjecture that such a mutation as albinism, which
+            appears in mammals of the most diverse orders, has been occurring
+            in the ancestry of the group from its earliest beginnings. On the
+            other hand, as will be seen below, we have reason for believing that,
+            with the evolution of new species, new mutations do sometimes
+            commence to occur, or at least to occur with appreciable frequency.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 56 -->
+    <section xml:id="ch3-section-modification-heterozygote">
+        <title>Modification of the heterozygote</title>
+
+        <p>
+            When an unfavourable mutation persists in occurring in every
+            generation once, let us say, in each million chromosomes, it will, of
+            course, be kept rare by selection; but it will, on the other hand,
+            affect many individuals who are potential ancestors of future generations,
+            in addition to those who are actually mutants. An important
+            consequence of its rarity is that both these classes will be heterozygotes
+            far more frequently than they will be homozygotes. If <m>p</m> is
+            the relative frequency in the population of mutant to wild-type genes,
+            the three classes of individuals, non-mutant, heterozygote and
+            homozygous mutant will appear in the ratio <m>1 : 2p : p^2</m>, so that even
+            if <m>p</m> were as large as one-thousandth, the heterozygotes would be
+            2,000 times as numerous as the mutant homozygotes. A consequence
+            of this is that, so long as the heterozygote differs from the wild type
+            <!-- page 57 (PDF 77) -->
+            appreciably in fitness to survive, the relative numbers of the three
+            classes will be determined, for a given mutation rate, by the selective
+            disadvantage of the heterozygote, and to no appreciable extent by
+            the selective disadvantage, or even complete lethality, of the mutant
+            homozygote.
+        </p>
+
+        <p>
+            For our present purpose we take as the relative fitness of the
+            heterozygote, denoted by <m>v</m>, the ratio which the average number of
+            offspring of this type bears to the average from non-mutant individuals.
+            Then it is easy to see that the fraction <m>p</m> will be diminished in
+            each generation by the quantity <m>p(1-v)</m> and, so long as <m>p</m> is small,
+            will be augmented by the quantity <m>k</m> representing the actual mutation
+            rate. An equilibrium will therefore be established between the
+            agencies of mutation and selection when
+            <md>
+                <mrow>p(1-v) = k.</mrow>
+            </md>
+            If, to take one extreme, <m>v</m> is a small fraction, then <m>p</m> is little greater
+            than <m>k</m>, little greater, for example, than 1 in 1,000,000, and at this
+            extreme the heterozygotes will occur 2,000,000 times as frequently
+            as the mutant homozygotes. If <m>v</m> is <m>\frac{1}{2}</m>, <m>p</m> will be twice <m>k</m>, and the
+            heterozygotes will still be a million times the more frequent. If on
+            the other hand the viability and general fitness of the heterozygoted
+            <!-- "heterozygoted": so printed (PDF 77, zoomed). -->
+            are so good that it is only at a 1 per cent. disadvantage, and <m>v = 0{\cdot}99</m>,
+            the heterozygotes will still be 20,000 times the more frequent.
+        </p>
+
+        <p>
+            These very high ratios justify the conclusion that if the heterozygote
+            is at any appreciable disadvantage compared to the wild type, it will
+            be so enormously more frequent than the homozygote that any
+            selection of modifiers which is in progress will be determined by the
+            reaction of the heterozygote.
+        </p>
+
+        <p>
+            Two other circumstances serve to increase the disproportion of the
+            selective effects. In the first place, the efficacy of the selection in
+            modifying the characteristics of the species depends not only upon
+            the frequency of the individuals selected, but upon their chance of
+            leaving a remote posterity. In fact we need to evaluate not the
+            relative numbers of the two types in any one generation, but the
+            proportions they represent of the total ancestry of a distant subsequent
+            generation. Evidently, if, as is to be anticipated, the viability
+            of the homozygous mutant is lower than that of the heterozygote,
+            the latter will count for more in future generations, and even if
+            the two types had equal viability, the heterozygote is still at an
+            <!-- page 58 (PDF 78) -->
+            advantage, for mated with wild type only half his offspring will be
+            heterozygous, while in a similar case all the offspring of the homozygote
+            will be equally handicapped.
+        </p>
+
+        <p>
+            This point becomes of importance with sex-linked factors, where the
+            mutant type males and the heterozygous females do not differ greatly
+            in frequency, but may differ greatly in viability, with the result that
+            the latter may occur much more frequently in the ancestry of the
+            existing wild population.
+        </p>
+
+        <p>
+            In the second place, on any biochemical view of the intracellular
+            activity of the genes, it is difficult not to admit the probability that
+            the heterozygote may be inherently more modifiable than are the
+            two homozygotes, especially in respect to the differences which
+            distinguish these last; for in modifying the effect of the homozygote
+            we must imagine the modifying gene to take part in some reaction
+            which accentuates or inhibits the effect in question, while in the
+            heterozygote the original ingredients are already present for all that
+            normally takes place in the two corresponding homozygotes. The
+            future examination of the instances cited below in which modification
+            appears to be demonstrable should make much clearer than it
+            now is how much weight should be given to this consideration.
+        </p>
+
+        <p>
+            The fraction of the ancestry of future generations, ascribable to
+            heterozygotes, though greatly exceeding that due to mutant homozygotes,
+            is still absolutely small. We may obtain the proportion
+            ascribable to a single heterozygote, compared to a non-mutant, by
+            equating it to half the proportion ascribable to its probable offspring:
+            thus if the proportions due to heterozygotes and non-mutants are as
+            <m>x : 1</m> we shall have
+            <md>
+                <mrow>x = \frac{1}{2}v\,(1+x),</mrow>
+            </md>
+            or
+            <md>
+                <mrow>x = \frac{v}{2-v};</mrow>
+            </md>
+            and, since the proportion of the population which is heterozygous is
+            <md>
+                <mrow>\frac{2k}{1-v},</mrow>
+            </md>
+            their proportionate contribution to remote future generations is
+            found to be
+            <md>
+                <mrow>\frac{2kv}{(1-v)\,(2-v)}.</mrow>
+            </md>
+            <!-- page 59 (PDF 79) -->
+            This quantity which, when the mutation rate (<m>k</m>) is 1 in 1,000,000,
+            rises to about 1 in 5,000 if <m>v</m> is 0·99, represents the rate of progress in
+            the modification of the heterozygote, compared to the rate of progress
+            which would be effected by selection of the same intensity, acting
+            upon a population entirely composed of heterozygotes. In the case
+            of homozygotes the progress made by the Natural Selection of
+            modifying factors has been shown to be far from negligible, even
+            over short periods of observation, and under the serious restriction
+            that the supply of modificatory variance is limited by the small
+            number of the original stock. In considering the modification due
+            to the selection of heterozygotes in nature, we may fairly assume that
+            these are at least as liable to genetic modification as are homozygous
+            mutants, and that a selection acting only on 1 in five or ten thousand
+            of the population will have no appreciable influence in reducing the
+            variance available.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 59 -->
+    <section xml:id="ch3-section-special-applications">
+        <title>Special applications of the theory</title>
+
+        <p>
+            An extremely interesting case showing the modification of the
+            heterozygote so far as to be indistinguishable from the non-mutant,
+            that is of the acquisition of complete dominance by the wild type gene,
+            has been brought to my notice by Mr. J. B. Hutchinson from the
+            work of Dr. C. S. Harland on the genetics of the cotton plant. The
+            several species of new-world cottons can be freely intercrossed and
+            yield fertile offspring. One of these, the Sea Island cotton, has
+            repeatedly produced a mutant form known as Crinkled Dwarf, which
+            in that species is completely recessive. It appears to be identical with
+            a similar mutant known as Wrinkled Leaf, appearing in some nearly
+            related forms grown in Egypt, but so far as is known none of the other
+            American species throw this mutant. In the course of Dr. Harland's
+            experiments the Crinkled Dwarf mutation of Sea Island was crossed
+            with two other new-world species, Upland and Peruvian. The outstanding
+            results of the cross were the same in both cases. The
+            heterozygote was found to be slightly affected by the mutant
+            character, thus indicating, even at this stage, some incompleteness of
+            dominance. The most remarkable effects, however, were produced
+            in the second generation, derived from the heterozygote by self-fertilization.
+            In this we should expect a quarter of the offspring to
+            be Crinkled Dwarf, a half to be heterozygote, and a quarter to be
+            non-mutant. The homozygous forms appeared as expected, but were
+            <!-- page 60 (PDF 80) -->
+            connected by a practically continuous series of intermediate types.
+            The heterozygotes in fact showed dominance of all grades. It is
+            evident that the Sea Island cotton differed from the other new-world
+            species in a number of modifying factors affecting the development
+            and appearance of the heterozygote, the combined effect of which
+            in the Sea Island species is to render the heterozygote normal in
+            appearance. In this case the complete modification in the reaction
+            of the organism to the mutant gene must have been brought about
+            since the separation of this species from its new-world congeners;
+            the whole process of evolution from the first appearance of the
+            mutation, at least with appreciable frequency, must therefore have
+            been comparatively rapid. When the mutation rate has been determined
+            this case should afford a useful guide to the extent of the
+            analogous events which we should expect to have taken place in
+            other species.
+        </p>
+
+        <p>
+            A group of facts of very particular interest in this connexion is
+            presented by domestic poultry. Crosses between the different breeds
+            show that a number of the distinctive breed characteristics are due
+            to simple Mendelian factors. In a number of cases, however, it is the
+            fancy breed character, and not the character of the wild <em>Gallus
+            bankiva</em>, which is found to be dominant. There must be a dozen or
+            more factors of this kind; three are known which affect the conformation
+            of the comb; one produces a crest; there is a dominant white
+            which inhibits pigment formation in the plumage; and others
+            influencing the colour or pattern of the feathers, or the colour of the
+            shanks. Domestic poultry show also mutants of the kinds familiar in
+            other organisms, recessives and lethal <sq>dominants</sq>, but they are
+            peculiar in this surprising group of factors which are non-lethal and
+            dominant to the wild type. It is noteworthy that none of these
+            factors originated in a recorded mutant and that their effects, while
+            presumably they would be deleterious in the wild environment, are
+            not pathological in the sense of impairing the vitality of the birds as
+            domestic poultry. They are all, in fact, definite breed characteristics.
+            Other birds bred in captivity seem to have thrown mutants only of
+            the ordinary recessive kind, such as cinnamon canaries, or yellow
+            budgerigars; and for each of these reasons we should be led to seek
+            for an explanation of the peculiarity of the domestic fowl rather in
+            the conditions of its domestication than in the nature or environment
+            of the wild species. In the former there seems to be one very striking
+            <!-- page 61 (PDF 81) -->
+            circumstance which throws light on the dominant characters of the
+            domestic breed.
+        </p>
+
+        <p>
+            The wild jungle fowl is common in many parts of India, and it has
+            frequently been observed that the wild cocks mate, when opportunity
+            is afforded, with the hens of domestic flocks. If this is so down to the
+            present day, we may infer that it has been so since the earliest stages
+            of domestication, and indeed that it was the prevalent condition
+            throughout the period, probably a long one, when the fowl was only
+            kept by jungle tribes. I do not postulate that the cocks were not
+            kept; for they may have been valued for cock-fighting as early as the
+            hens for egg-production; moreover, some of the factors concerned are
+            sex-linked, and would only show dominance in the cock; but it is probable,
+            and indeed almost impossible to dispute, that for long ages the
+            domestic flocks were continually liable to be sired by wild birds. In the
+            case of most domestic animals and plants, recessive mutations, when
+            they appear, will immediately breed true, and man's curiosity and love
+            of novelty have thus repeatedly led him to perpetuate forms which, as
+            often as they appear in a state of nature, are eliminated by Natural
+            Selection. On crossing with the wild form such recessive characters
+            disappear and seem to be lost, and if such crossing is at all frequent,
+            the only mutations which could lead to constant breed characteristics
+            would be those that were not completely recessive. With these some
+            of the chicks would always show the breed characteristic, and a continued
+            selection or preservation of the valued types would retain their
+            character in the breed. Moreover, since these types are only to be
+            retained by selection, it is certain that selection would favour those
+            individuals in which the mutant characteristic reached the most
+            pronounced development. Man, in fact, whenever his broods consisted
+            half of heterozygotes and half of wild-type fowls, if he valued
+            the heterozygote characteristics, and therefore selected them rather
+            than the others, would also, necessarily, at the same time select those
+            heterozygotes in which the mutant gene was least recessive or most
+            dominant.
+        </p>
+
+        <p>
+            It will be noticed that on this view of the origin of some of the
+            breed characteristics of the domestic fowl, we have an explanation of
+            two distinct peculiarities which these characters exhibit; namely
+            both the high proportion of mutant characters which are not recessive
+            to the wild type; and of the high degree in which dominance is
+            developed, at least in certain breed crosses. It is important, too, in
+            <!-- page 62 (PDF 82) -->
+            this connexion, that other crosses are known in the case of several
+            of these factors, in which dominance appears to be incomplete.
+            A full and satisfactory examination of such cases would seem to be
+            possible only by introducing the mutant gene, and very little else,
+            into breeds in which this gene is unknown; for dominance can only
+            properly be examined if the two homozygotes and the heterozygote
+            have, in other respects, a similar genetic composition. It may be
+            mentioned that my inference concerning the modification of dominance
+            in mutant factors in the fowl, is open to the crucial test of introducing
+            one or more of these dominants into a genuinely wild strain
+            of jungle fowl. If my inference is correct, the mutant would then be
+            found to be clearly intermediate, and not either completely dominant
+            or completely recessive. Through the kindness of the Zoological
+            Society of London, and the generosity of Mr. Spedan Lewis, it has
+            been possible to start this experiment; the result cannot, of course,
+            be known for several years.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 62 -->
+    <section xml:id="ch3-section-process-modification">
+        <title>The process of modification</title>
+
+        <p>
+            The case of fowls confirms, so far as it goes, the other evidence available
+            as to the speed with which dominance may be modified; for in
+            this case, although the whole process has perhaps occupied no more
+            than a thousand generations, the effective selection is applied, not
+            to a population containing only one heterozygote in 10,000 or so,
+            but to broods half of which are heterozygotes; and moreover in
+            which <em>ex hypothesi</em> it is the heterozygotes rather than the wild type
+            that are chosen to continue the breed. Evolution under such human
+            selection should, therefore, take place many thousand times more
+            rapidly than the corresponding evolution of recessiveness in nature.
+        </p>
+
+        <p>
+            As to the speed of the latter process, the principal unknown
+            element for a mutation of given viability (<m>v</m>) and mutation rate (<m>k</m>)
+            is the quantity of modificatory variance available to influence the
+            heterozygote. This will presumably tend nearly to zero as <m>v</m> tends to
+            unity, but its relation to <m>v</m> for values differing considerably from unity
+            will be somewhat different according to the different views which we
+            may form as to the manner in which the modification is brought about.
+            In the case of homozygotes we must suppose that the modifying
+            factors, by intensifying the appropriate developmental reactions,
+            succeed, in effect, in remedying the situation which arises at that
+            stage at which defective development is initiated. This may also be
+            <!-- page 63 (PDF 83) -->
+            true of heterozygotes, and, if the greater part of the modificatory
+            variance available is of this sort, we should expect its magnitude,
+            <em>ceteris paribus</em>, to depend only upon <m>v</m>, and consequently that all
+            mutations would follow one another along the same path towards
+            normality at speeds proportional to their mutation rates, but otherwise
+            dependent only on the stage which they have at any moment
+            reached. Such a view is illustrated in <xref ref="ch3-figure-handicap" text="custom">Fig. 4</xref>.
+            <!-- Fig. 4 is printed inside this paragraph, after "along the same path towards"; -->
+            <!-- the figure follows the paragraph.                                              -->
+        </p>
+
+        <!-- Original: Fig. 4, page 63 (PDF 83). PreTeXt numbers it in the chapter (3.1). -->
+        <figure xml:id="ch3-figure-handicap">
+            <caption>The relation between the severity of the handicap imposed by a mutation,
+            and the time needed to repair the defect by the selection of modifiers, supposing the
+            variance of <m>v</m> to be proportional to <m>v\,(1-v)</m>.</caption>
+            <image source="ch3-figure-1" width="90%">
+                <description>
+                    <p>
+                        A line graph in a box. The horizontal axis, labelled <q>Time in arbitrary units</q>,
+                        is marked 5, 4, 3, 2, 1 and 0 from left to right. The vertical axis is on the
+                        right, labelled <q>Viability: wild type = 1·0</q>, and marked 0, 0·1, 0·2 and so
+                        on up to 1·0. A single curve starts at the left edge (time 5) at a viability of
+                        about 0·27, rises slowly through about 0·37 at time 3 and 0·45 at time 2, then
+                        more steeply through about 0·6 at time 1, and reaches 1·0 at time 0 in the top
+                        right-hand corner.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            On the other hand it does not seem, in the present state of knowledge,
+            improbable that the greater part of the variance may be due
+            to a cause special to heterozygotes; namely the varying extent to
+            which one or other of the homologous genes may be allowed to take
+            part in the nuclear reactions for which they are responsible. On this
+            view the amount of variance available would depend, not only on the
+            viability actually attained, but upon its original value; being, for
+            heterozygotes of the same viability, greater for mutations having the
+            larger effect. We should then obtain such a series of trajectories as is
+            illustrated in <xref ref="ch3-figure-trajectories" text="custom">Fig. 5</xref>.
+        </p>
+
+        <p>
+            In either case the final stages of approach to normality will be the
+            most rapid, and a mutation which makes a bad start may have made
+            but little progress by the time other mutations, which have occurred
+            no more frequently, have attained complete normality. We should
+            of course expect to find most cases at the stages where progress is
+            <!-- page 64 (PDF 84) -->
+            slowest, and a comparatively large accumulation in any stationary
+            condition. The relatively rare <sq>dominant</sq> mutants of <em>Drosophila</em>
+            may be regarded either as comparatively new mutations, or more
+            probably, as regards the greater number of them, as mutations in
+            which the heterozygote has been throughout its history so severely
+            handicapped, that little progress has been made. The greater number
+            of observed mutations are found, as would be expected, in the resting
+            stage of complete recessiveness, and in the case of the lethals, whose
+            condition should be absolutely stationary, the number accumulated
+            is enormous. With non-lethal mutants, after the heterozygote has
+            become, within a very minute difference in viability, equivalent to the
+            wild type, a process of modification of the homozygote may be
+            expected to commence; and this for the same level of viability, should,
+            on the view that the homozygote is not much less modifiable than the
+            heterozygote, be comparable in speed with the modification of the
+            latter. The second process would, apart from any difference of
+            modifiability, presumably be appreciably slower than the first, for
+            the homozygote may be expected to be initially much the more
+            heavily handicapped, though its viability may have been, incidentally,
+            considerably improved during the process of modification of the
+            heterozygote. Nevertheless, we must be prepared to admit that innumerable
+            mutations may have occurred in the past, of which even
+            the homozygote has become to all appearances normal, and which
+            <!-- page 65 (PDF 85) -->
+            consequently leave no trace for genetic research to reveal. There
+            appears to be no reason, however, why such factors should not function
+            in special cases in modifying the effects of rare mutants.
+            <!-- Fig. 5 is printed on p. 64 inside this paragraph, after "as mutations in"; -->
+            <!-- the figure follows the paragraph.                                           -->
+        </p>
+
+        <!-- Original: Fig. 5, page 64 (PDF 84). PreTeXt numbers it in the chapter (3.2). -->
+        <figure xml:id="ch3-figure-trajectories">
+            <caption>Trajectories of improvement of the heterozygote, on the supposition that the
+            modificatory variance depends also on the magnitude of the unmodified effect.</caption>
+            <image source="ch3-figure-2" width="85%">
+                <description>
+                    <p>
+                        A line graph in a box. The horizontal axis, labelled <q>Time in arbitrary units</q>,
+                        is marked 5, 4, 3, 2, 1 and 0 from left to right; the vertical axis on the right
+                        is marked 0, 0·1, 0·2 and so on up to 1·0. Four curves, each starting at a small
+                        open circle, all rise to meet at 1·0 at time 0 in the top right-hand corner. They
+                        start at viability 0·2 at about time 4·3, at 0·5 at about time 1·75, at 0·8 at about
+                        time 1·1, and at 0·9 at about time 1·0. The curve from 0·2 is the lowest and rises
+                        most steeply at the end; the curves from 0·8 and 0·9 are short and nearly straight.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            A case of interest in this connexion is presented by the two factors
+            <em>forked</em> and <em>semiforked</em> in <em>Drosophila melanogaster</em>. Forked is a sex-linked
+            recessive mutant, in which the bristles of the head, thorax, and
+            scutellum are shortened, twisted and heavier in appearance, than in
+            the wild fly. Since the factor is sex-linked, dominance can only
+            appear in the female, and ordinary females heterozygous for forked
+            have bristles indistinguishable from those of wild flies. In the course
+            of Dr. Lancefield's experiments with this factor in 1918, however,
+            the gene semiforked was discovered; this gene has no distinguishable
+            effect upon the homozygous forked females, or upon the forked males;
+            it produces, but rarely, a slight shortening of the bristles in normal
+            flies, but heterozygous females are modified by it into clear intermediates.
+            Semiforked thus acts as a modifier of dominance in forked,
+            having biochemical effects similar to those factors by the selection of
+            which, on the view here put forward, its dominance has been acquired.
+            It is, however, scarcely probable that semiforked is actually one of
+            these factors, for it is itself a recessive, as judged by its interaction
+            with heterozygous forked. It may, on the other hand, well be an old
+            mutation which has reached a stage in modification at which even
+            when homozygous it exerts scarcely any effect.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 65 -->
+    <section xml:id="ch3-section-inferences">
+        <title>Inferences from the theory of the evolution of dominance</title>
+
+        <p>
+            One inference that may fairly be drawn from the foregoing considerations
+            is that the widely observed fact that mutations are usually
+            recessive should not lead us to assume that this is true of mutations
+            of a beneficial or neutral character. On the contrary, we have reason
+            to believe that it is confined to a class of mutation which persistently
+            recurs, with a mutation rate not greatly less than one in a million,
+            and which has been eliminated with equal persistence by Natural
+            Selection for many thousands, or possibly millions of generations.
+            This class of mutation is, and will perhaps always be, of the greatest
+            value to the plant-breeder and the geneticist, for it supplies them with
+            their most prized variants, but we have no right on this account to
+            suppose that it has any special importance in evolution. With
+            mutations not of this class we have no reason to expect dominance in
+            either direction. <em>A priori</em> it would be reasonable to suppose that at
+            <!-- page 66 (PDF 86) -->
+            the first appearance of a mutation, the reaction of the heterozygote
+            would be controlled equally by the chemical activity of the two
+            homologous genes, and that this would generally, though not necessarily
+            in every individual case, lead to a heterozygote somatically
+            intermediate between the two homozygotes. We should of course not
+            expect all quantitative differences to be numerically equal, for these
+            depend upon our methods of measurement, and to take a simple
+            analogy, the removal of half the pigment from a black structure
+            might well be judged to produce less effect than the removal of the
+            remainder. To postulate equal functional importance of the two
+            homologous genes is therefore not to deny the possibility of all
+            appearance of dominance, but that a general intermediacy of character,
+            such as that to which attention has already been called in
+            heterozygotes between different mutants of the same gene, should be
+            the prevalent condition. The change brought about in a species by
+            the acquisition of a favourable mutation will thus generally take
+            place by two not very unequal steps taken successively in the same
+            direction. It is interesting that this situation bears some slight
+            resemblance to the successive mutations in the same direction,
+            imagined by Weismann.
+        </p>
+
+        <p>
+            The case of the evolution of dominance serves to illustrate two
+            features of Natural Selection which, in spite of the efforts of Darwin,
+            still constitute a difficulty to the understanding of the theory, when
+            the latter is illustrated by the active care of the human breeder in
+            selecting his stock. These are the absence of any intention by nature
+            to improve the race, and the fact that all modifications which tend
+            to increase representation in future generations, however indirectly
+            they may seem to act, and with whatever difficulty their action may
+            be recognized, are <em>ipso facto</em>, naturally selected. The acquirement of
+            dominance to harmful mutants cannot properly be said to improve
+            the species, for its consequence is that the harmful genes are concealed
+            and allowed to increase. There is some analogy here with
+            Darwin's theory of sexual selection in so far as this is applied to
+            characters of no use to the organism in relation to its environment
+            or to other organisms, and to qualities which do not assist the sexes
+            to discover and unite with one another, but only to qualities which
+            are preferred by the opposite sex. Even in such cases, however,
+            sexual selection does give a real advantage to one half of the species
+            in relation to one situation of their life-history, while in the selection
+            <!-- page 67 (PDF 87) -->
+            of dominance the genetic modification of the whole species results in
+            the structural modification of an incomparably smaller fraction. If
+            we adopt Darwin's analogy of a human or super-human breeder
+            scrutinizing every individual for the possibility of some direct or
+            indirect advantage, the case of the evolution of dominance shows
+            well how meticulous we must imagine such scrutiny to be.
+        </p>
+
+        <p>
+            We have seen in the previous chapter<!-- XREF: ch2 -->, in general terms, that the
+            difficulty of effecting any improvement in an organism depends on
+            the extent or degree to which it is adapted to its natural situation.
+            The difficulties which Natural Selection has to overcome are in this
+            sense of its own creating, for the more powerfully it acts the more
+            minute and intricate will be the alterations upon which further
+            improvements depend. The fact that organisms do not change
+            rapidly might in theory be interpreted as due either to the feebleness
+            of selection or to the intensity of adaptation, including the complexity
+            of the relations between the organism and its surroundings.
+            We have no direct measure of either value, and the point at issue
+            can only be expressed in concrete terms in relation to some definite
+            change, real or imaginary, in some particular organism. For this
+            purpose the recessive mutations seem to supply what is wanted, and
+            the reader who accepts the conclusions of this chapter will perceive
+            that any maladaptation of the same order of magnitude as these,
+            and equally capable of modification, would be remedied by Natural
+            Selection some ten or hundred thousand times more rapidly than
+            dominance has actually been acquired. To take a more real case, instead
+            of imagining that a whole species were suddenly changed so as
+            to be as ill-adapted to its conditions as our familiar mutants, if we
+            suppose that the organic or inorganic environment of the species were
+            to change suddenly, or that a colony of the species were to find itself
+            in surroundings to which it was equally ill-adapted, we have equal
+            reason to suppose that the evolution of adaptive characters would
+            proceed at the same rate. It might indeed be said that each mutation
+            is such an experiment in little.
+        </p>
+
+        <p>
+            With regard to the precision with which adaptation is in fact
+            effected we must be careful to remember that all of the heterozygotes
+            of the different recessive mutations, including, apparently, thousands
+            of recessive lethals, are genetically different. However indistinguishable
+            the end products may be, these are produced by different
+            developmental processes, even if the ultimate differences are only
+            <!-- page 68 (PDF 88) -->
+            intracellular reactions. The fact that they are much alike can only
+            be interpreted as showing that likeness of this degree is requisite,
+            even for such approximately normal adaptation as is required of
+            a rather rare heterozygote. If any appreciable diversity of form were
+            possible within the range of such approximately equal adaptation
+            we should surely find it among this multitude of heterozygotes.
+            Since any differences which may exist between them are certainly
+            extremely minute we have here a clear indication of the closeness
+            with which any tolerably successful individual must approach the
+            specific type, and an upper limit of the magnitude of the differences,
+            which have a reasonable chance of effecting improvement.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 68 -->
+    <section xml:id="ch3-section-summary">
+        <title>Summary</title>
+
+        <p>
+            Examination of the incidence of dominance in mutations observed
+            to occur, and of other genes which must be regarded as mutants,
+            shows that in the majority of cases the wild gene is dominant to the
+            mutant genes, while in a minority of cases dominance is incomplete.
+            Different mutations of the same wild genes show mutually on the
+            other hand a regular absence of dominance. If the substitution of
+            mutant for primitive genes has played any part in evolution these
+            observations require that the wild allelomorphs must <em>become</em> dominant
+            to their unsuccessful competitors.
+        </p>
+
+        <p>
+            The incidence of heterozygotes of each mutant among the ancestry
+            of the wild population is, if we may rely upon observed mutation
+            rates to be of the right order of magnitude, sufficient to account for
+            the evolution of dominance by the selection of modifying factors.
+            This process is extremely slow, since the proportion of the population
+            effectively exposed to selection is only about 1 in 10,000 or
+            100,000.
+        </p>
+
+        <p>
+            A case has been found in Cotton in which apparently complete
+            dominance has been acquired by the one of a group of nearly related
+            species, which shows the corresponding mutation; the anomalous
+            occurrence of dominance in domestic poultry may be interpreted as
+            due to the effects of human selection in flocks liable to be sired by
+            wild birds.
+        </p>
+
+        <p>
+            The theory of the evolution of dominance thus accounts for a considerable
+            body of facts which have received so far no alternative
+            explanation. If it is accepted it appears to throw considerable light
+            <!-- page 69 (PDF 89) -->
+            upon the nature of mutations, and on the intensity of adaptation;
+            in particular the closeness of the convergence of very numerous
+            heterozygous genotypes indicates somewhat forcibly that adaptive
+            significance, sufficient to govern evolutionary change, is to be found
+            in differences of much less than specific value.
+        </p>
+    </section>
 </chapter>

@@ -1,0 +1,10 @@
+entry: ch3
+decisions:
+  - pdf_page: 83
+    where: "printed p. 63, last paragraph: \"a mutation which makes a bad start\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: the page clearly prints \"bad start\" (b with ascender, not h), which is also the sense; the transcription matches."
+summary: "The only finding (the checks' suspicion that \"bad\" on p. 63 was OCR damage for \"had\") is rejected: the scan prints \"bad start\". The claude reviewer reported no findings; the transcription is unchanged."
