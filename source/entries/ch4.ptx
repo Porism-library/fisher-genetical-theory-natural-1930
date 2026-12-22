@@ -2,7 +2,1459 @@
 <!-- Original: IV. Variation as determined by mutation and selection -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Variation as determined by mutation and selection</title>
-    <p>
-        Not yet transcribed (printed pages 70-96).
-    </p>
+
+    <!-- page 70 (PDF 90) -->
+    <introduction>
+        <!-- Original: the chapter's summary list of its section titles, in small type. It -->
+        <!-- continues with the section titles of Chapter V, as printed.                   -->
+        <p>
+            The measurement of gene frequency.
+            The chance of survival of an individual gene; relation to Poisson series.
+            Low mutation rates of beneficial mutations.
+            Single origins not improbable.
+            Distribution of gene ratios in factors contributing to the variance.
+            Slight effects of random survival.
+            The number of the factors contributing to the variance.
+            Chapter V<!-- XREF: ch5 -->.
+            The observed connexion between variability and abundance.
+            Stable gene ratios.
+            Equilibrium involving two factors.
+            Simple metrical characters.
+            Meristic characters.
+            Biometrical effects of recent selection.
+            Summary.
+        </p>
+
+        <!-- Original: one epigraph, two lines of verse set in italic, the author's name in -->
+        <!-- small capitals.                                                                 -->
+        <blockquote>
+            <p>
+                <em>There was a first occurrence, once for all,</em>
+            </p>
+            <p>
+                <em>Of everything that had not yet occurred.</em>
+            </p>
+            <attribution>Sophocles.</attribution>
+        </blockquote>
+    </introduction>
+
+    <!-- Original: unnumbered section, page 70 -->
+    <section xml:id="ch4-section-gene-frequency">
+        <title>The measurement of gene frequency</title>
+
+        <p>
+            In Chapter II<!-- XREF: ch2 --> considerable emphasis was laid on the fact that the
+            heritable variance displayed by any interbreeding group of organisms
+            has no inherent tendency to diminish by interbreeding, provided
+            that the variance is due to differences between particulate genes,
+            which segregate intact from all the genetic combinations into which
+            they may enter. In such a system any changes in variability which
+            may be in progress must be ascribed to changes in frequency, including
+            origination and extinction, of the different kinds of genes.
+            In the present chapter we have to inquire into the causes which
+            determine the degree of variability manifested, or in other words,
+            into the level of variability at which the origination and extinction
+            of genes are equally frequent.
+        </p>
+
+        <p>
+            It will be sufficient to treat in detail the case of dimorphic factors,
+            that is of loci to occupy which there are only two kinds of genes
+            available. It seems probable that the cases in which there are three
+            or more different kinds of genes present are in most species in a small
+            minority, and contribute inappreciably to the variance. However
+            this may be, their explicit treatment would seem merely to complicate
+            the statement of the argument, and to elaborate the necessary notation,
+            without introducing any new principle. In considering dimorphic
+            factors we shall be concerned with the relative frequency of
+            only two kinds of genes, which we have represented in previous
+            chapters by the ratio <m>p : q</m>, and with the causes by which their
+            <!-- page 71 (PDF 91) -->
+            frequencies are modified. It is therefore of some importance to
+            adopt an appropriate scale on which such changes of the frequency
+            ratio may be numerically measured. It would of course be possible
+            to adopt a percentage scale for such measurement, to distinguish
+            factors according to the percentages of the loci available occupied
+            by the two types of genes. We should thus distinguish factors in
+            which each type of gene occupied 50 per cent. of the loci available,
+            from factors in which the more numerous type of gene occupied
+            60 or 90 or 99 per cent., and discuss with what frequency factors
+            might be expected to lie in the regions bounded by these values;
+            what proportions of the factors, that is to say, should be expected
+            to have their more numerous gene occupying between 50 and 60 per
+            cent. of the loci, what proportion between 60 and 70 per cent. and
+            so on. In cases where dominance has been developed we might ask
+            the same questions respecting the frequency not of the more frequent,
+            but of the dominant gene; and would thus distinguish cases in which
+            from 20 to 30 per cent. of the genes were dominants, from cases in
+            which the proportion lay between 70 and 80 per cent. For all purposes
+            of this kind, however, in view of the actual relationships to be discussed
+            it is more useful to use a scale on which the ratio between the
+            two frequencies increases in geometric progression. Starting from the
+            case in which the two frequencies are equal and each gene occupies
+            50 per cent. of the available loci, we should then regard the frequency
+            ratios 2 : 1, 4 : 1, 8 : 1, 16 : 1 and so on, as equal steps of increasing
+            frequency, although the corresponding percentages are 66·7, 80·0,
+            88·9, 94·1. Such a scale is symmetrical. If we step off in the opposite
+            direction we shall arrive at the frequency ratios 1 : 2, 1 : 4, 1 : 8,
+            1 : 16 with the complementary percentages. Mathematically the
+            scale we have chosen is equivalent to measuring the frequency ratio
+            by the variate
+            <md>
+                <mrow>z = \log\frac{p}{q} = \log p - \log q.</mrow>
+            </md>
+            If the logarithms are taken to the base 2, our steps will be each of
+            unit length, while if we use, as is mathematically more convenient,
+            natural or Naperian logarithms, the steps, while still being of equal
+            length, will be about 0·7 of a unit. The two practical advantages of
+            the use of the logarithmic scale for the frequency ratios of a dimorphic
+            factor are, firstly, that it enables an adequate distinction to be drawn
+            between the very high frequency ratios such as a thousand million to
+            <!-- page 72 (PDF 92) -->
+            one, which can occur in the genes of numerous species, and more
+            moderate frequency ratios such as 1,000 to 1 which are almost
+            indistinguishable from them on a percentage scale; and secondly,
+            that the effects of selection in modifying the gene frequencies are,
+            on the logarithmic scale, exhibited with the utmost simplicity,
+            namely by changes of position with velocities that are uniform and
+            proportional only to the intensity of selection.
+        </p>
+
+        <p>
+            For factors which are not sex-linked, each individual will contain
+            two genes like or unlike each other. If every individual in a species
+            is thus enumerated, and counted as two, the maximum attainable
+            frequency ratio will be effectively the ratio which twice the number
+            of individuals in the species bears to unity. The range of possible
+            frequency ratios on the logarithmic scale thus depends on the number
+            of individuals in the species, and it is easy to see that it is increased
+            by <m>2\log 10</m>, or 4·6, if the population in the species is increased tenfold.
+            For example, a species of 10,000,000,000 individuals will give a range
+            of values from about <m>-23{\cdot}7</m> to <m>+23{\cdot}7</m>. Of this range about 5 units
+            at either end represent cases in which the less frequent gene exists in
+            only about 100 or less distinct individuals, or to be more exact, since
+            1 individual can contain 2 such genes, in about 100 homologous loci.
+            In these regions it is clear that the rarer gene is, relatively speaking,
+            in some danger of extinction, and the absolute length of these regions
+            on our scale will not depend on the number of individuals in the species.
+            Between these two extreme regions lies a central region in which
+            both genes are comparatively numerous, at least in the sense that
+            neither of them will exist in less than 100 individuals. It is the length
+            of this central or safe region which depends on the magnitude of the
+            population of the species. For 10,000,000,000 it is about 37 units in
+            length, for 100,000,000 it has only about 28 units. The logarithmic
+            scale thus affords a simple demonstration of the important bearing
+            which population size has on the conservation of variance.
+        </p>
+
+        <p>
+            In the hypothetical enumeration of the genes of the population
+            considered in the last paragraph, no account was taken of the age
+            or reproductive value of the individuals enumerated. If account is
+            taken of these there is no limit to the magnitude of the frequency
+            ratio attainable in either direction, but the distinction between the
+            relative insecurity of the rarer gene in the extreme regions, and its
+            relative security in the central region, is still valid. This statement
+            is based on the circumstance that a gene which exists in a dozen
+            <!-- page 73 (PDF 93) -->
+            individuals who, in the sense of Chapter II<!-- XREF: ch2 --> have low reproductive
+            value, is in at least as much danger of extinction as one existing in a
+            single individual whose reproductive value is equivalent to that of the
+            twelve others put together. For mature forms the probability of survival
+            must be nearly equivalent. If, however, the reproductive value
+            we are considering is supplied entirely by immature or larval forms,
+            normally liable to great mortality, the chance of extinction for a
+            given amount of reproductive value may be considerably enhanced.
+            It is therefore convenient to exclude the immature forms altogether
+            from discussion, and to consider the results of enumeration in which
+            individuals are only counted when they attain to the beginning of
+            the reproductive stage of their life history. We shall count each
+            generation near the maximum of its reproductive value, and when its
+            numbers are least. The magnitude of the population of a species can
+            then be conceived, not by the analogy of a census enumeration, in
+            which individuals of all ages are counted, down to an arbitrary legal
+            minimum at birth, but as the number of individuals of each generation
+            who attain to the reproductive stage. In species having several
+            generations in the year, the numbers of which are also much affected
+            by the annual cycle, it is probable that the conclusions to be drawn
+            as to the effects of population size, will be most nearly applicable to
+            the normal annual minimum of numbers.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 73 -->
+    <section xml:id="ch4-section-survival-gene">
+        <title>The chance of survival of an individual gene</title>
+
+        <p>
+            An individual gene carried by an organism which is mature, but has
+            not reproduced, will reappear in the next generation in a certain
+            number 0, 1, 2, 3 etc. of individuals or homologous loci. With bisexual
+            organisms these must of course be separate individuals, but where
+            self-fertilization is possible the same gene may be received by the
+            same individual offspring in each of its two parental gametes, and if
+            such an individual survives to maturity our original gene will thus
+            be doubly represented. In general we shall be concerned with the
+            total number of representations, although it will be convenient to
+            speak as though these were always in different individuals. The
+            probabilities that of the offspring receiving the gene, 0, 1, 2 <ellipsis/>
+            attain maturity will be denoted by
+            <md>
+                <mrow>p_0, p_1, p_2, \dots\dots,</mrow>
+            </md>
+            where, since one of these contingencies must happen,
+            <md>
+                <mrow>p_0+p_1+p_2+ \dots\dots = 1</mrow>
+            </md>
+        </p>
+
+        <!-- page 74 (PDF 94) -->
+        <p>
+            In order to consider the chances in future generations we shall first
+            calculate the appropriate frequencies for the case in which our gene
+            is already represented in <m>r</m> individuals. In order to do this concisely
+            we consider the mathematical function
+            <md>
+                <mrow>f(x)=p_0+p_1x+p_2x^2+ \dots\dots</mrow>
+            </md>
+            This function evidently increases with <m>x</m> from <m>p_0</m>, when <m>x = 0</m>, to
+            unity when <m>x = 1</m>. Moreover, if the <m>r</m> individuals reproduce
+            independently, the chance of extinction in one generation will be <m>p_0^r</m>.
+            The chance of representation by only a single gene will be
+            <md>
+                <mrow>rp_0^{r-1}p_1,</mrow>
+            </md>
+            and in general the chance of leaving <m>s</m> genes will be the coefficient of
+            <m>x^s</m> in the expansion of
+            <md>
+                <mrow>(f(x))^r.</mrow>
+            </md>
+            Now, starting with a single gene, the chance of leaving <m>r</m> in the second
+            generation is <m>p_r</m>, and the chance that these leave <m>s</m> in the third
+            generation will be the coefficient of <m>x^s</m> in
+            <md>
+                <mrow>p_r(f(x))^r.</mrow>
+            </md>
+            It follows that the total chance of leaving <m>s</m> in the third generation,
+            irrespective of the number of representatives in the second generation,
+            will be the coefficient of <m>x^s</m> in
+            <md>
+                <mrow>p_0(f(x))^0+p_1(f(x))^1+p_2(f(x))^2+ \dots\dots,</mrow>
+            </md>
+            or, in fact, in
+            <md>
+                <mrow>f(f(x)).</mrow>
+            </md>
+            This new function, which is the same function of <m>f(x)</m> as <m>f(x)</m> is of <m>x</m>,
+            therefore takes the place of <m>f(x)</m> when we wish to consider the lapse,
+            not of one but of two generations, and it will be evident that for
+            three generations we have only to use <m>f\{f(f(x))\}</m>, and so on for as
+            many generations as required.
+        </p>
+
+        <p>
+            There are good grounds for supposing that if, as has been suggested,
+            enumeration is confined to the condition of early maturity the
+            function <m>f(x)</m> will always have, to a good approximation, the same
+            mathematical form. If we consider, for example, any organism capable
+            of giving rise to a considerable number of progeny, such as a
+            cross-pollinated cereal plant, it appears that each sexually mature
+            individual is the mother of a considerable number, let us say 40, mature
+            grains, and the father, on the average, of an equal number. Into each
+            <!-- page 75 (PDF 95) -->
+            of these grains any particular gene has an independent probability of
+            one half of entering. But since, of these grains only 2, on an average,
+            will be represented in next year's crop by mature plants the chance
+            of both entering into the grain and of surviving in it is only 1 in 80.
+            The probabilities therefore of the gene reappearing in the following
+            year in 0, 1, 2 <ellipsis/> individuals will be the coefficients of <m>x^0, x^1, x^2, \dots</m>
+            in the expansion
+            <md>
+                <mrow>\left(\frac{79}{80}+\frac{1}{80}x\right)^{80}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            These coefficients are already very close to the terms of the
+            Poisson series.
+            <md>
+                <mrow>e^{-1}\left\{1, 1, \frac{1}{2}, \frac{1}{6}, \frac{1}{24}, \dots\dots\right\},</mrow>
+            </md>
+            or
+            <md>
+                <mrow>e^{-1}\left(1, 1, \frac{1}{2!}, \frac{1}{3!}, \dots\dots\right),</mrow>
+            </md>
+            and would become identical with them if the arbitrary number 80
+            were increased indefinitely. The departure from the Poisson series
+            is in fact ascribable to artificial assumptions which for simplicity
+            have been allowed to enter into the calculation. We have arbitrarily
+            assumed that each plant produces the same number of grains,
+            whereas in reality this number will be variable. The number of pollen
+            grains also from each plant which enter into perfect seeds will vary,
+            and the effect of this variability will be to change the distribution
+            very slightly in the direction of the limiting Poisson distribution. In
+            fact it is probable that in so far as the binomial distribution obtained
+            above differs from the limiting form, it differs in the wrong direction,
+            for the variability in the number of grains on different plants seems
+            to be slightly greater than what is required in a perfect Poisson series.
+        </p>
+
+        <p>
+            The general character of the Poisson series which makes it appropriate
+            to our problem is that it arises when a great number of individuals
+            enjoy each a small independent chance of success; if the
+            number of individuals and the chance of each are such that on the
+            average <m>c</m> succeed, then the numbers actually succeeding in different
+            trials will be distributed according to the series
+            <md>
+                <mrow>e^{-c}\left(1, c, \frac{c^2}{2!}, \frac{c^3}{3!}, \dots\dots\right),</mrow>
+            </md>
+            and this may generally be regarded as a good approximation to the
+            chances of individual gametes produced by a single mature individual.
+        </p>
+
+        <!-- page 76 (PDF 96) -->
+        <p>
+            If the gene confers no selective advantage or disadvantage, <m>c</m> will
+            be equal to unity; the values of <m>p_0, p_1, p_2 \dots</m> will be given by the
+            Poisson series
+            <md>
+                <mrow>e^{-1}\left(1, 1, \frac{1}{2!}, \frac{1}{3!}, \dots\dots\right)</mrow>
+            </md>
+            and the function <m>f(x)</m> takes the form
+            <md>
+                <mrow>e^{-1}\left(1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+ \dots\dots\right),</mrow>
+            </md>
+            or
+            <md>
+                <mrow>f(x) = e^{x-1}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Table 2, with no caption beyond its label; the column heads are italic, -->
+        <!-- each followed by a period. "Number of Generations." and "Difference." span both   -->
+        <!-- header rows on the page. In the row for 127 the first entry is printed with a low -->
+        <!-- point, "0.9847", where every other entry has the raised point (PDF 96).            -->
+        <!-- PreTeXt numbers the table in the chapter.                                         -->
+        <table xml:id="ch4-table-2">
+            <title/>
+            <tabular>
+                <row header="yes">
+                    <cell/>
+                    <cell colspan="2" halign="center" bottom="minor"><em>Probability of Extinction.</em></cell>
+                    <cell/>
+                    <cell colspan="2" halign="center" bottom="minor"><em>Probability of Survival.</em></cell>
+                </row>
+                <row header="yes" bottom="minor">
+                    <cell halign="center"><em>Number of Generations.</em></cell>
+                    <cell halign="center"><em>No Advantage.</em></cell>
+                    <cell halign="center"><em>1 per cent. Advantage.</em></cell>
+                    <cell halign="center"><em>Difference.</em></cell>
+                    <cell halign="center"><em>No Advantage.</em></cell>
+                    <cell halign="center"><em>1 per cent. Advantage.</em></cell>
+                </row>
+                <row><cell halign="right">1</cell><cell halign="center">0·3679</cell><cell halign="center">0·3642</cell><cell halign="center">0·0037</cell><cell halign="center">0·6321</cell><cell halign="center">0·6358</cell></row>
+                <row><cell halign="right">3</cell><cell halign="center">0·6259</cell><cell halign="center">0·6197</cell><cell halign="center">0·0062</cell><cell halign="center">0·3741</cell><cell halign="center">0·3803</cell></row>
+                <row><cell halign="right">7</cell><cell halign="center">0·7905</cell><cell halign="center">0·7825</cell><cell halign="center">0·0080</cell><cell halign="center">0·2095</cell><cell halign="center">0·2175</cell></row>
+                <row><cell halign="right">15</cell><cell halign="center">0·8873</cell><cell halign="center">0·8783</cell><cell halign="center">0·0090</cell><cell halign="center">0·1127</cell><cell halign="center">0·1217</cell></row>
+                <row><cell halign="right">31</cell><cell halign="center">0·9411</cell><cell halign="center">0·9313</cell><cell halign="center">0·0098</cell><cell halign="center">0·0589</cell><cell halign="center">0·0687</cell></row>
+                <row><cell halign="right">63</cell><cell halign="center">0·9698</cell><cell halign="center">0·9591</cell><cell halign="center">0·0107</cell><cell halign="center">0·0302</cell><cell halign="center">0·0409</cell></row>
+                <row><cell halign="right">127</cell><cell halign="center">0·9847</cell><cell halign="center">0·9729</cell><cell halign="center">0·0118</cell><cell halign="center">0·0153</cell><cell halign="center">0·0271</cell></row>
+                <row><cell halign="right">Limit</cell><cell halign="center">1·0000</cell><cell halign="center">0·9803</cell><cell halign="center">0·0197</cell><cell halign="center">0·0000</cell><cell halign="center">0·0197</cell></row>
+            </tabular>
+        </table>
+
+        <p>
+            Moreover if the gene in question is increasing in frequency in each
+            generation in the ratio <m>c : 1</m>, we shall have similarly
+            <md>
+                <mrow>f(x) = e^{c(x-1)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Having obtained these forms for <m>f(x)</m> we may trace the survival,
+            multiplication or extinction of the descendants of single individual
+            genes, by a mere repetition of the process of substituting <m>f(x)</m> for <m>x</m>.
+            <xref ref="ch4-table-2" text="custom">Table 2</xref> shows in the first column the number of generations which
+            have elapsed from the starting-point, these numbers having been
+            chosen so as to follow the course of the changes over a large number of
+            generations, in a moderately compact table. These changes are most
+            rapid at first, so that we have chosen successive steps of 1, 2, 4, 8
+            generations and tabulated the conditions reached after the total
+            expiration of 1, 3, 7, 15, 31, 63 and 127 generations. The second
+            column shows the probability of extinction, at each stage, for genes
+            having no selective advantage or disadvantage. The numbers may
+            also be read, ignoring the decimal point, as the number of cases out of
+            <!-- page 77 (PDF 97) -->
+            10,000 in which the descendants of the original gene will have
+            become extinct. The proportion of extinctions in the early generations
+            is extremely high, nearly 3 in 8 are extinguished in the first
+            generation, and of the remaining 5, 2 have failed by the third generation.
+            In 15 generations nearly 8 out of 9 will have failed. As we
+            proceed extinctions become very much rarer, only 2·87 per cent.
+            are lost between the 31st and the 63rd generation, and only 1·49 per
+            cent. between the 63rd and the 127th when there are still 1·53 per
+            cent. surviving. The survivals may best be followed in the 5th
+            column, in which it will be seen that with the steps we have chosen,
+            the number of survivors tends increasingly closely to be halved at
+            each step; in fact when <m>n</m> is large the chance of survival for <m>n</m>
+            generations is very nearly <m>2/n</m>.
+        </p>
+
+        <p>
+            For comparison the corresponding figures have been tabulated in
+            adjacent columns for genes for which <m>c = 1{\cdot}01</m>, and which
+            consequently enjoy an advantage of 1 per cent.; the differences are
+            shown in the 4th column. It will be seen that the selective advantage
+            amounts ultimately, in the limit when <m>n</m> is increased indefinitely, to
+            survival in just less than 2 per cent. of the cases originally started,
+            and of this advantage very little is gained in the early stages where
+            extinction is rapid. Of 10,000 mutations enjoying a 1 per cent.
+            selective advantage, and which have already reached the stage of
+            existence in one sexually mature individual, 3,642 will fail to transmit
+            the advantageous gene to any descendant, whereas with no selective
+            advantage whatever, only 3,679 will so fail. Even after 31 generations
+            the number surviving out of 10,000 will be only 687 against an
+            expectation of 589 where no selective advantage is enjoyed. The fact
+            is, that a selective advantage of the order of 1 per cent., though
+            amply powerful enough to bring about its evolutionary consequences
+            with the utmost regularity and precision when numbers of individuals
+            <!-- "order if": so printed (PDF 97, zoomed). -->
+            of the order if 1,000,000 are affected, is almost inoperative in
+            comparison to random or chance survival, when only a few individuals
+            are in question. A mutation, even if favourable, will have only a very
+            small chance of establishing itself in the species if it occurs once only.
+            If its selective advantage is only 1 per cent. it may well have to occur
+            50 times, but scarcely in mature individuals as many as 250 times,
+            before it establishes itself in a sufficient number of individuals for its
+            future prospects to be secure.
+        </p>
+
+        <p>
+            The fact that a mutation conferring an advantage of 1 per cent.
+            <!-- page 78 (PDF 98) -->
+            in survival has itself a chance of about 1 in 50 of establishing itself
+            and sweeping over the entire species, shows that such mutations
+            cannot occur with any great total frequency before this event is
+            realized, or at least rendered certain, by the initial success of one of
+            their number. The odds are over 100 to 1 against the first 250
+            mutations of such a favourable type all perishing. Consequently
+            the success of such a mutation must become established at a time
+            when the mutation rate of the mutation in question is extremely low,
+            for in a species in which 1,000,000,000 come in each generation to
+            maturity, a mutation rate of 1 in a thousand million will produce one
+            mutant in every generation, and thus establish the superiority of the
+            new type in less than 250 generations, and quite probably in less than
+            10, from the first occurrence of the mutation; whereas, if the new
+            mutation started with the more familiar mutation rate of 1 in
+            1,000,000 the whole business would be settled, with a considerable
+            margin to spare, in the first generation. It is to be presumed that
+            mutation rates, like the other characteristics of organisms, change
+            only gradually in the course of evolution; whereas, however, the
+            <!-- "will be": a speck after "will" on PDF 98, not a comma. -->
+            mutation rate of an unfavourable mutation will be allowed to
+            increase up to 1 in 1,000,000 or even higher, without appreciably
+            affecting the character of the species, favourable mutations can
+            scarcely be permitted to continue occurring for long, even at rates
+            1,000-fold less, and we cannot exclude the possibility that a
+            proportion of the favourable mutations that occur and are ultimately
+            adopted, may have mutation rates so low that they occur sporadically,
+            perhaps once only in thousands of generations. A quantitative
+            comparison of the mutation rates current in homologous mutations
+            in different allied species might well throw light on the difficult
+            question as to how rapidly mutation rates should be thought of as
+            increasing or decreasing.
+        </p>
+
+        <p>
+            When there is no selective advantage or disadvantage, the fraction
+            of cases in which extinction has not taken place after <m>n</m> generations
+            is, as has been seen, approximately <m>2/n</m>. It follows, since in the
+            absence of selection the expectation in any future generation is equal
+            to the number now living, that the average number of individuals
+            in which these surviving genes will each be represented, is <m>\tfrac12 n</m>. This
+            number will, however, vary greatly in different cases and it is of
+            some interest to obtain the actual form of its distribution.
+        </p>
+
+        <p>
+            This can be done by observing that, if the frequency with which
+            <!-- page 79 (PDF 99) -->
+            each number occurs is the coefficient of the corresponding power in
+            the expansion of
+            <md>
+                <mrow>\phi(x),</mrow>
+            </md>
+            then substituting <m>e^t</m> for <m>x</m>, we have in <m>\phi</m> the generating function of
+            the moments of the distribution. Now to advance one generation
+            is to substitute
+            <md>
+                <mrow>e^{x-1} \text{ for } x</mrow>
+            </md>
+            or
+            <md>
+                <mrow>e^{e^t-1} \text{ for } e^t</mrow>
+            </md>
+            or
+            <md>
+                <mrow>e^t-1 \text{ for } t;</mrow>
+            </md>
+            if therefore <m>\mu_1, \mu_2, \mu_3, \dots</m> are the moments, about zero as origin, of
+            the distribution in the earlier generation, those in the latter generation
+            will be the coefficients of <m>t</m> in the expansion of
+            <md>
+                <mrow>\mu_1\left(t+\frac{1}{2}t^2+\frac{1}{6}t^3+ \dots\right)+\frac{1}{2}\mu_2\left(t+\frac{1}{2}t^2+ \dots\right)^2+\frac{1}{6}\mu_3\left(t+ \dots\right)^3</mrow>
+                <mrow>{}+\frac{1}{24}\mu_4\left(t+ \dots\right)^4+ \dots</mrow>
+            </md>
+            in powers of <m>t</m>; and if these are denoted by <m>\mu'_1, \mu'_2, \mu'_3, \dots</m> we have
+            the relations
+            <md>
+                <mrow>\mu'_1 \amp = \mu_1</mrow>
+                <mrow>\mu'_2 \amp = \mu_2+\mu_1</mrow>
+                <mrow>\mu'_3 \amp = \mu_3+3\mu_2+\mu_1</mrow>
+                <mrow>\mu'_4 \amp = \mu_4+6\mu_3+7\mu_2+\mu_1</mrow>
+            </md>
+            and so on.
+        </p>
+
+        <p>
+            Since all the moments are initially unity it is easy to see from these
+            that <m>\mu_2</m> will increase proportionately to <m>n</m>, <m>\mu_3</m> to <m>n^2</m>, <m>\mu_4</m> to <m>n^3</m>, etc. when
+            <m>n</m> is large. Moreover, since in general
+            <md>
+                <mrow>\mu'_p=\mu_p+\frac{p(p-1)}{2}\mu_{p-1}+ \dots</mrow>
+            </md>
+            the coefficient of <m>n^{p-1}</m> in <m>\mu_p</m> is <m>\tfrac12 p</m> times the coefficient of <m>n^{p-2}</m> in <m>\mu_{p-1}</m>;
+            starting therefore with <m>\mu_1 = 1</m> we find
+            <!-- A dot under the exponent after the bracket (PDF 99) is taken for a speck. -->
+            <md>
+                <mrow>\mu_p = p!\left(\frac{n}{2}\right)^{p-1},</mrow>
+            </md>
+            to a first approximation, when <m>n</m> is large.
+        </p>
+
+        <p>
+            Knowing the moments we may now infer the actual form of the
+            <!-- page 80 (PDF 100) -->
+            distribution, for the moments we have obtained will be reproduced
+            if the probability of exceeding <m>x</m> individuals is
+            <md>
+                <mrow>e^{-2x/n}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            An inference of some interest is that in the absence of favourable
+            selection, the number of individuals having a gene derived from a
+            single mutation cannot greatly exceed the number of generations
+            since its occurrence. Actually, the chance is less than 1 in 1,000
+            that <m>x</m> should exceed <m>3\tfrac12 n</m>. If, therefore, a mutant form exists in as
+            many as 1,000 million individuals in each generation, we may be
+            confident either that its numbers have been increased, at least up to
+            a certain point, by selection, which is a relatively rapid process, or
+            by recurrent mutation unopposed by selection, which must usually
+            be a much slower process, or if we must suppose that it has originated
+            in a single act of mutation and owes its present numbers to chance
+            increases, that the process has been going on for at least 280 million
+            generations, which makes it much the slowest and, for such high
+            numbers, the least probable process of all.
+        </p>
+
+        <p>
+            A similar investigation of the distribution of the numbers, attained
+            by the descendants of individual genes enjoying a small selective
+            advantage, shows that the ultimate form of the distribution is the
+            same in this case also. The probability of exceeding the number <m>x</m>
+            after <m>n</m> generations may now be written
+            <md>
+                <mrow>e^{-2(c-1)xc^{-n}}</mrow>
+            </md>
+            showing of course that, as <m>c</m> exceeds unity, the numbers are certain
+            to exceed any specified value of <m>x</m> in a sufficiently great number of
+            generations.
+        </p>
+
+        <p>
+            The formula should represent the distribution correctly so long as
+            <md>
+                <mrow>\frac{c^n}{2(c-1)}</mrow>
+            </md>
+            is still a small fraction of the number of individuals in the species,
+            but it evidently represents only the distribution of the numbers
+            derived from mutations all of which occur in the same generation.
+            This is an artificial and unnecessary limitation, since, as we have seen,
+            with advantageous mutations those which occur earliest will first
+            have an opportunity of establishing themselves, and will, after
+            comparatively few trials, preclude the necessity for further mutations of
+            <!-- page 81 (PDF 101) -->
+            the same sort. We must suppose that when favourable mutations
+            occur they have seldom occurred before, and that their mutation rate
+            is generally increasing. As to the nature of such increase we have no
+            direct knowledge, but if it is dependent upon a change in the genotypic
+            constitution of the species we must suppose it to be gradual,
+            and since negative mutation rates are meaningless the simplest possible
+            assumption is that the relative rate of increase per generation may
+            be represented by a small number <m>k</m>, so that the mutation rate
+            increases by the factor <m>e^k</m> in each generation.
+        </p>
+
+        <p>
+            On this assumption the number of mutations which at any stage
+            are already represented in more than <m>x</m> individuals, will be
+            proportional to
+            <md>
+                <mrow>\int_0^\infty e^{-kn}e^{-2(c-1)xc^{-n}}\,dn</mrow>
+            </md>
+            which turns out, when <m>x</m> is sufficiently large for <m>(c-1)x</m> to be as
+            great as 4 or 5, and large compared to <m>k/\log c-1</m>, to be very nearly
+            proportional to
+            <md>
+                <mrow>x^{-k/\log c}</mrow>
+            </md>
+        </p>
+
+        <p>
+            In this formula we may recognize the element <m>\log c</m>, which is the
+            amount by which the mutant gene avails to increase the Malthusian
+            parameter of Chapter II<!-- XREF: ch2 -->, or approximately the selective advantage,
+            0·01, of our numerical illustrations. It measures the relative rate of
+            increase of frequency of the gene in question, just as <m>k</m> measures that
+            of its mutation rate. If it be supposed that the mutation rate depends
+            wholly upon the presence of certain groups of genotypes, we must
+            suppose <m>k</m> and <m>\log c</m> to be quantities of the same kind, and of the
+            same order of magnitude, but not necessarily approximately equal.
+            If we consider that, of the gene substitutions capable of influencing
+            any particular mutation rate, some may be progressing in one
+            direction and some in the other, and that in general the increases in
+            mutation frequency due to the increasing frequency of some genotypes,
+            will be partly compensated by the disappearance of other
+            genotypes in which the mutation also occurs, it appears probable
+            that <m>k</m> must very frequently be the smaller quantity. If we confine
+            attention to mutations possessing a selective advantage of just 1 per
+            cent., this amounts to saying that when such mutations just begin
+            to occur, the mutation rate is not increasing so rapidly as to double
+            <!-- page 82 (PDF 102) -->
+            or treble itself within 100 generations, while not excluding the
+            possibility that the increase in this period should be 10 per cent. or so.
+            The practical consequence which follows if the ratio <m>k/\log c</m> is small
+            is that, of the mutant genes which ultimately pervade the species
+            a large proportion are derived from that one individual mutation
+            which first has the good fortune to establish itself in appreciable
+            numbers, while only a negligible fraction can be contributed by the
+            aggregate of all similar mutations which achieve a less or later success.
+            Whereas if <m>k/\log c</m> were large the mutant genes would be derived,
+            though in unequal numbers, from a large number of separate mutations,
+            no one of which would contribute a large fraction of the total.
+        </p>
+
+        <p>
+            It should be noticed that in respect to the initial stages in which
+            survival is determined, <m>c</m> is the absolute rate of multiplication of the
+            mutant type, and only approximately to be equated to its selective
+            advantage over other genotypes. The difference becomes plain if
+            we consider not, as hitherto, a stationary population, but one
+            increasing or decreasing in numbers. In an increasing population
+            mutations possessing no selective advantage, or indeed mutations
+            at a selective disadvantage, provided this is less than the rate of
+            increase of the species as a whole, will have a finite chance of avoiding
+            extinction; while with a declining population, even mutations
+            possessing a slight selective advantage, if this is less than the rate of
+            decrease of the species, will be in a worse position than neutral mutations
+            in a species of stationary size. In consequence growing populations
+            receive greater accessions to their variability than stationary
+            populations, while declining populations receive less; and if the
+            intensity of selective actions is the same in both cases, we may expect
+            growing populations to grow more variable, and declining populations
+            to become less so by a process which is distinct from the effect of
+            population size itself upon variability. In part at least the effect of
+            increase will anticipate the consequences of the effect of size, for it
+            will be shown that with larger populations statistical equilibrium
+            will be established with a larger variance, and the direct effect of
+            increasing population will be to increase the variance without waiting
+            for the slower process of the establishment of a statistical equilibrium
+            to show its effects.
+        </p>
+
+        <p>
+            The scope of this cause is limited by the actual rates of increase or
+            decrease of natural populations, and I suppose that such changes are
+            seldom so great as an increase of one-hundredfold in 10,000 generations,
+            <!-- page 83 (PDF 103) -->
+            or about 1 in 2,000 in each generation over such a period.
+            How important may be the contribution of mutations conferring an
+            advantage or disadvantage of less than 1 in 2,000 is quite uncertain.
+            It must certainly be greatest where adaptation, in the sense developed
+            in Chapter II<!-- XREF: ch2 -->, is most intense, and it would at least be premature to
+            assume that such minute changes are generally either rare, or without
+            substantial evolutionary effects, although such may in fact be the
+            case.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 83 -->
+    <section xml:id="ch4-section-distribution-gene-ratio">
+        <title>The distribution of gene ratio in factors contributing to the variance</title>
+
+        <p>
+            We are now in a position to consider the relationships which must
+            exist between the genetic variability maintained in a species, and the
+            frequency of occurrence of mutations. The fundamental theorem
+            proved in Chapter II<!-- XREF: ch2 --> will have prepared us to find that the variance
+            maintained in fitness to survive must be intimately connected with
+            the frequency of occurrence of favourable mutations; although a portion
+            of it is generated by the occurrence of persistent unfavourable
+            mutations of the kind considered in Chapter III<!-- XREF: ch3 -->, and is effective only
+            in continually freeing the species from these defects. Such persistent
+            unfavourable mutations will also contribute to the variance maintained
+            in all other measurable characters, and further contributions
+            must be supplied by those cases in which the gene ratio is in stable
+            equilibrium under selective influences, to be considered more fully in
+            Chapter V<!-- XREF: ch5 -->, and by cases in which the advantages of a character in one
+            region or station occupied by the species are counteracted by
+            disadvantages in alternative situations, a case the evolutionary
+            consequences of which will be considered in Chapter VI<!-- XREF: ch6 -->. Our immediate
+            purpose is to discuss the maintenance by mutations of that more
+            elusive and fluid portion of the variance which is maintained by
+            favourable mutations, and by those having a selective advantage or
+            disadvantage so small that it may be neglected. Part of our problem
+            will be to determine how small such selective advantage or disadvantage
+            must be. The favourable mutations must, as was shown in
+            Chapter II<!-- XREF: ch2 -->, be generally exceedingly minute in their somatic effects,
+            and as we have seen in this chapter they must individually possess
+            mutation rates so low that we are in fact confronted not with a calculable
+            stream of mutations of each type, but with individual and
+            sporadic occurrences. Mutations having nearly neutral effect might
+            <!-- page 84 (PDF 104) -->
+            on the contrary have time to attain considerable mutation rates, for
+            even if the rates were high, some million generations or more would be
+            required to establish the new type, and this would give time for the
+            mutation rate to rise from its initial inappreciable value. Apart from
+            this slight difference the two cases may be treated together.
+        </p>
+
+        <p>
+            To distinguish the parts played by the different elements of the
+            problem we need only consider three cases. First the distribution of
+            gene ratio when, in the absence of selection or mutation, the variance
+            is gradually decaying through the random extinction of genes. Next,
+            the distribution when the variance is maintained by new mutations
+            uninfluenced by selection; and finally the distributions appropriate to
+            slight selective advantage or disadvantage.
+        </p>
+
+        <p>
+            The most powerful method of treating the first two of these
+            problems is that of obtaining a functional equation for the series of
+            terminal frequencies. If the number of individuals breeding in each
+            generation is <m>n</m>, a large number of many millions or thousands of
+            millions, the possible values of the gene frequency <m>p</m> are <m>1/2n</m>, <m>2/2n</m>,
+            <m>\dots</m>; these possible values are very numerous, and in the greater
+            part of its range of distribution we may conveniently consider <m>p</m> as
+            a continuous variate. At the extremes, however, a more exact treatment
+            will be necessary, and here we shall make the simplifying
+            assumption that the form of the terminal distribution, when statistical
+            equilibrium is established, is not affected by the size of the population.
+        </p>
+
+        <p>
+            <!-- The mark after "3/2n, ....." is broken on the page (PDF 104); read as a semicolon. -->
+            If now <m>b_1, b_2, b_3, \dots\dots</m> stand for the frequencies at the values
+            <m>p = 1/2n, 2/2n, 3/2n, \dots\dots</m>; we may define a function
+            <md>
+                <mrow>\phi(x) = b_1x+b_2x^2+b_3x^3+ \dots,</mrow>
+            </md>
+            and the conditions of statistical equilibrium will yield a functional
+            equation, the solution of which will give the frequencies <m>b_1, b_2, b_3,
+            \dots\dots</m>, and therefore the distribution of the gene ratio. In the case of
+            extinction without mutation, we may, in particular, ask what values
+            the coefficients <m>b</m> must have in order that just one gene shall be
+            exterminated in each generation. The sum of the values of these
+            coefficients will then give the number of factors contributing to the
+            variance, and from this we can determine the relation between the
+            variance and its rate of decrease by random extinction.
+        </p>
+
+        <p>
+            If extermination takes place at the rate of one gene in each generation,
+            we may suppose that half of these consist of cases in which the
+            number of genes present is reduced from 1, 2, 3, <ellipsis/> to 0, and half
+            <!-- page 85 (PDF 105) -->
+            to cases in which it is increased from <m>2n-1, 2n-2, 2n-3, \dots\dots</m> to
+            <m>2n</m>. Genes represented in 0 individuals will of course supply the
+            coefficient of <m>x^0</m> in <m>\phi</m>, so that after one generation the function <m>\phi</m>
+            representing the distribution at one terminal must be increased by <m>\tfrac12</m>.
+        </p>
+
+        <p>
+            But in one generation we have already seen that <m>\phi(x)</m> will be
+            replaced by
+            <md>
+                <mrow>\phi(e^{x-1});</mrow>
+            </md>
+            consequently the equation to be satisfied by <m>\phi</m> is
+            <md>
+                <mrow>\phi(e^{x-1}) - \phi(x) = \tfrac12.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To facilitate the solution of functional equations of this sort, it is
+            necessary to consider a function <m>u_\nu</m> of an argument <m>\nu</m> such that
+            <md>
+                <mrow>u_{\nu+1} = e^{u_\nu-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If this equation is satisfied by any function <m>f(\nu)</m>, it will evidently
+            also be satisfied by <m>F(\nu) = f(\nu+k)</m>, consequently we may assign
+            <!-- u_0: the subscript is printed as a small round o (PDF 105), read as zero. -->
+            arbitrarily the value <m>u_0 = 0</m>, from which <m>u_\nu</m>, if <m>\nu</m> is any positive
+            integer, may be obtained by direct substitution. In practice values of
+            <m>u</m> for non integral <m>\nu</m> are obtained by interpolating in the series of
+            integral values, at about <m>\nu = 20</m>, and calculating lower values from
+            the interpolates by means of the relation
+            <md>
+                <mrow>u_{\nu-1} = 1+\log u_\nu.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We may now write the functional equation for <m>\phi</m> in the form
+            <md>
+                <mrow>\phi(u_{\nu+1}) - \phi(u_\nu) = \tfrac12,</mrow>
+            </md>
+            from which it appears that <m>\phi</m> must be the same function of <m>x</m> as <m>\tfrac12\nu</m> is of
+            <m>u</m>. The initial frequencies will therefore be obtained from the differential
+            coefficients of <m>\nu</m> with respect to <m>u</m> at <m>u = 0</m>, while the law of
+            frequencies for larger values of <m>p</m> will be inferred from the behaviour
+            of the function <m>\nu</m> as <m>u</m> tends to unity.
+        </p>
+
+        <p>
+            Now, putting
+            <md>
+                <mrow>v_\nu = \frac{1}{1-u_\nu},</mrow>
+            </md>
+            we have the recurrence formula
+            <!-- The last term's denominator is printed "720 v^3" with no subscript (PDF 105). -->
+            <md>
+                <mrow>v_{\nu+1} = \frac{1}{1-e^{-1/v_\nu}} = v_\nu+\tfrac12+\frac{1}{12v_\nu}-\frac{1}{720\,v^3} \dotsm</mrow>
+            </md>
+            so that as <m>\nu</m> tends to infinity, <m>u</m> must tend to unity, and <m>v_\nu</m> to
+            <md>
+                <mrow>\frac{1}{2}\nu+\frac{1}{6}\log\nu+c</mrow>
+            </md>
+            where the numerical value of <m>c</m> is found to be about 0·899144. The
+            <!-- page 86 (PDF 106) -->
+            <!-- "r/2n": the r is printed upright here (PDF 106), italic elsewhere. -->
+            result shows that <m>\tfrac12\nu(1-u)</m> tends to unity with <m>u</m>, and therefore that
+            the frequency at <m>p = r/2n</m> tends to unity as <m>r</m> is increased.
+        </p>
+
+        <p>
+            Moreover it follows that
+            <md>
+                <mrow>\frac{1}{2}\nu = v-\frac{1}{6}\log v-c'</mrow>
+            </md>
+            where <m>c'</m> tends to about 1·014649 as <m>\nu</m> tends to infinity, consequently
+            <md>
+                <mrow>\tfrac12\nu-\frac{u}{1-u}-\frac{1}{6}\log(1-u)</mrow>
+            </md>
+            tends to about <m>-0{\cdot}014649</m> when <m>u = 1</m>. Apart from this finite portion
+            of the frequency, the distribution is therefore given by the expansion
+            in a Maclaurin series of
+            <md>
+                <mrow>\frac{x}{1-x}+\frac{1}{6}\log(1-x)</mrow>
+            </md>
+            or,
+            <md>
+                <mrow>\frac{5}{6}x+\frac{11}{12}x^2+\frac{17}{18}x^3+ \dots,</mrow>
+            </md>
+            and the coefficients of this series may be taken as a second approximation
+            to the frequencies of factors, the rarer genes in which appear in
+            1, 2, 3, <ellipsis/> loci.
+        </p>
+
+        <p>
+            The actual values of the earlier coefficients may be obtained, though
+            with decreasing precision by tabulating the function <m>u_\nu</m>; these are
+            shown in <xref ref="ch4-table-3" text="custom">Table 3</xref>.
+        </p>
+
+        <!-- Original: Table 3, its caption in italic below the label; column heads italic.   -->
+        <!-- Each row label is followed by leader dots ("1 . ."), not transcribed. The caption's -->
+        <!-- final period is left to PreTeXt. PreTeXt numbers the table in the chapter.        -->
+        <table xml:id="ch4-table-3">
+            <title>Terminal frequencies of factors suffering extinction</title>
+            <tabular>
+                <row header="yes">
+                    <cell/>
+                    <cell halign="center"><em>Second Approximation.</em></cell>
+                    <cell halign="center"><em>Actual frequency.</em></cell>
+                    <cell halign="center"><em>Difference.</em></cell>
+                </row>
+                <row><cell>1</cell><cell halign="center">0·833333</cell><cell halign="center">0·818203</cell><cell halign="right">−0·015131</cell></row>
+                <row><cell>2</cell><cell halign="center">0·916667</cell><cell halign="center">0·916762</cell><cell halign="right">+0·000096</cell></row>
+                <row><cell>3</cell><cell halign="center">0·944444</cell><cell halign="center">0·944923</cell><cell halign="right">+0·000479</cell></row>
+                <row><cell>4</cell><cell halign="center">0·958333</cell><cell halign="center">0·958266</cell><cell halign="right">−0·000067</cell></row>
+                <row><cell>5</cell><cell halign="center">0·966667</cell><cell halign="center">0·966634</cell><cell halign="right">−0·000033</cell></row>
+                <row><cell>6</cell><cell halign="center">0·972222</cell><cell halign="center">0·972225</cell><cell halign="right">+0·000003</cell></row>
+            </tabular>
+        </table>
+
+        <p>
+            from which it appears that nearly the whole of the small discrepancy
+            0·014649 is accounted for by the first few terms, and that thereafter
+            the frequency is well represented by the values <m>1 - 1/6r</m>. The terminal
+            frequencies are shown in <xref ref="ch4-figure-6" text="custom">Fig. 6</xref>.
+        </p>
+
+        <p>
+            The total number of factors in such a distribution may now be
+            estimated to be
+            <md>
+                <mrow>2\left\{n-\frac{1}{6}(\gamma+\log 2n)-0{\cdot}014649\right\}</mrow>
+            </md>
+            <!-- page 87 (PDF 107) -->
+            where <m>\gamma</m> is Euler's constant 0·577216. The remainder of this expression
+            may be neglected in comparison with <m>2n</m>, so that the solution
+            attained shows a decay of variance of only one part in <m>2n</m> in each
+            generation.
+        </p>
+
+        <!-- Original: Fig. 6, page 87 (PDF 107). PreTeXt numbers it in the chapter. -->
+        <figure xml:id="ch4-figure-6">
+            <caption>Frequencies with which factors are represented by 1, 2, 3, <ellipsis/> genes in the
+            whole population, in the case of steady extinction without mutation. The upper line
+            represents unit frequency at each value, which is approached for the higher values.
+            Random survival will exterminate genes at the rate of one in every two generations,
+            while leaving the distribution exhibited unchanged.</caption>
+            <image source="ch4-figure-1" width="85%">
+                <description>
+                    <p>
+                        A bar diagram. Nine thick vertical bars stand on a horizontal base line above
+                        the labels 1 to 9. A horizontal line across the top is labelled 1·0 at both ends.
+                        The bar at 1 reaches about four-fifths of the way to the line; the bar at 2 a
+                        little over nine-tenths; the later bars rise more and more slowly, the bar at 9
+                        nearly touching the line.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            This is an extremely slow rate of decay; if the variance of species
+            could be imagined to be ascribable to factors unaffected by selection,
+            and if no new mutations occurred, the variance would decay
+            exponentially so as to be reduced after <m>\tau</m> generations in the ratio
+            <md>
+                <mrow>e^{-\tau/2n}</mrow>
+            </md>
+            it would therefore halve its value in <m>2n\log 2</m>, or about <m>1{\cdot}4n</m> generations.
+            No result could bring out more forcibly the contrast between the
+            conservation of the variance in particulate inheritance, and its
+            dissipation in inheritance conforming to the blending theory.
+        </p>
+
+        <p>
+            In a previous attack on this problem I was led by an erroneous
+            method to the correct distribution for the factors contributing to the
+            variance in a state of steady decay, but gave the time of relaxation as
+            <m>4n</m> instead of <m>2n</m> generations. Professor Sewall Wright of Chicago,
+            who had arrived by an independent method at the correct result,
+            drew my attention to the discrepancy and has thus led me to a more
+            exact examination of the whole problem.
+        </p>
+
+        <p>
+            The extremely slow rate of the natural decay of the variance is due
+            to the fact that the great majority of factors possess gene ratios
+            <!-- page 88 (PDF 108) -->
+            which are not extremely unequal. The distribution of <m>z</m> for this case
+            is shown in <xref ref="ch4-figure-7" text="custom">Fig. 7</xref>, where it will be seen that for nearly all factors <m>z</m>
+            lies between <m>\pm 6</m>, and therefore that the rarer genes scarcely ever
+            occupy less than 1/400 of the loci available, and thus are in little
+            danger of extinction.
+        </p>
+
+        <!-- Original: Fig. 7, page 88 (PDF 108). PreTeXt numbers it in the chapter. -->
+        <figure xml:id="ch4-figure-7">
+            <caption>Distribution of the measure of gene-ratio <m>z</m>, when the variance is in a state
+            of steady decay, with neither mutations nor selection. The time of relaxation is now
+            twice as many generations as the number of parents in each generation.</caption>
+            <image source="ch4-figure-2" width="90%">
+                <description>
+                    <p>
+                        A single smooth curve over a horizontal axis marked <q>VALUES OF z</q>, with ticks
+                        labelled −10, −8, −6, −4, −2, 0, 2, 4, 6, 8 and 10. The curve is symmetrical
+                        and bell-shaped, peaked at 0; it falls steeply between about −2 and 2 and
+                        has almost reached the axis by −6 and 6, running along it out to −10 and 10.
+                        There is no vertical scale.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The method first developed has certain advantages for examining
+            the frequency distribution in the central region. If <m>\theta</m> is any measure
+            of gene frequency, the frequency in any differential element <m>d\theta</m>, may
+            be represented by <m>y\,d\theta</m>, and the condition of statistical equilibrium
+            may be put in the form of a differential equation for the unknown
+            function <m>y</m>. Using the variate defined by
+            <md>
+                <mrow>\cos\theta = 1-2p</mrow>
+            </md>
+            <!-- "from o to": the page prints an italic letter o here (PDF 108), not the figure 0 -->
+            <!-- of "from 0 to 1" in the next line; kept as printed.                            -->
+            where <m>\theta</m> is an angle in radian measure, which increases from <m>o</m> to <m>\pi</m> as <m>p</m>
+            increases from 0 to 1, I obtained in 1922 the equation, like that of the
+            conduction of heat,
+            <md>
+                <mrow>\frac{\partial y}{\partial\tau} = \frac{1}{4n}\frac{\partial^2 y}{\partial\theta^2}</mrow>
+            </md>
+            which with the solution <m>y = \sin\theta</m>, leads to a condition of steady decay
+            with time of relaxation equal to <m>4n</m> generations. The correct differential
+            equation is, however,
+            <md>
+                <mrow>\frac{\partial y}{\partial\tau} = \frac{1}{4n}\frac{\partial}{\partial\theta}(y\cot\theta)+\frac{1}{4n}\frac{\partial^2 y}{\partial\theta^2},</mrow>
+            </md>
+            which while admitting the same solution yields the correct time of
+            relaxation.
+        </p>
+
+        <!-- page 89 (PDF 109) -->
+        <p>
+            In the second case to be considered, in which the variance maintained
+            is in statistical equilibrium with a constant supply of fresh
+            mutations, we may apply this method at once by putting <m>\partial y/\partial\tau = 0</m>.
+            Integrating the right hand side we obtain
+            <md>
+                <mrow>\frac{\partial y}{\partial\theta}+y\cot\theta = A,</mrow>
+            </md>
+            where <m>A</m> is some constant, whence
+            <md>
+                <mrow>\frac{\partial}{\partial\theta}(y\sin\theta) \amp = A\sin\theta,</mrow>
+                <mrow>y\sin\theta \amp = -A\cos\theta+B,</mrow>
+                <mrow>y \amp = B\operatorname{cosec}\theta-A\cot\theta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The symmetrical solution makes <m>y</m> proportional to <m>\operatorname{cosec}\theta</m>. In the
+            variate <m>z</m> this is a flat-topped distribution, all equal intervals <m>dz</m> being
+            equally probable, at least in the central portion for which alone the
+            differential equation is valid. Since when <m>\theta = \pi</m>, <m>\operatorname{cosec}\theta + \cot\theta = 0</m>
+            we may consider also the solution
+            <md>
+                <mrow>y = B(\operatorname{cosec}\theta+\cot\theta)</mrow>
+            </md>
+            appropriate to the case in which all mutations are taken to occur
+            at <m>\theta = 0</m>.
+        </p>
+
+        <p>
+            In either case the integral over the whole range is infinite, owing to
+            the rapid increase of <m>y</m> at <m>\theta = 0</m>. It does not follow that the total
+            number of factors is infinite, for it is exactly in this region that the
+            differential equation is invalid. In terms of <m>p</m> the frequency element
+            <m>(\operatorname{cosec}\theta+\cot\theta)</m> is equivalent to
+            <md>
+                <mrow>\frac{2q\,dp}{2pq} = \frac{dp}{p}</mrow>
+            </md>
+            so that the unsymmetrical solution obtained is one in which the
+            frequency at <m>p = r/2n</m> is proportional to <m>1/r</m>, at least when <m>r</m> is large.
+            The total frequency will then evidently involve <m>\log(2n)</m>, but to
+            determine its value the examination of the terminal conditions is in
+            this case essential.
+        </p>
+
+        <p>
+            If <m>\phi(x)</m> again represent the function, the coefficients of the expansion
+            of which in powers of <m>x</m> are the frequencies maintained at <m>p = 1/2n</m>,
+            <m>2/2n, \dots</m>, by a single mutation in each generation, the functional
+            equation for <m>\phi</m> is now
+            <md>
+                <mrow>\phi(e^{x-1}) - \phi(x) = 1-x,</mrow>
+            </md>
+            in which equation the left hand side represents the change in <m>\phi(x)</m> due
+            <!-- page 90 (PDF 110) -->
+            to random reproduction for one generation, while the effect of a single
+            mutation must be to increase the coefficient of <m>x</m> by unity, and to
+            reduce the absolute term (<m>x^0</m>) by unity. To solve the equation we may
+            again utilize the device of writing <m>u_\nu</m> for <m>x</m>, and obtain the equation
+            <md>
+                <mrow>\phi(u_{\nu+1}) - \phi(u_\nu) = 1-u_\nu.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, from the equation
+            <md>
+                <mrow>u_{\nu+1} = e^{u_\nu-1},</mrow>
+            </md>
+            it appears on differentiating with respect to <m>\nu</m>, that
+            <md>
+                <mrow>u'_{\nu+1} = e^{u_\nu-1}u'_\nu</mrow>
+            </md>
+            or that
+            <md>
+                <mrow>\log u'_{\nu+1} - \log u'_\nu = u_\nu-1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence the equation for <m>\phi</m>, may be written
+            <md>
+                <mrow>\phi(u_{\nu+1}) - \phi(u_\nu) = -(\log u'_{\nu+1}-\log u'_\nu)</mrow>
+            </md>
+            an equation which is satisfied if <m>\phi(u_\nu)</m> differs from <m>-\log u'_\nu</m> by a
+            constant. The constant part of <m>\phi(x)</m>, representing the frequency of the
+            factors not represented in any individual is of course arbitrary, and on
+            the convention that <m>\phi(0) = 0</m>, we have the solution
+            <md>
+                <mrow>\phi(u_\nu) = \log u'_0 - \log u'_\nu</mrow>
+            </md>
+            or, if <m>\nu'</m> stands for the differential coefficient of <m>\nu</m> with respect to <m>u</m>
+            <md>
+                <mrow>\phi(u) \amp = \log\nu'-\log\nu'_0</mrow>
+                <mrow>\amp = \log\nu'-0{\cdot}492502</mrow>
+            </md>
+            this being an empirical evaluation of the constant term.
+        </p>
+
+        <p>
+            Now as <m>u</m> approaches unity, we have seen that <m>\nu</m> increases
+            proportionately to <m>2/(1-u)</m>, and therefore <m>\log\nu'</m> tends to equality with
+            <m>\log 2-2\log(1-u)</m>; apart from a finite discrepancy in the terminal
+            frequencies, and frequencies will be given by the coefficients of the
+            expansion
+            <md>
+                <mrow>-2\log(1-x) = 2x+\frac{2}{2}x^2+\frac{2}{3}x^3+ \dots\dots,</mrow>
+            </md>
+            so that the frequency at <m>p = r/2n</m> approaches <m>2/r</m> as <m>r</m> is increased, in
+            accordance with the solution found from the differential equation.
+        </p>
+
+        <p>
+            The first few actual coefficients are:
+        </p>
+
+        <!-- Original: Table 4, its caption in italic below the label; column heads italic.   -->
+        <!-- Each row label is followed by leader dots ("1 . ."), not transcribed. The caption's -->
+        <!-- final period is left to PreTeXt. PreTeXt numbers the table in the chapter.        -->
+        <table xml:id="ch4-table-4">
+            <title>Terminal frequencies for factors maintained by mutations</title>
+            <tabular>
+                <row header="yes">
+                    <cell/>
+                    <cell halign="center"><em>Approximation.</em></cell>
+                    <cell halign="center"><em>Actual.</em></cell>
+                    <cell halign="center"><em>Excess.</em></cell>
+                </row>
+                <row><cell>1</cell><cell halign="center">2·000000</cell><cell halign="center">2·240917</cell><cell halign="right">+0·240917</cell></row>
+                <row><cell>2</cell><cell halign="center">1·000000</cell><cell halign="center">0·953776</cell><cell halign="right">−0·046224</cell></row>
+                <row><cell>3</cell><cell halign="center">0·666667</cell><cell halign="center">0·671864</cell><cell halign="right">+0·005197</cell></row>
+                <row><cell>4</cell><cell halign="center">0·500000</cell><cell halign="center">0·501096</cell><cell halign="right">+0·001096</cell></row>
+                <row><cell>5</cell><cell halign="center">0·400000</cell><cell halign="center">0·399762</cell><cell halign="right">−0·000238</cell></row>
+            </tabular>
+        </table>
+
+        <!-- page 91 (PDF 111) -->
+        <p>
+            The total number of factors maintained in the population by one
+            new mutation in each generation will be the sum of the <m>2n</m> first
+            coefficients of the expansion of <m>\phi(x)</m>, or
+            <md>
+                <mrow>2(\gamma+\log 2n)+0{\cdot}200645.</mrow>
+            </md>
+            For values of <m>n</m> from a million to a billion, the following table shows
+            <!-- Fig. 8 is printed here, inside the sentence; it follows Table 5 below. -->
+            the number of factors contributing to the specific variance for each
+            one occurring per generation:
+        </p>
+
+        <!-- Original: Table 5, with no caption beyond its label; column heads italic. The     -->
+        <!-- OCR reads the label as "TABLE 6."; the page prints "TABLE 5." (PDF 111, zoomed).  -->
+        <!-- PreTeXt numbers the table in the chapter.                                         -->
+        <table xml:id="ch4-table-5">
+            <title/>
+            <tabular>
+                <row header="yes">
+                    <cell halign="left"><em><m>n</m>.</em></cell>
+                    <cell halign="center"><em>Number of factors.</em></cell>
+                </row>
+                <row><cell halign="left"><m>10^6</m></cell><cell halign="center">30·4</cell></row>
+                <row><cell halign="left"><m>10^7</m></cell><cell halign="center">35·0</cell></row>
+                <!-- 38·6: so printed (PDF 111, zoomed); the formula above gives 39·6. -->
+                <row><cell halign="left"><m>10^8</m></cell><cell halign="center">38·6</cell></row>
+                <row><cell halign="left"><m>10^9</m></cell><cell halign="center">44·2</cell></row>
+                <row><cell halign="left"><m>10^{10}</m></cell><cell halign="center">48·8</cell></row>
+                <row><cell halign="left"><m>10^{11}</m></cell><cell halign="center">53·4</cell></row>
+                <row><cell halign="left"><m>10^{12}</m></cell><cell halign="center">58·0</cell></row>
+            </tabular>
+        </table>
+
+        <!-- Original: Fig. 8, page 91 (PDF 111). PreTeXt numbers it in the chapter. -->
+        <figure xml:id="ch4-figure-8">
+            <caption>Frequencies with which factors are represented by 1, 2, 3, <ellipsis/> genes in the
+            whole population, in the case when the variation is maintained by fresh mutations at a
+            constant level. For one new mutation in each generation the frequency for <m>r</m> genes is
+            nearly <m>2/r</m>.</caption>
+            <image source="ch4-figure-3" width="85%">
+                <description>
+                    <p>
+                        A bar diagram. Nine thick vertical bars stand on a horizontal base line above
+                        the labels 1 to 9. A horizontal line is drawn across at the height labelled 2·0
+                        at both ends. The bar at 1 rises above this line; the bar at 2 reaches about
+                        half its height, the bar at 3 about a third, and the later bars shorten
+                        steadily, the bar at 9 being about a ninth of the line's height.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            <xref ref="ch4-figure-8" text="custom">Fig. 8</xref> shows the distribution of the terminal frequencies. It will be
+            observed that a considerable <sq>head</sq> of new mutations is needed to
+            maintain even low frequencies at the central values. The number
+            of these central values is, however, so great that the numbers
+            maintained even by only a single mutation in each generation are, as
+            <xref ref="ch4-table-5" text="custom">table 5</xref> shows, considerable, and practically proportionate to the
+            range in the values of <m>z</m> possible for a population of given size.
+        </p>
+
+        <!-- page 92 (PDF 112) -->
+        <p>
+            If the frequency of a gene is favoured by selection so that <m>\log p/q</m>
+            is increased in each generation by an amount <m>a</m> supposed small, then
+            in one generation
+            <md>
+                <mrow>\delta p = apq</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\delta\theta = a\sqrt{pq} = \tfrac12 a\sin\theta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The effect of selection is thus to produce a flux <m>\tfrac12 ay\sin\theta</m>, and our
+            differential equation takes the form
+            <md>
+                <mrow>\frac{\partial y}{\partial\tau} = -\tfrac12 a\frac{\partial}{\partial\theta}(y\sin\theta)+\frac{1}{4n}\frac{\partial}{\partial\theta}(y\cot\theta)+\frac{1}{4n}\frac{\partial^2 y}{\partial\theta^2}.</mrow>
+            </md>
+            For statistical equilibrium, maintained by mutations, we now require
+            that
+            <md>
+                <mrow>\frac{\partial y}{\partial\theta}+y\cot\theta-2any\sin\theta = A</mrow>
+            </md>
+            which may be put in the form
+            <md>
+                <mrow>\frac{\partial}{\partial\theta}(y\sin\theta\, e^{2an\cos\theta}) = A\sin\theta\, e^{2an\cos\theta}</mrow>
+            </md>
+            or
+            <md>
+                <mrow>y\sin\theta\, e^{2an\cos\theta} = \int A\sin\theta\, e^{2an\cos\theta}+B;</mrow>
+            </md>
+            performing the integration, this leads to
+            <!-- "(y = cosec θ)": so printed, the sign and the bracket as on the page (PDF 112). -->
+            <md>
+                <mrow>(y = \operatorname{cosec}\theta)\left(\frac{A}{2an}+Be^{-2an\cos\theta}\right)</mrow>
+            </md>
+            The value of the flux
+            <md>
+                <mrow>\frac{1}{2}ay\sin\theta-\frac{1}{4n}y\cot\theta-\frac{1}{4n}\frac{\partial y}{\partial\theta} = \frac{A}{4n}</mrow>
+            </md>
+            is <m>\tfrac12 a</m> times the coefficient of <m>\operatorname{cosec}\theta</m>.
+        </p>
+
+        <p>
+            The solution appropriate to a supply of mutations at the rate of one
+            in each generation having each a small selective advantage <m>a</m>, must
+            be equal to <m>4\operatorname{cosec}\theta</m> at <m>\theta = 0</m>, while at <m>\theta = \pi</m> where no mutations are
+            occurring, it must be proportional to <m>\sin\theta</m>. The appropriate form is
+            <md>
+                <mrow>y = \frac{4\operatorname{cosec}\theta}{1-e^{-4an}}\left\{1-e^{-2an(1+\cos\theta)}\right\},</mrow>
+            </md>
+            for which the frequency in the range <m>dp</m> is
+            <md>
+                <mrow>\frac{2\,dp}{pq}\,\frac{1-e^{-4anq}}{1-e^{-4an}}.</mrow>
+            </md>
+            When <m>q = 1</m> this evidently gives a terminal distribution similar to
+            <!-- page 93 (PDF 113) -->
+            that given by mutations without selective advantage, while when <m>q</m>
+            tends to zero, we have
+            <md>
+                <mrow>\frac{8an}{1-e^{-4an}}\,dp,</mrow>
+            </md>
+            appropriate to extinction without mutation, the rate of extinction
+            being <m>2a/(1-e^{-4an})</m>, which must represent the probability of ultimate
+            success to a mutation with small selective advantage <m>a</m>. When <m>a = 0</m>,
+            this probability tends to the limiting value <m>1/2\,n</m>, which is the
+            probability of success of a mutation without selective advantage, and is
+            not effectively increased so long as <m>4an</m> is a small quantity; if <m>4an</m> is
+            neither large nor small the full formula is required, but if <m>4an</m> is large,
+            the exponential factor is negligible, and the probability of success is
+            given very nearly by <m>2a</m>. The frequency distribution in this case is
+            represented by
+            <md>
+                <mrow>\frac{2\,dp}{pq}(1-e^{-4anq})</mrow>
+            </md>
+            in which the second term is only appreciable for small values of <m>q</m>, where
+            a constant frequency <m>8an\,dp</m>, or <m>4a</m> in each possible value of <m>p</m> is
+            maintained, as is appropriate to the extinction of <m>2a</m> in each generation.
+        </p>
+
+        <p>
+            The differential equation is valid for values of <m>a</m> which make <m>an</m>
+            large, but requires that <m>a^2n</m> should be small. The exact treatment of
+            selection rates less extremely small than those here dealt with, would
+            evidently involve much more complex expressions, but would not
+            probably differ essentially from that appropriate to very small
+            selections.
+        </p>
+
+        <p>
+            The corresponding selection for the equally important case of
+            mutations with a small selective disadvantage, may be found by
+            changing the sign of <m>a</m>. The chance of success is now always less than
+            <m>1/2n</m>, being
+            <md>
+                <mrow>\frac{2a}{e^{4an}-1},</mrow>
+            </md>
+            and is in all cases negligible. The distribution has a frequency in the
+            range <m>dp</m>
+            <md>
+                <mrow>\frac{2\,dp}{pq}\,\frac{e^{4anq}-1}{e^{4an}-1}</mrow>
+            </md>
+            which, when <m>an</m> is large, is simply
+            <md>
+                <mrow>\frac{2\,dp}{pq}\,e^{-4anp}</mrow>
+            </md>
+            <!-- page 94 (PDF 114) -->
+            giving a total number of factors nearly <m>2\log(1/2a)</m>, so long as <m>4an</m> is
+            large, for each such mutant per generation.
+        </p>
+
+        <p>
+            Thus disadvantageous mutations, unlike those which are advantageous,
+            or practically neutral (<m>an</m> small) maintain no more factors
+            contributing to the variance of numerous species than of rare species.
+            The calculations refer, of course, to the variation maintained by a fixed
+            number of mutations, and take no account of the fact that in abundant
+            species there will be many more individuals in which mutations
+            may occur, in each generation.
+        </p>
+
+        <p>
+            The analysis shows how very minute must be the selective intensity
+            acting on a factor, before we can count it as neutral either for the
+            purpose of evaluating the probability of a sporadic mutation establishing
+            itself in a species, or in considering the relation between mutation rate
+            and the variance maintained. In either case we are concerned with
+            the product <m>an</m> found by multiplying the selective advantage by the
+            number breeding in each generation. In respect of survival small
+            deviations of this quantity from zero exert a considerable effect, the
+            chance of survival, for example, is increased more than fiftyfold as
+            <m>an</m> increases from <m>-1</m> to <m>+1</m>. The contribution to the variance is less
+            sensitive, since this depends little on the terminal frequencies and
+            principally on the central frequencies; broadly speaking neutral
+            mutations contribute half as much to maintaining the variance as is
+            contributed by those with a substantial selective advantage. If <m>an</m>
+            is <m>-2{\cdot}5</m> the contribution is a tenth, while at <m>+2{\cdot}5</m> it is nine-tenths of
+            the full value. Evidently in a population of a thousand million, only
+            those gene contrasts, which possess an equipoise of advantage within
+            at most a few parts in a thousand million, can be regarded as neutral.
+            The distribution for favourable mutations from these minute
+            advantages up to advantages a millionfold greater must be all very
+            similar, the probability of falling in equal ranges <m>dz</m> being nearly
+            constant over the whole range of possible values. Disadvantageous
+            mutations are confined to smaller and smaller values of the gene
+            ratio as the disadvantage increases, until while the disadvantage is
+            still very minute, the only appreciable contribution will be that made
+            by mutations having appreciable or high mutation rates.
+        </p>
+
+        <p>
+            Although for the same number of neutral or beneficial mutations
+            per generation, abundant species will maintain a larger number of
+            factors contributing to the variance, than will rarer species, yet this
+            is due principally to the greater range of the values of <m>z</m> available. The
+            <!-- page 95 (PDF 115) -->
+            additional factors will then have somewhat extreme gene ratios, and
+            will therefore contribute little to the measurable variance. The great
+            contrast between abundant and rare species lies in the number of
+            individuals available in each generation as possible mutants. The
+            actual number of mutations in each generation must therefore be
+            proportional to the population of the species. With mutations having
+            appreciable mutation rates, this makes no difference, for these will
+            reach an equilibrium with counterselection at the same proportional
+            incidence. The importance of the contrast lies with the extremely
+            rare mutations, in which the number of new mutations occurring
+            must increase proportionately to the number of individuals available.
+            It is to this class, as has been shown, that the beneficial mutations
+            must be confined, and the advantage of the more abundant species in
+            this respect is especially conspicuous.
+        </p>
+
+        <p>
+            The very small range of selective intensity in which a factor may be
+            regarded as effectively neutral suggests that such a condition must in
+            general be extremely transient. The slow changes which must always
+            be in progress, altering the genetic constitution and environmental
+            conditions of each species, must also alter the selective advantage of
+            each gene contrast. Slow as such changes in selective advantage must
+            undoubtedly be, the zone separating genes possessing a definite
+            selective advantage from those suffering a definite selective
+            disadvantage is so narrow, of the order of the reciprocal of the breeding
+            population, that it must be crossed somewhat rapidly. Each successful
+            gene which spreads through the species, must in some measure
+            alter the selective advantage or disadvantage of many other genes.
+            It will thus affect the rates at which these other genes are increasing
+            or decreasing, and so the rate of change of its own selective advantage.
+            The general statistical consequence is that any gene which increases
+            in numbers, whether this increase is due to a selective advantage, an
+            increased mutation rate, or to any other cause, such as a succession
+            of favourable seasons, will so react upon the genetic constitution of
+            the species, as to accelerate its increase of selective advantage if this
+            is increasing, or to retard its decrease if it is decreasing. To put the
+            matter in another way, each gene is constantly tending to create
+            genetic situations favourable to its own survival, so that an increase
+            in numbers due to any cause will in its turn react favourably upon the
+            selective advantage which it enjoys.
+        </p>
+
+        <p>
+            It is perhaps worth while at this point to consider the immense
+            <!-- page 96 (PDF 116) -->
+            diversity of the genetic variability available in a species which
+            segregates even for only 100 different factors. The total number of
+            true-breeding genotypes into which these can be combined is <m>2^{100}</m>,
+            which would require 31 figures in the decimal notation. The number
+            including heterozygotes would require 48 figures. A population of
+            a thousand million or a billion individuals can thus only exhibit the
+            most insignificant fraction of the possible combinations, even if no
+            two individuals are genetically alike. Although the combinations
+            which occur are in all only a minute fraction of those which might
+            with equal probability have occurred, and which may occur, for
+            example, in the next generation, there is beyond these a great
+            unexplored region of combinations none of which can be expected to
+            occur unless the system of gene ratios is continuously modified in the
+            right direction. There are, moreover, millions of different directions
+            in which such modification may take place, so that without the
+            occurrence of further mutations all ordinary species must already
+            possess within themselves the potentialities of the most varied
+            evolutionary modifications. It has often been remarked, and truly,
+            that without mutation evolutionary progress, whatever direction it
+            may take, will ultimately come to a standstill for lack of further
+            possible improvements. It has not so often been realized how very
+            far most existing species must be from such a state of stagnation, or
+            how easily with no more than one hundred factors a species may be
+            modified to a condition considerably outside the range of its previous
+            variation, and this in a large number of different characteristics.
+        </p>
+    </section>
 </chapter>
