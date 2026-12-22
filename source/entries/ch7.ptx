@@ -2,7 +2,1343 @@
 <!-- Original: VII. Mimicry -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Mimicry</title>
-    <p>
-        Not yet transcribed (printed pages 146-169).
-    </p>
+
+    <!-- page 146 (PDF 166) -->
+    <introduction>
+        <!-- Original: the chapter's summary list of its section titles, in small type. -->
+        <p>
+            The relation of mimicry theory to the parent theory of Natural Selection.
+            Theories of Bates and Müller.
+            Supposed statistical limitation of Müllerian theory.
+            Observational basis of mimicry theory.
+            The evolution of distastefulness.
+            The theory of saltations.
+            Stability of the gene-ratio.
+            Summary.
+        </p>
+
+        <!-- Original: one epigraph, set in italic, the author's name in small capitals. -->
+        <blockquote>
+            <p>
+                <em>If our object is to ascertain how living things have become what they are
+                <ellipsis/>, a solution can never be attained unless the details of the selective
+                process are studied at least as fully and thoroughly as the material which is
+                subjected to selection.</em>
+            </p>
+            <attribution>Poulton, 1908</attribution>
+        </blockquote>
+
+        <!-- Original: the first section, "The relation of mimicry theory to the parent theory  -->
+        <!-- of Natural Selection" in the summary list, has no printed heading; its three       -->
+        <!-- paragraphs follow the epigraph directly, so they stay in the introduction.         -->
+        <p>
+            <!-- Original: "There" opens with a small capital, typography. -->
+            There are three respects in which the theory of mimicry is of great
+            importance to the student of Natural Selection. In the first place a
+            great array of striking facts is by its means rendered intelligible under
+            the heading of a single principle; that principle being the selective
+            action of a single definite factor, usually predatism, in an insect's
+            environment, upon a single set of characters, coloration, patterning,
+            attitude at rest, mode of flight, observable in the insect itself. In our
+            ordinary state of ignorance as to the lives of wild creatures it is rare
+            to be able to particularize, as can be done in this case, either the
+            incidence of an environmental factor, or the peculiar benefits of an
+            observed morphological or physiological characteristic.
+        </p>
+
+        <p>
+            Secondly, as has been mentioned on page 54<!-- XREF: page 54 (PDF 74), in ch3 -->, it is of special
+            importance to be able to demonstrate, in any extensive group of cases, the
+            adaptive significance of the characteristics of species. For while it
+            may be true, as has been urged by Robson, that even a minute
+            morphological examination of the differences distinguishing closely
+            related species, is not usually capable of revealing to us their adaptive
+            significance in relation to their natural habitats, there can be no
+            doubt that the study of mimicry has shown in numerous instances
+            the particular environmental factor to which are to be ascribed
+            certain characteristics distinctive of nearly related species,
+            sub-species<!-- line-end "sub-" / "species": the hyphen kept; the word occurs nowhere else in the entry -->,
+            and even of local varieties.
+        </p>
+
+        <p>
+            Thirdly, it is a matter of historical interest that the theory of
+            mimicry, as the greatest post-Darwinian application of Natural
+            Selection, played an especially important part towards the end of the
+            nineteenth and the beginning of the twentieth century (when the
+            concentration of biological effort in the museums and laboratories
+            <!-- page 147 (PDF 167) -->
+            was beginning to render the conclusions of the field naturalists of an
+            earlier generation in part unintelligible), by calling constant attention
+            to the importance of ecological observations for the interpretation of
+            the material gathered in the great museums.
+        </p>
+
+        <p>
+            It will be clearly understood, from the argument of Chapter I<!-- XREF: ch1 -->, that
+            in the opinion of the author the bearings of genetical discoveries, and
+            in particular of the Mendelian scheme of inheritance, upon
+            evolutionary theory, is quite other than, and indeed opposite to, that
+            which the pioneers of Mendelism originally took it to be. These were
+            already, at the time of the rediscovery of Mendel's work, in the full
+            current of that movement of evolutionary thought, which in the
+            nineties of the last century had set in in favour of discontinuous origin
+            for specific forms. It was natural enough therefore that the
+            discontinuous elements in Mendelism should, without sufficiently critical
+            scrutiny, have been interpreted as affording decisive evidence in
+            favour of this view. Nowhere perhaps in biology has this current of
+            opinion introduced such serious discrepancies, as in the interpretation
+            of mimetic resemblance.
+        </p>
+    </introduction>
+
+    <!-- Original: unnumbered section, page 147 -->
+    <section xml:id="ch7-section-bates-muller">
+        <title>Theories of Bates and Müller</title>
+
+        <p>
+            The theory of Bates, put forward in 1861, implies no more than
+            is readily understood from the term mimicry; namely that certain
+            palatable forms, which Bates observed especially among butterflies,
+            being preyed upon by insect-eating birds, are so placed that it is
+            advantageous for them to be mistaken for other objects, especially
+            less palatable forms, which they somewhat resemble; and that the
+            selective advantage so conferred upon those individuals in whom the
+            resemblance is most complete, has led these species to become more
+            and more perfect mimics of other species inhabiting the same district,
+            relatively immune to attack, and therefore appropriate models. This
+            theory depends on the errors of the predators, but on errors of the
+            senses only, not of the judgement. The choice of food made by the
+            bird may be made by instinct, perfect, though latent, in the egg, or
+            may be the result of experience. In the latter case no account is
+            taken of the stages during which the experience is gathered, but only
+            of the final stage when the education is complete and a correct
+            judgement as to diet finally formed. The eye may still be deceived; it
+            is the essence of Bates's theory that it should be exposed to
+            deception; but errors of judgement have no place in the theory.
+        </p>
+
+        <p>
+            <!-- page 148 (PDF 168) -->
+            Whether it be supposed to be fixed by heredity, or to be open to
+            modification by experience, the judgement of the predator does impose
+            one limitation upon Bates's theory. If hereditary it must have been
+            moulded by Natural Selection, as a system of food preferences
+            advantageous to the species, and could not long continue to apply to
+            those particular situations in which the loss due to rejecting mimics
+            actually outweighed the advantage of rejecting the models. The same
+            consequence follows, only more immediately, if individual experience
+            is the basis of the judgement formed. It must be assumed, therefore,
+            that the mimics are sufficiently rare, or the models sufficiently
+            noxious, for it to be advantageous for the predator to reject the
+            models, together with a certain proportion of deceptive mimics, on
+            those occasions on which a discriminative rejection is practised; or
+            alternatively, to assume that the state of affairs observed is a transient
+            one, pending a more perfect adaptation of the predator's instincts. In
+            point of fact the conclusion was early drawn by Bates, and widely
+            accepted, that the mimic must be a comparatively rare species,
+            gaining its advantage through resemblance to a highly protected and
+            abundant species inhabiting the same region.
+        </p>
+
+        <p>
+            A limitation of a similar kind, but of a somewhat different
+            specification, is imposed by the reaction of the model. The resemblance which
+            is favourable to the mimic will be for the same reason disadvantageous
+            to the model. An individual of the model species may suffer from
+            being mistaken for a mimic, and as the probability of this is least
+            when the resemblance is least, selection will tend to modify the model
+            so as to render it different from the mimic as conspicuously as possible.
+            This situation is not essentially different from that which gives rise
+            to warning colours generally, for to be recognized as unpalatable
+            is equivalent to avoiding confusion with palatable species. Close
+            Batesian mimicry can therefore only be established if the rate of
+            modification of the model has been less than that of the mimic, and
+            this may be taken, in terms of the predominant factors of the
+            situation, to imply that the selective advantage conferred on the individual
+            mimic, exceeds the selective disadvantage suffered by the individual
+            model. Disparity in numbers is as useful in ensuring the fulfilment
+            of this condition as it is in satisfying that imposed by the feeding
+            proclivities of the predator.
+        </p>
+
+        <p>
+            The observation, which was familiar to Bates, of the close
+            superficial resemblance between very abundant, and apparently equally
+            <!-- page 149 (PDF 169) -->
+            protected, species, led Müller eighteen years later to formulate what
+            has been called the Müllerian, as opposed to the Batesian, theory of
+            mimicry, a term which it is still convenient to apply, although, as
+            Professor Poulton has pointed out, the term mimicry should in
+            strictness be confined to the theory of Bates. Müller's theory involves,
+            more than does that of Bates, a consideration of the ecological
+            situation in which the destruction of butterflies by birds actually
+            occurs. He points out that young birds, at least, do in fact learn
+            much by experience, and that during this process of self education
+            in what is and what is not good to eat, the total destruction suffered
+            by two unpalatable species will be diminished and ultimately halved,
+            if they come gradually to resemble one another so closely that the
+            lesson of avoidance learnt from the one will be equally applicable to
+            the other. An extension of the notion of education in this argument
+            was pointed out in 1915 by C. F. M. Swynnerton, who, on the basis
+            of very detailed observations, together with extensive experiments,
+            on the preferences of insect-eating birds, considers that, owing to a
+            partial failure of visual memory, the process of education is continued
+            throughout life by encountering, without necessarily attacking, the
+            aposematic types; and that the greater the numbers showing a given
+            warning colour, the more frequently is the memory reinforced, and,
+            in consequence, actually fewer mistaken attacks are made.
+        </p>
+
+        <p>
+            The Batesian mimic gains its advantage at the expense of the
+            predator which it deceives, and of the model whose life it endangers.
+            In the Müllerian system both species alike are mimic and model, each
+            reaps an advantage of the same kind, and both co-operate to confer
+            an advantage upon the predator by simplifying its education. The
+            predator which requires to frustrate the wiles of a Batesian mimic
+            should develop a keen and sceptical discrimination; while he will best
+            take advantage of the Müllerian situation by generalization, and
+            reasoning from analogy. The predator will tend to co-operate with
+            both kinds of prey to establish the Müllerian relationship, which is
+            to the advantage of all three, while model and predator will both
+            tend to diminish the advantage of the Batesian mimic, the first by
+            directly diminishing the resemblance, the other by modification of
+            feeding habits and by increasingly keen discrimination. The last
+            tendency, while diminishing the advantage of resemblance of any
+            given degree, will, however, tend to increase the degree of resemblance
+            actually attained.
+        </p>
+    </section>
+
+    <!-- page 150 (PDF 170) -->
+    <!-- Original: unnumbered section, page 150 -->
+    <section xml:id="ch7-section-statistical-limitation">
+        <title>Supposed statistical limitation of Müllerian theory</title>
+
+        <p>
+            It has been seen that the reactions of model and predator impose
+            a statistical limitation upon the theory of Bates, of which the
+            principal observable factor is the relative abundance of the species. It
+            has been supposed, and the supposition has been frequently repeated,
+            that a similar limitation inheres in the theory of Müller. In 1908
+            G. A. K. Marshall suggested that, for arithmetical reasons, of two
+            equally unpalatable species inhabiting the same region the less
+            numerous will tend to resemble the more numerous, while the more
+            numerous will not reciprocate this tendency. Marshall does not
+            suggest that the more numerous will tend to decrease the resemblance.
+            The general purport of his paper is to emphasize the Batesian as
+            opposed to the Müllerian factor in resemblance, and that principally
+            for reasons other than that under discussion. The frequent repetition
+            of his statistical argument gives this point a special importance,
+            and it will be examined here since it is eminently of the type to
+            which mathematical reasoning should be able to supply a decisive
+            answer.
+        </p>
+
+        <p>
+            When no question of degree is introduced into the discussion
+            nothing is clearer than the distinction between the Batesian and the
+            Müllerian factors. If, however, we take into consideration that
+            butterflies may exist in all degrees of palatability, and that avoidance
+            or acceptance by the predator must depend greatly upon its appetite,
+            there is some danger that the distinctness of the evolutionary
+            tendencies pointed out by these two authors may be lost in the
+            complexity of the actual biological facts. This is necessarily the case in
+            the discussion of separate aspects of Natural Selection. An
+            evolutionary tendency is perceived intuitively, and expressed in terms
+            which simplify, and therefore necessarily falsify, the actual biological
+            facts. The only reality which stands behind such abstract theories is,
+            in each case, the aggregate of all the incidents of a particular kind,
+            which can occur from moment to moment to members of a species in
+            the course of their life-histories.
+        </p>
+
+        <p>
+            In order to show how these incidents may be specified let us
+            imagine three species, occupying the same region, of which A is
+            highly unpalatable, B less so, while C is free from objectionable
+            qualities. Then all possible situations may be exhaustively classified
+            as follows (I, II, III, IV), in which, however, the alternative reasons
+            <!-- page 151 (PDF 171) -->
+            given for the occurrence of any situation (<em>a</em>, <em>b</em>, <em>c</em>), are by no means
+            exhaustive, but might conceivably be much elaborated by detailed
+            biological observations.
+        </p>
+
+        <!-- Original: the situations, set off by space above and below, each beginning a new -->
+        <!-- line with its label; kept as paragraphs with their printed labels.               -->
+        <p>
+            I. A, B, and C all liable to attack.
+        </p>
+
+        <p>
+            II. B and C liable to attack, but not A.
+        </p>
+
+        <p>
+            (<em>a</em>) A bird which, either by inheritance or sufficient experience,
+            prefers B to A is ready to attack an object recognized as B and not
+            to attack an object recognized as A.
+        </p>
+
+        <p>
+            (<em>b</em>) A bird has attacked A and found it to be unpalatable, but has
+            not yet had sufficiently impressed upon its mind the unpalatable
+            qualities of B.
+        </p>
+
+        <p>
+            III. A and C liable to attack, but not B.
+        </p>
+
+        <p>
+            (<em>c</em>) A bird has attacked B and found it to be unpalatable, but has
+            not yet had sufficiently impressed upon its mind the unpalatable
+            qualities of A.
+        </p>
+
+        <p>
+            IV. C only liable to attack.
+        </p>
+
+        <p>
+            In situation I, mimetic resemblance is without effect, while in
+            situation IV, C would gain by being mistaken for A or B, and A or B
+            would lose by being mistaken for C. C might, therefore, if the former
+            effect were to exceed the latter, become a Batesian mimic of A or B,
+            while, on the contrary, A and B would gain by emphasizing their
+            distinctive colouring, if so they could diminish the danger of confusion
+            with C. Similarly, in situation II, A loses by being mistaken for B,
+            and B gains by being mistaken for A; while in situation III the reverse
+            is the case; both A and B will seem, therefore, to be acted upon by
+            opposing tendencies, one tending towards similarity, and the other
+            towards dissimilarity. It is only when the situations are analysed
+            into their suggested causes that it is possible to indicate the resultant
+            effect.
+        </p>
+
+        <p>
+            <!-- "II(a)": the a is printed upright here, the b and c of "II(b)", "III(c)" italic (zoomed). -->
+            For this purpose we distinguish the <sq>Batesian situation</sq> II(a), from
+            the <sq>Müllerian situations</sq> II(<em>b</em>) and III(<em>c</em>), recognizing that this
+            classification need not be exhaustive. It is then seen that Batesian
+            situations are to be distinguished by (i) depending upon differences
+            of palatability and (ii) producing a <sq>Batesian tendency</sq> for B to
+            approach A and for A to recede from B. While the Müllerian
+            situations (<em>b</em>) and (<em>c</em>) do not depend upon any difference of palatability,
+            but are taken to occur whenever both species are, on occasion,
+            deemed inferior to some alternative food.
+        </p>
+
+        <p>
+            <!-- page 152 (PDF 172) -->
+            In the occurrence of situation II in which a bird will attack one
+            form, but will not attack the other, the difference between the action
+            of the Müllerian and the Batesian factor could only be discerned by
+            an observer who knew whether the bird's judgement, admittedly
+            right, was founded upon sufficient or insufficient experience. If the
+            experience is sufficient the bird would never prefer A to B (situation
+            III), consequently he would create only Batesian situations; while
+            if his experience is insufficient we must admit that it might have led
+            him to create situation III, and that even when he creates situation
+            II, that situation is none the less Müllerian. As a Batesian agent a
+            bird is always right in his judgement; as a Müllerian agent he may be
+            right, but in view of his inexperience, he has no right to be right. If
+            the bird, as is usually the case with man, has only partially
+            satisfactory grounds for his judgement, he may in the same act be both a
+            Batesian and a Müllerian agent. It is only in the statistical aggregates
+            formed by all occasions of the two appropriate kinds that the two
+            evolutionary tendencies are completely distinct. Further study and
+            thought devoted to the habits of wild animals may thus enable other
+            tendencies to be recognized.
+        </p>
+
+        <p>
+            It is not, however, obvious from the analysis developed above that
+            the net effect of (<em>b</em>) and (<em>c</em>) will be to cause a mutual, though possibly
+            unequal, approach between the two species, such as Müller inferred.
+            It is Marshall's contention that when the unpalatability is equal, the
+            less numerous species will be attracted by the greater, but the greater
+            will not be attracted by the less. Marshall does not fail to draw from
+            this conclusion a very important consequence, for, as he points out,
+            his premises lead to the inevitable result that, when a mimetic
+            similarity is once effected, the larger species will have gained the
+            smaller share, but still a share, of advantage from the association, and
+            one might be inclined to argue from this that the larger species also
+            will be led to approach this more advantageous condition. The
+            far-reaching<!-- line-end "far-" / "reaching": the hyphen of the compound kept --> conclusion is drawn that such an argument is not valid,
+            unless a continuous path from the first state to the second can be
+            shown to exist, such that the advantage increases for each step
+            along the path. Such a restriction, if necessary, would throw upon
+            the selectionist an onus of detailed demonstration, which his
+            opponent might increase indefinitely by challenging the details with
+            increasing minuteness. Even if the case of Müllerian mimicry were
+            not in itself of sufficient importance, it would be essential to examine
+            <!-- page 153 (PDF 173) -->
+            in some detail the particular case in which the argument from
+            ultimate advantage is believed to lead to an erroneous conclusion.
+        </p>
+
+        <p>
+            Marshall's argument is essentially as follows: if A and B are two
+            equally distasteful species, of which B is the less numerous, then, in
+            the absence of mistakes due to the resemblance of the two species, the
+            young birds will take a proportionately heavier toll of B than of A,
+            before they have all learnt their lesson; consequently any mutant of
+            A which resembles B will suffer more than the non-mutant type, and
+            in consequence will be eliminated. It will be seen that the mutant is
+            supposed to lose the whole of the advantage of the warning colour A,
+            and in return to receive only the less advantage of the warning colour
+            B, and this argument is indeed conclusive in showing that a mutation,
+            which leaps clear outside the protective influence of its type, will
+            suffer heavily for its rashness, even if, miraculously enough, its leap
+            lands it in the heart of the protective influence of a less numerous
+            aposeme. But what of a less violent mutation? Is it possible to gain
+            some of the advantage of resembling B without losing the whole of
+            the advantage of resembling A? Is it even possible that increased
+            shelter from aposeme B will more than counterbalance the loss from
+            decreased shelter from aposeme A? In his answer to Marshall's
+            argument Dixey puts forward a directly opposite supposition, namely
+            that a mutant of appearance intermediate between A and B, would
+            gain the full advantage of both resemblances. In fact, whereas
+            Marshall assumes that the whole of the advantage of resembling A
+            is lost before any of the advantage of resembling B is gained, Dixey
+            assumes, on the contrary, that the whole of the advantage of
+            resembling B may be gained before any advantage of resembling A is
+            lost. Both are clearly extreme assumptions; neither can be true
+            generally, and since the two assumptions lead to opposite conclusions
+            it would seem, so far as these arguments carry us, that we are faced
+            with a balance of forces of unknown magnitude, and can neither
+            assert that the Müllerian principle will work, nor that it will fail.
+        </p>
+
+        <p>
+            There remains the argument upon which Müller relied, that the
+            final condition of close resemblance being beneficial to both species,
+            both will therefore tend to approach this advantageous condition.
+            Marshall challenges the legitimacy of this argument, his reason being
+            the powerful one that he has disproved the conclusion in a particular
+            instance; as we have seen, however, Marshall's argument in the
+            chosen instance is indecisive, and the general argument from the
+            <!-- page 154 (PDF 174) -->
+            advantage of the final state is in a position to reassert its claims. If
+            it is conclusive, however, it should be possible to devise a form of
+            argument which shall show unequivocally, on the agreed postulates,
+            that the admitted Müllerian situation will in fact produce a Müllerian
+            evolutionary tendency affecting both species concerned.
+        </p>
+
+        <p>
+            Such an argument may, I suggest, be constructed by comparing
+            the fate of any deviation from the type A, not with the average of
+            that type, but with an equally conspicuous but opposite deviation.
+            It will be admitted that variations of the species A, whether due to
+            mutation or to Mendelian recombination, will be equally frequent in
+            the direction of B as in the opposite direction; we may, therefore,
+            without error, consider such variations to occur in pairs comprising
+            variations of equal magnitude, but in opposite directions.
+        </p>
+
+        <p>
+            Since they are of equal magnitude they will lose (if anything)
+            equally by failing to be recognized as typically A, but if either, or
+            both, are ever mistaken for species B, the greater benefit will certainly
+            be reaped by the variation in the direction of B. Since the whole
+            species may be regarded as made up of such pairs of variations, and
+            since in every pair selection favours the one more like B, if either is
+            favoured, the net resultant must be a modification in the direction
+            of species B.
+        </p>
+
+        <p>
+            It will be seen that the condition for the existence of a mimetic
+            tendency is that in a certain proportion of the situations in which A
+            is liable to, but B is immune against attack, members of species A
+            should, through their similarity to B, actually escape attack. This is
+            somewhat different from the condition arrived at by Professor H. H.
+            Turner, in his appendix to Poulton's <pubtitle>Memoir on Mimicry in the
+            Butterflies of Fiji</pubtitle>, 1924, who speaks of an actual overlap of the
+            variations of the two species as the condition for the efficacy of Müller's
+            statistical argument. The possibility of error on the part of the
+            predator seems an essential feature in mimicry theory, and allowance
+            can be made for it in Turner's treatment, provided we interpret his
+            distribution curves as referring, not to the objective variability of the
+            species, but to the (probably much greater) variability of the
+            predator's subjective impressions, influenced as these must often be by
+            inattention or haste, and by deceptive or insufficient illumination<mdash/>in
+            fact, by whatever circumstances conduce to error, human or avian.
+            It is rather remarkable that, on a subject so remote from direct
+            evidence as the subjective impressions of birds, we should possess
+            <!-- page 155 (PDF 175) -->
+            three good reasons for assuming an approximately normal
+            distribution: (<em>a</em>) that the reasons for which this distribution is chosen as the
+            <sq>normal law of errors</sq> can scarcely be confined to mankind, (<em>b</em>) that
+            the objective variability of a measurable character due either to
+            Mendelian segregation, or to environmental fluctuations, is usually
+            closely normal, and (<em>c</em>) that the resultant compounded of two
+            independent distributions is necessarily more normal than one, and possibly
+            than both of its components.
+        </p>
+
+        <p>
+            The argument developed above may assuredly be refuted by
+            disproving any of the biological factors assumed in the discussion. If it
+            were proved that situations never in fact arise in which a member of
+            A would survive if mistaken for B, but would perish if not so mistaken,
+            that no predator learns by experience or is ever influenced by mimetic
+            resemblances, or that such variations of A as do favour the
+            resemblance are not heritable, then the Müllerian theory of mimicry
+            would fail as an explanation of the resemblances observed. The sole
+            point established by the above reasoning is that if these biological
+            factors are admitted the resulting evolutionary tendency cannot be
+            confined to the less numerous of two species. The efficiency of
+            Müllerian selection will doubtless be greater (<em>ceteris paribus</em>) with the
+            smaller species, but the supposed statistical objection to the Müllerian
+            attraction of a larger species (or group) by a smaller is wholly fictitious.
+            <!-- "fictitious": a reader's pencil mark over the word; the print is legible (zoomed). -->
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 155 -->
+    <section xml:id="ch7-section-observational-basis">
+        <title>Observational basis of mimicry theory</title>
+
+        <p>
+            Though it would be beyond the scope of this book to attempt even
+            a general survey of the biological facts connected with mimicry; it is
+            necessary to give a very concise summary of the kinds of observational
+            data which suffice to put the theory beyond doubt as the only
+            satisfying explanation.
+        </p>
+
+        <p>
+            The number of species involved, among the insects alone, is so
+            great that in the majority of individual cases many classes of
+            appropriate observations are lacking, and the probable explanation must
+            therefore be judged from incomplete evidence, in the light of cases of
+            which more is known.
+        </p>
+
+        <p>
+            The biological reasons upon which the conclusive cases are based
+            have been developed with conspicuous success by Poulton, whose line
+            of argument I can do little more than summarize, and to whose
+            labours and inspiration the great mass of facts now accumulated is
+            principally due.
+        </p>
+
+        <p>
+            <!-- page 156 (PDF 176) -->
+            (i) Mimetic resemblances bear the hallmark of <em>adaptation</em> in the
+            multiplicity of the simultaneous modifications to which they are due.
+            This feature, as was pointed out in Chapter II<!-- XREF: ch2 -->, cannot be simply
+            exemplified, since the essence of adaptation lies in its complexity.
+            Mimetic resemblances involve colour, pattern, form, posture,
+            movement and sometimes also sound; and many of these items, if analysed,
+            are themselves highly complex. Natural Selection is the only means
+            known to biology by which <em>complex adaptations</em> of structure to
+            function can be brought about.
+        </p>
+
+        <p>
+            (ii) In addition to showing adaptation, mimetic resemblances
+            manifest a further characteristic of Natural Selection, in the variety of
+            methods by which the same end is attained. This characteristic,
+            analogous to opportunism in human devices, seems to deserve more
+            attention than it has generally received. For the mechanisms of
+            living bodies seem to be built up far less than might be expected by
+            a human inventor, on simple and effective mechanical, physical, or
+            chemical principles. On the contrary every property of the behaviour
+            of matter, however odd and extraneous it may seem, seems to have
+            been pounced upon as soon as it happened to produce a desirable
+            effect. In the case of mimicry Poulton mentions four distinct means
+            used by different species of imitating the superficial appearance of an
+            ant, and in a single mimicry group finds five different methods of giving
+            an appearance of transparency to the wings of moths and butterflies.
+        </p>
+
+        <p>
+            In addition to these two features characteristic of Natural Selection
+            generally, three classes of facts are available to establish the
+            particular requirements of mimicry theory.
+        </p>
+
+        <p>
+            (iii) Mimetic resemblances in general are not to be explained by
+            systematic affinity. Striking cases occur between different classes of
+            animals. Wheeler describes a case of tactile mimicry in which a mite
+            imposes upon the instincts of certain blind ants, by mimicking with
+            its anterior legs those movements of the antennae, by means of which
+            ants obtain food one from the other. Obviously the more closely
+            allied are the organisms which show resemblance, the more frequently
+            are homologous parts utilized in its elaboration, and the more care
+            is needed to demonstrate that a superficial resemblance has been
+            imposed upon or has prevented an initial divergence in appearance.
+        </p>
+
+        <p>
+            (iv) Mimetic resemblances are not accompanied by such additional
+            similarities as do not aid in the production, or strengthening, of a
+            superficial likeness.
+        </p>
+
+        <!-- The two coloured plates are bound here, between pages 156 and 157 (PDF 177-182): -->
+        <!-- PDF 177 blank; PDF 178 a leaf describing Plate II; PDF 179 Plate II; PDF 180     -->
+        <!-- blank; PDF 181 Plate I (the book's frontispiece, bound out of place); PDF 182     -->
+        <!-- blank.  They are kept here, in the order of the scan.                            -->
+
+        <!-- unnumbered leaf facing Plate II (PDF 178) -->
+        <!-- Original: the description of Plate II, printed on the leaf before it; the same  -->
+        <!-- text is printed again on p. xiv (entry plates-description).  The figure labels  -->
+        <!-- ("Figs. 1-3.", "Figs. 1a-3a.", "Fig. 4.") are in small capitals, typography.     -->
+        <paragraphs xml:id="ch7-plate-2-description">
+            <title>Plate II</title>
+
+            <p>
+                <!-- Original: a centred line in small capitals. -->
+                All the figures are of the natural size
+            </p>
+
+            <p>
+                Figs. 1<ndash/>3. The head of the abundant East African Acraeine butterfly
+                <em>Acraea zetes acara</em>, Hew., as seen from the front (1), from above (2) and
+                the side (3), showing that the palpi, which are inconspicuous in most
+                butterflies, are a prominent feature with their orange colour displayed
+                against the black background.
+            </p>
+
+            <p>
+                Figs. 1a<ndash/>3a. Similar aspects of the head of the Nymphaline butterfly
+                <em>Pseudacraea boisduvali trimenii</em>, Butler, a mimic of <em>A. z. acara</em> and found
+                in the same part of Africa. It is evident that the resemblance here
+                extends to the exceptionally emphasized feature, as was observed in the
+                American examples shown in Figs. 6 and 7 of <xref ref="ch7-plate-1" text="custom">Plate I</xref>.
+            </p>
+
+            <p>
+                Fig. 4. <em>Danaida tytia</em>, Gray, a conspicuous Oriental Danaine butterfly
+                taken with its mimic (Fig. 5) in the Darjiling district.
+            </p>
+
+            <p>
+                Fig. 5. <em>Papilio agestor</em>, Gray, a swallowtail butterfly mimicking the pattern
+                of <em>tytia</em>.
+            </p>
+
+            <p>
+                Fig. 6. <em>Neptis imitans</em>, Oberth., a Nymphaline butterfly from S. W. China,
+                mimicking the geographical form of <em>D. tytia</em> which is found in the same
+                area.
+            </p>
+
+            <p>
+                <!-- Original: indented under the entry for Fig. 6. -->
+                Thus these two butterflies of widely separated groups both mimic this
+                peculiar Danaine pattern.
+            </p>
+
+            <p>
+                The butterflies and moths here represented illustrate by single examples
+                the widespread mimicry of the chief distasteful families in the tropics<mdash/>on
+                <xref ref="ch7-plate-1" text="custom">Plate I</xref> the Ithomiinae (Fig. 6) and Heliconinae (Fig. 4) of the New World;
+                on <xref ref="ch7-plate-2" text="custom">Plate II</xref>, the Danainae (Fig. 5), and Acraeinae (Figs. 1<ndash/>3) of the Old.
+                <!-- "the": the t is damaged in the print (PDF 178, last line). -->
+            </p>
+        </paragraphs>
+
+        <!-- Original: Plate II, PDF 179, unnumbered page; coloured.  PreTeXt numbers it 7.1.  -->
+        <!-- Caption printed "PLATE II. MODELS AND MIMICS IN AFRICAN (Figs. 1-3a) AND ORIENTAL -->
+        <!-- (Figs. 4-6) INSECTS", capitals with "Figs." in italic.                            -->
+        <figure xml:id="ch7-plate-2">
+            <caption>Models and mimics in African (<em>Figs.</em> 1<ndash/>3a) and Oriental (<em>Figs.</em> 4<ndash/>6) insects</caption>
+            <image source="ch7-figure-1" width="80%">
+                <description>
+                    <p>
+                        A coloured plate of insects on a cream ground, each numbered. Across the top,
+                        small heads of butterflies with long antennae: on the left 1 (from the front),
+                        2 (from above) and 3 (from the side), black with orange palpi; on the right the
+                        matching views 1a, 3a and 2a, also black with orange palpi. Below them three
+                        large butterflies with wings spread, one above another: 4, black-bordered wings
+                        with pale bluish-white panels and dark brown hind-wing margins; 5, a larger
+                        butterfly with the same pattern of blue-grey panels on black and reddish-brown
+                        hind wings; 6, a smaller butterfly with a similar black and pale blue-grey
+                        pattern and brown hind wings. The initials O.F.T. are at the bottom right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Plate I, PDF 181, unnumbered page; coloured.  PreTeXt numbers it 7.2.   -->
+        <!-- Caption printed "PLATE I. MODELS AND MIMICS IN AUSTRALIAN (Figs. 1-3) AND        -->
+        <!-- TROPICAL AMERICAN (Figs. 4-7) INSECTS".  The book's frontispiece (see p. xiii),   -->
+        <!-- bound here, after Plate II, in the scanned copy.                                  -->
+        <figure xml:id="ch7-plate-1">
+            <caption>Models and mimics in Australian (<em>Figs.</em> 1<ndash/>3) and tropical American (<em>Figs.</em> 4<ndash/>7) insects</caption>
+            <image source="ch7-figure-2" width="80%">
+                <description>
+                    <p>
+                        A coloured plate of insects on a cream ground, each numbered. At the top, 1, a
+                        wasp with orange-brown body, a black band on the abdomen and pale amber wings;
+                        2, a smaller beetle with its wings spread, orange and black, of the same
+                        colouring; 2a, the beetle's abdomen alone, from above; 3, a longer beetle with
+                        an orange and black banded abdomen and spread wings. Below, four butterflies
+                        and moths with wings spread: 4, a butterfly with black wings, a band of
+                        yellow spots near the fore-wing tips and red-orange rays across the wings;
+                        5, a moth of almost the same pattern; 6, a butterfly with black wings marked
+                        with large pale yellowish translucent panels and a long body; 7, a moth with
+                        the same pattern of pale panels on black, with white spots on the thorax. The
+                        initials O.F.T. are at the bottom right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            <!-- page 157 (PDF 183) -->
+            (v) Mimetic resemblances occur between species inhabiting the
+            same region, appearing at the same seasons and hours, and having
+            frequently been captured flying together.
+        </p>
+
+        <p>
+            It should be added that it is not necessary, in order to establish the
+            mimetic character of a resemblance, that all of these five classes of
+            evidence should be available. Evidence under class (i) alone may be
+            sufficiently strong to exclude all reasonable doubt. Although that
+            under (iii), (iv), and (v) is of great value as independent corroboration,
+            no one item of it is necessarily present in all mimetic examples. The
+            importance of the facts grouped under (ii) lies not in their value as
+            evidence for individual cases, but in the comparative and systematic
+            survey of the phenomenon of mimicry as a whole.
+        </p>
+
+        <p>
+            Plates <xref ref="ch7-plate-1" text="custom">I</xref> and <xref ref="ch7-plate-2" text="custom">II</xref>, from examples chosen by Professor Poulton, will
+            serve to exemplify the kinds of superficial similarities, which form
+            the observational basis of the theory. While these are sufficient to
+            illustrate some characteristics of the evidence, familiarity with the
+            living animal and its ecological associates is of special importance in
+            these studies.
+        </p>
+
+        <p>
+            To distinguish whether an observed resemblance is to be ascribed
+            to the Batesian or to the Müllerian evolutionary tendencies, or to
+            both acting simultaneously, or, as in the case of the ant parasites
+            mentioned above, to some distinct type of selective action, appears
+            to be a much more difficult matter. Although Müllerian selection,
+            unlike that of Bates, causes a mutual approach of the two species;
+            we can scarcely expect that their modifications will be sufficiently
+            nearly equal, save in a small minority of cases, for both to be made
+            apparent by comparison with related species. In the majority of
+            cases modification will be manifest on phylogenetic grounds only in
+            those species which have become most rapidly modified. The criterion
+            of palatability seems even more difficult to apply; for though the
+            principle of Bates is excluded when two species are actually equally
+            acceptable or unacceptable, to demonstrate such equality with
+            sufficient precision to exclude differential predatism, and to
+            demonstrate it with respect to the effectual predatory population, would
+            seem to require both natural knowledge and experimental refinement
+            which we do not at present possess. It is perhaps from the lack of
+            more clearly decisive means of discrimination, that reliance has been
+            placed upon observations of relative abundance, which, though
+            clearly relevant to the problem, are not in themselves sufficient to
+            <!-- page 158 (PDF 184) -->
+            supply a final test. Batesian mimicry by a more numerous of a less
+            numerous form, cannot be excluded as impossible on purely
+            theoretical grounds; for if the model were extremely noxious or the mimic
+            a not particularly valuable source of food, the motive for avoidance
+            may be but little diminished by the increase of the mimic. Moreover
+            it is not so much abundance relative to the entomological collector,
+            as abundance relative to selective agents of unknown species, and
+            whose habits and times of feeding are therefore also unknown, which
+            has to be considered, when this argument is used to exclude the
+            Batesian principle. Equally, demonstrable differences in palatability
+            do not, as has been seen, serve to exclude the Müllerian factor, the
+            potency of which appears to be manifest when similar warning
+            patterns are adopted by a group of several different and remotely
+            related species in the same district.
+        </p>
+
+        <p>
+            A distinction between the kind of resemblance attained by the
+            Batesian and Müllerian factors might be theoretically inferred in
+            cases in which the group of predators is confronted with only one or
+            the other type of resemblance. Since the Batesian resemblance is
+            deceptive, it should extend to every observable character, at least
+            in so far that no conspicuous differences remain by which the mimic
+            might be distinguished from the model. This is not a necessity for the
+            warning colours developed by Müllerian selection; for these it might
+            suffice that a single conspicuous character should induce the predator
+            to classify the object viewed as unpalatable. Thus conspicuously
+            different insects may enjoy the advantages of Müllerian selection
+            provided they display in common any one conspicuous feature,
+            whereas Batesian mimics should show at least some resemblance to their
+            models in all features.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 158 -->
+    <section xml:id="ch7-section-distastefulness">
+        <title>The evolution of distastefulness</title>
+
+        <p>
+            An important question raised by both the Batesian and the Müllerian
+            theories of mimicry concerns the process by which nauseous flavours,
+            as a means of defence, have been evolved. Most other means of
+            defence such as stings, or disagreeable secretions and odours, are
+            explicable by increasing the chance of life of the individuals in which
+            they are best developed, or of the social community to which they
+            belong. With distastefulness, however, although it is obviously
+            capable of giving protection to the species as a whole, through its
+            effect upon the instinctive or acquired responses of predators, yet since
+            <!-- page 159 (PDF 185) -->
+            any individual tasted would seem almost bound to perish, it is difficult
+            to perceive how individual increments of the distasteful quality,
+            beyond the average level of the species, could confer any individual
+            advantage.
+        </p>
+
+        <p>
+            The gregarious habit of certain larvae supplies a possible solution
+            of the problem, if we are willing to accept the view that the distasteful
+            quality of the imago, which warning colours are so well adapted to
+            advertise, is itself merely a by-product due to the persistence of
+            nauseous substances acquired through the protection afforded to the
+            larva. For, although with the adult insect the effect of increased
+            distastefulness upon the actions of the predator will be merely to
+            make that individual predator avoid all members of the persecuted
+            species, and so, unless the individual attacked possibly survives, to
+            confer no advantage upon its genotype, with gregarious larvae the
+            effect will certainly be to give the increased protection especially to
+            one particular group of larvae, probably brothers and sisters of the
+            individual attacked. The selective potency of the avoidance of
+            brothers will of course be only half as great as if the individual itself
+            were protected; against this is to be set the fact that it applies to the
+            whole of possibly a numerous brood. There is thus no doubt of the
+            real efficacy of this form of selection, though it may well be doubted
+            if all cases of insect distastefulness can be explained by the same
+            principle.
+        </p>
+
+        <p>
+            Professor Poulton has informed me that distasteful and warningly
+            coloured insects, even butterflies, have such tough and flexible bodies
+            that they can survive experimental tasting without serious injury.
+            Without the weight of his authority I should not have dared to
+            suppose that distasteful flavours in the body fluids could have been
+            evolved by the differential survival of individuals in such an ordeal.
+            The effect of selection on gregarious larvae, while not excluding
+            individual selection of the imago, provides an alternative which will
+            certainly be effective in a usefully large class of cases.
+        </p>
+
+        <p>
+            The institution of well defined feeding territories among many
+            birds in the breeding season makes it possible to extend the effect
+            produced on gregarious larvae to other cases in which the larvae,
+            while not gregarious in the sense of swarming on the same plant, are
+            yet distributed in an area which ordinarily falls within the feeding
+            territory of a single pair. The selective effect in such cases will be
+            diluted in so far as larvae of other broods may fall within the same
+            <!-- page 160 (PDF 186) -->
+            territory, and will share in the advantage or disadvantage occasioned
+            by the high or low development of distastefulness of any larvae
+            tasted within this area. Such dilution will certainly make slower the
+            evolution of distastefulness, its speed, if we oversimplify the problem
+            by supposing that a number of broods chosen at random share a
+            common reputation, being inversely proportional to the number of
+            broods; dilution of a selective effect, should, however, not be confused
+            with a counteracting tendency, which might bring progress to a
+            standstill. The laying habits of several moths with conspicuous,
+            though scattered, larvae deserve attention in this respect.
+        </p>
+
+        <p>
+            The view that nauseous flavours have generally been acquired by the
+            effects of selection acting upon related larvae living in propinquity,
+            implies that gregariousness, or equivalent habits, were formerly used
+            by species which are now distasteful, though it does not imply that
+            species with distasteful and even conspicuous larvae should
+            necessarily have retained the gregarious habit; for the advantages of this
+            habit, among which we may surmise (i) the reduced exposure of the
+            female during oviposition, and (ii) in the case of distasteful and
+            conspicuous larvae the advantage of increased protection from
+            predators, will not always counterbalance the disadvantage
+            sometimes entailed by a depletion of the food-supply. We may, however,
+            fairly infer that if gregarious or equivalent habits are a necessary
+            condition for the development of protective flavours, and if the
+            possession of such flavours gives an added advantage, both to the
+            gregarious habit, and to conspicuous coloration, then some
+            association should be observable in nature between the conspicuousness of
+            the larvae, and the habit of laying the whole brood either in great
+            numbers on a single plant, or on neighbouring plants. The subject
+            is one on which a comprehensive summary of the biological facts is
+            much to be desired. I am indebted to Professor Poulton and Dr
+            A. D. Imms for the following instances.
+        </p>
+
+        <p>
+            <!-- "Zygaera bucephala": as printed (zoomed). -->
+            The Buff-tip moth <em>Zygaera bucephala</em> is distasteful alike as larva,
+            pupa, and imago. The caterpillar is conspicuously yellow and black
+            and strikingly gregarious, the pupa is brown and buried, though
+            equally distasteful, and the perfect moth is a beautiful example of
+            cryptic coloration. Since the distastefulness is thus only advertised
+            in the larval stage it may well have been developed by selection in
+            this stage only, a process certainly facilitated by its gregarious habits.
+            The Gothic moth, <em>Mania typica</em> is also unpalatable at all stages; in
+            <!-- page 161 (PDF 187) -->
+            this case the larvae are not conspicuous, but feed when small in
+            companies on the under sides of leaves.
+        </p>
+
+        <p>
+            <!-- "Onethocampa": printed with a capital O (zoomed at 600 dpi), not C. -->
+            The hairy rather brightly coloured caterpillars of <em>Onethocampa
+            processionea</em> live in communal webs. When they have eaten the
+            foliage enclosed in the web they march out in large <sq>processions</sq>, and
+            seek out a site for a new web. When older they sally out at dusk and
+            break into small parties to feed, returning to the communal web
+            before daylight; they seem instinctively to avoid solitude as if it
+            were a danger. These caterpillars exhibit a number of features, the
+            web, the avoidance of daylight, and the fear of solitude, each of
+            which may be interpreted as affording some measure of protection
+            against different predators.
+        </p>
+
+        <p>
+            Conspicuous larvae of butterflies and moths are generally
+            gregarious though not always so. An apparent exception is afforded by
+            the Magpie moth <em>Abraxas grossulariata</em> of which the larvae feed
+            separately; the eggs, however, are laid in groups, and the larvae are
+            numerous on the same bush, or on adjacent bushes. <em>Anosia plexippus</em>
+            however, scatters her eggs, although she has solitary, inedible,
+            conspicuous, larvae. This is probably true of many Danaines.
+        </p>
+
+        <p>
+            True gregariousness seems to be characteristic of distasteful species
+            which fly over considerable distances, while those with sluggish
+            females may have scattered, though not widely scattered larvae.
+        </p>
+
+        <p>
+            An instructive case is afforded by the Peacock and Tortoise-shell
+            butterflies, <em>Vanessa</em>, and related genera. These are swift fliers, and
+            their larvae might, therefore, be widely scattered. In the true genus
+            <em>Vanessa</em> the larvae are conspicuous, and the eggs are laid in batches,
+            whereas in the Painted Lady <em>Cynthia cardui</em>, and the Red Admiral
+            <em>Pyrameis atalanta</em>, formerly placed in <em>Vanessa</em>, the larvae are partly
+            concealed and the eggs are laid singly.
+        </p>
+
+        <p>
+            Larvae of many Chrysomelid beetles are gregarious, and some of
+            these at least are notably distasteful.
+        </p>
+
+        <p>
+            Of Saw-fly larvae Cameron says those <sq>which give out secretions
+            or fetid odours are gregarious, several feeding on the same leaf, often
+            ranged in a row with their bodies stuck out in the air. They have
+            nearly always bright colours</sq>. The advantage of gregariousness in
+            strengthening these means of defence is obvious; they may be
+            regarded as developments of the passive defence afforded by nauseous
+            flavours, and it is in the initial stages of this development that the
+            gregarious habit seems to supply the condition for effective selection.
+        </p>
+
+        <p>
+            <!-- page 162 (PDF 188) -->
+            In general it may be said that the observational facts in this field
+            are consistent with, and lend some support to the view, that, whereas
+            offensive flavours supply the condition for the evolutionary
+            development of warning colours, and presumably also of warning odours, the
+            condition for the evolutionary development of offensive flavours,
+            which may equally characterize all stages of the life history, is to be
+            found in the gregariousness or propinquity of larvae of the same
+            brood, and therefore of somewhat highly correlated genetic
+            constitution. A much wider knowledge of the observational facts than the
+            author possesses would, however, be needed, before it could be
+            asserted that no alternative view would suffice to explain the evolution
+            of distastefulness, as a means of defence.
+        </p>
+
+        <p>
+            The principle deduced in this section of the selective advantage
+            shared by a group of relatives, owing to the individual qualities of one
+            of the group, who enjoys no personal selective advantage, is analogous
+            to the situation which arises in human communities, in the tribal
+            state of organization, in the selection of the group of qualities which
+            may be summed up as heroism. The ideal of heroism has been
+            developed among such peoples considerably beyond the optimum of
+            personal advantage, and its evolution is only to be explained, in
+            terms of known causes, by the advantage which it confers, by repute
+            and prestige, upon the kindred of the hero. The human situation,
+            which will be analysed in more detail in Chapter XI<!-- XREF: ch11 --> is, however,
+            certainly complicated by sexual selection, of which there is no
+            evidence in the case of the evolution of distasteful qualities in insects.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 162 -->
+    <section xml:id="ch7-section-saltations">
+        <title>The theory of saltations</title>
+
+        <p>
+            In his book on <pubtitle>Mimicry in Butterflies</pubtitle>, 1915, Punnett repeats
+            Marshall's argument, and concludes without reservation that Müllerian
+            mimicry of a less numerous by a more numerous species is excluded
+            by it. At first sight the argument appears irrelevant to Punnett's
+            main contention of the inadequacy of Natural Selection to produce
+            adaptations, for he evidently, unlike Marshall, would reject also both
+            Batesian mimicry, and the Müllerian mimicry of the more numerous
+            by the less numerous species. Nevertheless, it would not be altogether
+            fair to regard Punnett's citation of Marshall's argument as a merely
+            extraneous addition to his indictment, such as by arousing suspicion
+            of error, though on an irrelevant issue, might serve to secure a verdict
+            on the main count; on the contrary, Marshall's argument plays a
+            <!-- page 163 (PDF 189) -->
+            small yet essential part in his destructive argument derived from
+            mimicry rings. The case of two presumably palatable female types
+            each quite unlike the corresponding males, which males are unlike
+            each other, is chosen to illustrate this difficulty. The two females
+            show an apparent mimetic resemblance to three other butterflies,
+            two regarded as definitely unpalatable and the third as doubtfully so.
+            Assuming that the non-mimetic males represent the former
+            appearance of the two mimetic females, it is asked how the latter have come
+            to resemble the distasteful members of the ring. Granted that these
+            models might once have been not unlike in appearance to one of these
+            males it can scarcely be assumed that they ever resembled both,
+            either simultaneously or consecutively; but unless such a resemblance
+            formerly existed a <em>gradual</em> mimetic evolution is precluded, and we
+            should be forced to admit that the mimetic females arose as sports or
+            saltations totally unlike their mothers.
+        </p>
+
+        <p>
+            It will be seen that for Punnett's argument on this important
+            point, the gradual and mutual convergence of two or more different
+            warning colours must be wholly excluded, for if the possibility of such
+            a process is admitted, the difficulty of imagining a continuous sequence
+            of changes entirely disappears, while on the contrary the assumption
+            of discontinuity becomes a burden upon the theory, involving as it
+            does the definite improbability of hitting off a good resemblance at
+            one shot. Consequently Marshall's argument, which Punnett seems
+            to have taken as reimposing all the limitations of the Batesian
+            situation, plays an essential part in the argument in favour of
+            saltations; so essential indeed that it seems impossible to repair the breach
+            made by its removal.
+        </p>
+
+        <p>
+            The case for saltations as presented by Punnett was not entirely
+            negative and destructive in character; it embodied one (then)
+            recently discovered fact of considerable interest, namely that the
+            differences between the three forms of the trimorphic female of
+            <em>Papilio polytes</em> could be ascribed to two Mendelian factors, both
+            limited in their obvious effects to the female sex, and one apparently
+            necessary for the manifestation of the second.
+        </p>
+
+        <p>
+            This fact is of importance as indicating the mechanism by which
+            a clear polymorphism is maintained; it shows that polymorphism in
+            this case, and probably in similar cases, is dependent on one or more
+            Mendelian factors the function of which is to switch on one or other
+            of the possible alternatives, just as the more widespread dimorphism
+            <!-- page 164 (PDF 190) -->
+            of sex is also dependent upon the Mendelian mechanism. In some
+            groups, e. g. <em>Drosophila</em> and Man, a whole chromosome is utilized in
+            the process of sex determination, in some fishes, on the contrary,
+            crossing over has been found to occur between the <sq>sex-chromosomes</sq>
+            in the heterogametic sex, whether male as in <em>Lebistes</em>, or female as
+            in <em>Platypoecilus</em>; in fishes it appears that we ought more properly to
+            speak of the sex-gene rather than the sex-chromosome as the agent
+            of sex determination. The passage from the one condition to the
+            other, by the cessation of crossing over, presents no inherent
+            difficulties, especially as Mendelian factors are known which expedite or
+            inhibit crossing over. The reason for such a change is not so obvious,
+            but since both systems are found still in use, it is probable that each
+            has, upon particular conditions, its own advantages.
+        </p>
+
+        <p>
+            The core of Punnett's argument in favour of the production of
+            mimetic forms by saltations lies in the Mendelian behaviour of the
+            polymorphic females, for it is argued that these Mendelian factors
+            must have arisen originally as mutations, and seeing that the different
+            forms demonstrably differ by only single factor differences, these
+            types must have sprung into existence each at a single leap.
+            Convincing as this argument at first sight seems, we should, nevertheless,
+            at once recognize our fallacy if we argued that because the sex
+            difference in the fish <em>Lebistes</em> is apparently determined by a single
+            factor, therefore a female fish of that genus, with the appropriate
+            adaptations of her sex had arisen by a single saltation from a male of
+            the same species! Or <em>vice versa</em>. In this case we are freed even from
+            the necessity of rejecting the supposed saltation as improbable, for
+            since the reproduction of the species requires the co-operation of both
+            sexes, we may be certain that the origin of the sex factor antedated
+            the evolution of separate sexes, and has presumably persisted, in
+            its function of switch, unchanged during the whole course of the
+            evolutionary development of these two types.
+        </p>
+
+        <p>
+            The example of sex emphasizes strongly the fact, which is becoming
+            more and more appreciated as genetical research is more applied to
+            complex and practical problems, that it is the function of a Mendelian
+            factor to decide between two (or more) alternatives, but that these
+            alternatives may each be modified in the course of evolutionary
+            development, so that the morphological contrast determined by the
+            factor at a late stage may be quite unlike that which it determined
+            at its first appearance. The inference, therefore, that because a single
+            <!-- page 165 (PDF 191) -->
+            factor determines the difference between a mimetic and a male-like
+            form in <em>P. polytes</em>, therefore the mimetic form arose fully developed
+            by a single mutation, is one that cannot fairly be drawn; it requires, in
+            fact, the gratuitous assumption that no evolutionary change has taken
+            place in either of the two alternative forms since the dimorphism
+            was first established.
+        </p>
+
+        <p>
+            Certain genetical experiments have demonstrated that genetic
+            changes of the kind here considered are compatible with a purely
+            Mendelian scheme of inheritance. In rats, the hooded (black and
+            white) pattern is a simple recessive to the <sq>self</sq> or <sq>solid</sq> coloration;
+            the case is probably parallel to the <sq>Dutch</sq> pattern in rabbits, and
+            the <sq>recessive pied</sq> in mice. In studying variations in the hooded
+            pattern Castle found that by selection it was easy to obtain strains
+            of hooded rats which were almost entirely black, and other strains
+            almost entirely white, and equally, of course, a large number of
+            stable patterns of an intermediate character. All these types of
+            <sq>hooded</sq> behaved, as before selection, as simply recessive to
+            self-colour<!-- line-end "self-" / "colour": the hyphen kept; the compound occurs nowhere else in the entry -->.
+            Two possible explanations were put forward; the first
+            possibility was that the modification produced by selection lay in the
+            hooded gene, that, in fact, selection had sorted out from a large
+            number of slightly differing allelomorphs, those favouring much or
+            little pigmentation, and consequently that the surviving hooded
+            genes were different from those prevalent before selection. The
+            second possibility was that the hooded gene was invariable in
+            character, but that the pigmented area depended also on the co-operation
+            of other genes, so-called modifying factors, and that the change in the
+            hooded pattern was the result of selection among the alternatives
+            presented by these modifiers, of those types which developed larger
+            or smaller pigmented areas respectively. A crucial experiment was
+            devised to decide between these possibilities. Rats of both selected
+            lines were bred back to unselected selfs, the young were inbred, and
+            the hooded pattern was recovered in the grandchildren; if the
+            modification had taken place in the hooded gene the recovered hooded
+            rats would have received fully modified hooded genes, and must have
+            been as dark, or as light, as the hooded line from which they were
+            obtained; but, if other factors were responsible, the hooded
+            grandchildren would have received these equally from their self and from
+            their hooded grand-parents, and would consequently be less extremely
+            dark or light than the latter. The second alternative was proved to
+            <!-- page 166 (PDF 192) -->
+            be correct, the modification being readily transmitted by self rats
+            which contained no hooded gene. The gene, then, may be taken to be
+            uninfluenced by selection, but its external effect may be influenced,
+            apparently to any extent, by means of the selection of modifying
+            factors.
+        </p>
+
+        <p>
+            Unless these analogies are wholly misleading, we should suppose
+            that the factors H and R which Fryer found to determine the
+            differences between the polymorphic forms of <em>P. polytes</em>, each arose
+            suddenly by a mutation, and that the new genes so produced have
+            been entirely unmodified since their first appearances. On the other
+            hand, we should see no reason whatever on genetic grounds to believe
+            that the combination HHrr on its first appearance at all closely
+            resembled the modern form <em>polytes</em>, or was an effective mimic of <em>P.
+            aristolochiae</em>; nor that the combination HHRR resembled the modern
+            form <em>romulus</em>, or was an effective mimic of <em>P. hector</em>. The gradual
+            evolution of such mimetic resemblances is just what we should expect
+            if the modifying factors, which always seem to be available in
+            abundance, were subjected to the selection of birds or other predators.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 166 -->
+    <section xml:id="ch7-section-stability">
+        <title>Stability of the gene-ratio</title>
+
+        <p>
+            It should be emphasized that there is nothing in the argument
+            developed above which helps to explain polymorphism itself. The
+            phenomenon is sufficiently uncommon to suggest that it must always
+            owe its origin to some rather special circumstances; however, the
+            Mendelian character of the phenomenon does suggest one short step
+            in the direction of a solution, namely, that the underlying condition
+            for its development is that the proportionate numbers of the genes
+            of some Mendelian factor, having a fairly marked effect, should be in
+            stable equilibrium, such as that considered in Chapter V<!-- XREF: ch5 -->.
+        </p>
+
+        <p>
+            Stabilizing selection can scarcely be other than exceptional, yet it
+            may be expected to arise in several ways. A Batesian mimic, for
+            example, will receive less protection, the more numerous it is in
+            comparison with its model; a dimorphic Batesian mimic will therefore
+            adjust the numbers of its two forms, if these are dependent upon a
+            single Mendelian factor, until they receive equal protection; any
+            increase in the numbers of one form at the expense of the other would
+            diminish the advantage of the former and increase that of the latter,
+            thus producing a selective action tending to restore the original
+            proportion. A mimic, owing its advantage to Müllerian situations
+            <!-- page 167 (PDF 193) -->
+            only, should not be dimorphic unless additional causes of stability
+            are at work, for apart from these the selection produces an unstable
+            equilibrium, from which the ratio will continue to depart until one
+            or other type is exterminated.
+        </p>
+
+        <p>
+            A second form of stabilizing action is found in reproductive
+            selection. The stable ratio of the sexes is clearly due to this cause, as
+            is that of the thrum-eyed and pin-eyed primroses. It is interesting to
+            note that Fryer, in his breeding experiments with <em>Papilio polytes</em>
+            observed numerous cases of sterile unions, which suggested to him
+            <!-- "to": the o carries a speck below it in the print (zoomed). -->
+            the possible existence of <sq>illegitimate</sq> pairings. One of the simplest
+            possibilities of this type is a merely greater fertility of the
+            heterozygous as compared to the homozygous condition.
+        </p>
+
+        <p>
+            It should perhaps be noted that Gerould's work, on the dominant
+            white observed in the female of several species of <em>Colias</em>, also reveals
+            some peculiar features suggestive of a stability mechanism governing
+            <!-- "some": the final e is broken in the print (zoomed at 600 dpi). -->
+            the yellow-white gene-ratio. Gerould reports that great difficulties
+            were encountered in obtaining the homozygous white types, these
+            difficulties being evidently connected with the occurrence of a closely
+            linked lethal factor. When pure white broods had been obtained,
+            from a strain apparently freed from the lethal, the failure of the males
+            to mate caused the introduction of wild males, and these were found
+            to bring in the lethal factor. The fact that this particular lethal is
+            apparently not rare in nature, although we should expect it to die out
+            somewhat rapidly, suggests that a stabilizing system must be present.
+            The genetic complexities are not fully elucidated, for certain types
+            of mating seem regularly to give an abnormal sex-ratio (3 ♀ : 2 ♂).
+            It is interesting in connexion with the modifying effects of selection,
+            that Gerould notes the occurrence of a fluctuating tinge of yellow
+            on the wing of the genetically white female, and ascribes its variability
+            to secondary factors.
+        </p>
+
+        <p>
+            Both the white form in <em>Colias</em> and the two mimetic forms of
+            <em>polytes</em> are confined to the females, and in both sexes the mutant
+            form is dominant to the older gene from which it presumably arose.
+            This circumstance, together with the probability in both cases of
+            stability of the gene ratio, suggests that the mutant <em>form</em> enjoys a
+            selective advantage, and has for this reason been acquired by the
+            heterozygote, and that the selective disadvantage of the mutant gene
+            is confined to the reproductive factor of genetic lethality or sterility
+            associated with the mutant homozygote. In the case of the mimetic
+            <!-- page 168 (PDF 194) -->
+            forms of <em>P. polytes</em>, their selective advantage had already been
+            inferred by students of mimicry, though whether the white <em>Colias</em> can
+            be brought under the same principle appears to be doubtful. If,
+            however, this surmise as to the causes of genetic stability should be
+            proved correct, these and analogous cases should provide an
+            unexampled opportunity of actually assessing the magnitude of a
+            particular selective agency in nature. For reproductive causes of selection,
+            especially if dependent on absolute sterility or lethality, should be
+            capable of experimental demonstration and measurement, and their
+            selective efficacy can be calculated from the frequencies with which
+            the alternative genes, or gene combinations, are found in nature.
+            They should then form a measurable standard to which the efficacy
+            of mimetic selection, against which they must be balanced, can be
+            equated, and even its local variation examined. The importance of
+            such a direct determination need scarcely be emphasized; the
+            hindrances to free reproduction in these groups have appeared
+            hitherto merely as an obstacle impeding the Mendelian analysis of the
+            polymorphic forms; it is much to be hoped that, in view of the
+            application outlined above, their elucidation may, in future studies,
+            be made a principal object of research.
+        </p>
+
+        <p>
+            Whatever be the cause to which a factor owes its stability, any
+            species in which a stable factor occurs will be potentially dimorphic,
+            and permanently so unless in changed conditions the stability can be
+            upset. If, in this condition, selection favours different modifications
+            of the two genotypes, it is clear that it may become adaptively
+            dimorphic by the cumulative selection of modifying factors, without
+            alteration of the single-factor mechanism by which the dimorphism
+            is maintained.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 168 -->
+    <section xml:id="ch7-section-summary">
+        <title>Summary</title>
+
+        <p>
+            <!-- Original: the first paragraph is set without an indent. -->
+            The theory of mimicry is of special interest for the student of Natural
+            Selection, as affording examples of the adaptive significance of
+            specific and varietal differences, and by reason of the great disparity
+            between the views formed by the pioneers of Mendelism and those of
+            selectionists.
+        </p>
+
+        <p>
+            The theory of Bates involves errors only of the senses of the
+            predator; it is subject to limitations imposed by the evolutionary
+            reactions of both predator and model. The theory of Müller involves
+            errors both of the senses and of the judgement; the predator and both
+            <!-- page 169 (PDF 195) -->
+            species of prey are all subject to evolutionary tendencies favourable
+            to Müllerian mimicry.
+        </p>
+
+        <p>
+            The statistical limitation of Müllerian mimicry put forward by
+            Marshall is based on insecure reasoning, and on examination is found
+            to be wholly imaginary.
+        </p>
+
+        <p>
+            The observational bases for mimicry theory may be analysed into
+            five distinctive categories, two of which are characteristic of Natural
+            Selection generally. Although full evidence is available only for a
+            very small minority of the cases suspected, the concurrence of
+            independent classes of observations puts the well-investigated cases
+            beyond possibility of doubt.
+        </p>
+
+        <p>
+            The evolution of distastefulness presents a special problem, which
+            may find its solution in the protection afforded by special
+            distastefulness among gregarious larvae to members of the same brood.
+        </p>
+
+        <p>
+            The tendency of Müllerian selection to cause the gradual and
+            mutual approach of different warning patterns supplies an
+            explanation of the difficulty felt by Punnett with respect to mimicry rings.
+            His further argument from the Mendelian character of polymorphic
+            mimics that these mimics arose as such by single saltations, overlooks
+            the effects of other factors in modifying the forms determined by the
+            original mutations.
+        </p>
+
+        <p>
+            Mendelian polymorphism normally implies a stable gene-ratio in
+            the determining factor. If the mechanism of stability involves, as one
+            may suspect in <em>Papilio polytes</em> and <em>Colias</em>, an element of sterility or
+            lethality balanced against an element of bionomic advantage, it
+            should be possible by analysing the mechanism of stability to
+            evaluate the intensity of selective advantage experienced in nature
+            by the favoured types.
+        </p>
+    </section>
 </chapter>
