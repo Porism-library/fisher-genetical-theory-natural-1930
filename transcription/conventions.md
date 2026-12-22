@@ -16,3 +16,7 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **Σ (summation)**: Slanted italic capital Sigma used as the summation sign before a parenthesis; not a capital S. Write: `\Sigma`. (see PDF 55)
 - **γ / y**: γ (Euler's constant, Ch. IV) has a looped, open-topped descender with a curved left arm; italic y (a variable, e.g. ∂y/∂τ on PDF 112) has a straight, slanted tail. OCR reads every γ as 'y': 'where γ is Euler's constant 0·577216' (PDF 107) and '(γ + log 2n)' (PDF 106, 111). Write: `\gamma, y`. (see PDF 107, 106, 111, 112)
 - **decimal point ·**: The decimal point is a raised (centred) dot, 0·99; OCR reads it as '-' or ':' (0-99, 0:916667). Write: `0{\cdot}99`. (see PDF 77, 106)
+
+## References
+
+- **References to other chapters**: Fisher cites chapters by Roman numeral ('Chapter IV'). Keep the printed words and add an `<!-- XREF: chN -->` comment right after them; do not write a live `<xref>` into an entry that is not yet transcribed. Write: `Chapter IV<!-- XREF: ch4 -->`. (see PDF 30, 39)

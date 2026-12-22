@@ -1,0 +1,25 @@
+entry: ch1
+decisions:
+  - pdf_page: 27
+    where: "Darwin quotation, 'Alph. De Candolle, in his Geographie Botanique'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The scan prints the French title in italics as 'Geographie Botanique' (no accent). It is not OCR damage of 'geographic', and the transcription matches the page."
+  - pdf_page: 30
+    pdf_pages: [30, 39]
+    where: "'more fully (Chapter IV)' and 'It will be seen in Chapter IV' (PDF 30); 'will be developed in Chapter II' (PDF 39)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "ch2 and ch4 are still placeholders, so the live xrefs were replaced by the printed words plus <!-- XREF: ch4 --> / <!-- XREF: ch2 --> comments. new rule: added to conventions.md under References."
+  - pdf_page: 35
+    where: "the whole page (Fig. 1)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page has no displayed formulas. The lines the check took for formulas are the axis labels and points of the Fig. 1 plot (Urban's data), which is already transcribed as a figure. The only mathematics in the text, '0·1 mm.', is inline on the page as well."
+summary: "One real issue: three live xrefs into the placeholder chapters II and IV were changed to the printed words with XREF comments, and the rule was added to conventions.md. The checks' 'Geographie' (printed as is) and the missing displays on PDF 35 (actually the Fig. 1 plot) were false alarms."
