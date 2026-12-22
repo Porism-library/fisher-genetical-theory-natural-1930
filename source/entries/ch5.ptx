@@ -2,7 +2,1192 @@
 <!-- Original: V. Variation as determined by mutation and selection (continued) -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Variation as determined by mutation and selection (continued)</title>
-    <p>
-        Not yet transcribed (printed pages 97-120).
-    </p>
+
+    <!-- page 97 (PDF 117) -->
+    <introduction>
+        <!-- Original: the chapter's summary list of its section titles, in small type. -->
+        <p>
+            The observed connexion between variability and abundance.
+            Stable gene ratios.
+            Equilibrium involving two factors.
+            Simple metrical characters.
+            Meristic characters.
+            Biometrical effects of recent selection.
+            Summary.
+        </p>
+    </introduction>
+
+    <!-- Original: unnumbered section, page 97 -->
+    <section xml:id="ch5-section-variability-abundance">
+        <title>The observed connexion between variability and abundance</title>
+
+        <p>
+            In the second chapter of the <pubtitle>Origin of Species</pubtitle> Darwin summarizes
+            a study of the causes of variability, based upon a statistical investigation
+            of the number of well-marked varieties recorded in different
+            species of plants. He was, perhaps unfortunately, dissuaded from
+            publishing his actual tabulations, but gained the concurrence of
+            Hooker to the general conclusions that <sq>Wide ranging, much diffused,
+            and common species vary most</sq>. Darwin was concerned to show
+            that it was not merely that wide ranging forms give rise to local
+            varieties in reaction to different inorganic and organic environments,
+            but also that, <sq>In any limited country, the species which are most
+            common, that is, abound most in individuals, and the species which
+            are most widely diffused within their own country (and this is a
+            different consideration from wide range, and to a certain extent from
+            commonness), oftenest give rise to varieties sufficiently well marked
+            to have been recorded in botanical works</sq>.
+        </p>
+
+        <p>
+            A few years ago it was my privilege to make a statistical investigation
+            of the extensive observations of Mr. E. B. Ford upon the variability
+            of the wing colour in a number of species of night-flying moths.
+            For thirty-five species the tints were sufficiently comparable to be
+            represented on a single colour scale, and for these the observations,
+            which included over 5,000 individuals, offered an exceptionally fine
+            opportunity of examining the association between abundance and
+            variability. It is essential in such an investigation to eliminate any
+            tendency for one group of species to appear more variable than
+            another owing to the peculiarities inherent in an arbitrary scale of
+            tints. The data, however, were sufficiently copious to make it possible
+            to eliminate this source of error, and after making the necessary
+            allowances, it appeared that, in both sexes, the ten species classed as
+            <sq>abundant</sq> or <sq>very common</sq> exceeded in variance the thirteen
+            <!-- page 98 (PDF 118) -->
+            species which were less than common by between 70 and 80 per cent.
+            the twelve <sq>common</sq> species being in both cases of intermediate
+            variability.
+        </p>
+
+        <p>
+            Because many other factors besides numbers must influence the
+            variability, and particularly because the precision of any classification
+            of abundance must be exceedingly low, it is essential to base such
+            comparisons upon as large a number of species as is possible, and this
+            seems to be an important cause of the present lack of satisfactory
+            data bearing upon the variability of species. The differences observed
+            among the moths were, however, sufficiently substantial to be
+            statistically significant, even in comparison with the large differences
+            in variability found within each class. It may be mentioned that the
+            same data showed in fact a larger variability in the species with the
+            widest geographical ranges, as contrasted with less widespread
+            species, although the differences in this comparison cannot claim to
+            be statistically established. There is no reason, however, to believe
+            that an increase of numbers by increase of range is less effective in
+            increasing variability than would be the same increase of numbers
+            due to greater density of population, for the numerical ratio of species
+            classed by entomologists as abundant and rare respectively must be
+            much greater than is ordinarily the ratio of the areas occupied by
+            different species.
+        </p>
+
+        <p>
+            The theoretical deduction that the actual number of a species is
+            an important factor in determining the amount of variance which it
+            displays, thus seems to be justified by such observations as are at
+            present available. Its principal consequence for evolutionary theory
+            seems to be that already inferred by Darwin, that abundant species
+            will, <em>ceteris paribus</em>, make the most rapid evolutionary progress, and
+            will tend to supplant less abundant groups with which they come
+            into competition. We may infer that in the ordinary condition of the
+            earth's inhabitants a large number of less abundant species will be
+            decreasing in numbers, while a smaller number of more abundant
+            species will be increasing<mdash/>the number of species being maintained
+            by fission of the more abundant, and especially of the more widespread
+            species, a subject which will be considered in the next chapter.
+            It may be noted, however, that whereas an increase in fitness when
+            invested in an increase in numbers in the manner described in
+            Chapter II<!-- XREF: ch2 -->, is now seen to bear a substantial rate of interest in laying
+            the foundations of sufficiently rapid further improvement, the process
+            <!-- page 99 (PDF 119) -->
+            of fission, while yielding doubtless an immediate adaptive advantage,
+            yet entails a certain loss in the degree of variability which the divided
+            parts can severally maintain. There is thus in the continuous elimination
+            of the smaller specific groups a natural check set to the excessive
+            comminution of species, which would ensue upon specialization in
+            the direction of minutely differentiated aptitudes.
+        </p>
+
+        <p>
+            Among the factors which influence the relationship between
+            variation and selection may be mentioned the tendency of like to
+            mate with like, known as homogamy. Among the higher animals we
+            have no certain knowledge of this save in the case of man, but this
+            can scarcely detract from the value of the human evidence, since its
+            occurrence is contrary to popular opinion, and not sufficiently
+            explained by any circumstance of social organization. In collections
+            of human measurements the resemblance between married persons
+            is rather a conspicuous feature. Its principal biometric effects seem
+            to be to increase the genetic variance produced by a given number of
+            Mendelian factors with given gene ratios, and so to increase in a
+            fixed proportion the intensity of the selection to which each is exposed.
+            The effect of selection in human stature is increased in this way by
+            more than 20 per cent. It is therefore potentially an important agent
+            in promoting evolutionary change. Its causes are quite uncertain.
+            It has been suggested that fertility depends in some measure upon
+            the constitutional similarity of the mates, but evidence for this is
+            lacking in the case of man and the higher animals, and I know of
+            no serious attempt to demonstrate the truth or falsity of the suggestion.
+            It is at least equally possible that the standards of sexual
+            preference are slightly modified by individual size, and on this view
+            the causes of homogamy can scarcely be distinguished from those
+            which, in sexual preference, to be considered in Chapter VI<!-- XREF: ch6 -->, produce
+            direct selective effects.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 99 -->
+    <section xml:id="ch5-section-stable-gene-ratios">
+        <title>Stable gene ratios</title>
+
+        <p>
+            We have hitherto considered only those factors which contribute to
+            the genetic variance in fitness to survive and progress. There remain
+            to be considered those factors in which one gene has a selective
+            advantage only until a certain gene-ratio is established, while for
+            higher ratios it is at a selective disadvantage. In such cases the gene
+            ratio will be stable at the limiting value, for the selection in action
+            will tend to restore it to this value whenever it happens to be
+            <!-- page 100 (PDF 120) -->
+            disturbed from it in either direction. At this value the effect of the
+            gene substitution upon survival will be zero, and consequently no contribution
+            will be made to the genetic variance in fitness, although the
+            genetic variance in other measurable characters may be augmented
+            by such factors. These cases have a special importance owing to the
+            principle that factors will be found most frequently when their rate of
+            change in gene ratio is least. In consequence of this, if their stability
+            could be assumed to be absolutely permanent, such cases would have
+            been accumulating in each species since its earliest beginnings; in
+            fact, however, the conditions of stability must themselves be transient
+            during the course of evolutionary change, and we can only be sure
+            that cases of such gene stability must exist with a frequency quite
+            disproportionate to the probability of occurrence of the conditions on
+            which the stability is based.
+        </p>
+
+        <p>
+            A single factor may be in stable equilibrium under selection if the
+            heterozygote has a selective advantage over both homozygotes. For
+            if we suppose the three phases of the factor to appear in any generation
+            in the ratio <m>p^2 : 2pq : q^2</m>, and that their relative selective
+            advantages are respectively in the ratio <m>a : b : c</m>, then the three
+            phases in this generation will reproduce in the ratio <m>ap^2 : 2bpq : cq^2</m>,
+            where the absolute magnitudes of the quantities <m>a</m>, <m>b</m>, <m>c</m> are a matter
+            of indifference, only their ratios being required. If equilibrium in the
+            gene ratio is established this ratio will be the same in those which
+            reproduce as it was in the preceding generation, and therefore,
+            <md>
+                <mrow>\frac{p}{q} = \frac{ap^2+bpq}{bpq+cq^2};</mrow>
+            </md>
+            whence it appears that
+            <md>
+                <mrow>ap+bq = bp+cq.</mrow>
+            </md>
+            Subtracting each of these from <m>b(p+q)</m> we obtain
+            <md>
+                <mrow>p(b-a) = q(b-c),</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\frac{p}{q} = \frac{b-c}{b-a}.</mrow>
+            </md>
+            There is therefore always a real ratio of equilibrium if <m>b-a</m> and
+            <m>b-c</m> are either both positive or both negative; that is, if the heterozygote
+            is either better or worse adapted than both the homozygotes.
+            <em>A priori</em> we should judge either condition to be exceptional; they
+            will not, however, be found in nature equally infrequently, for when
+            <!-- page 101 (PDF 121) -->
+            <m>b</m> is less than <m>a</m> and <m>c</m> the equilibrium is unstable and there will be no
+            tendency for such cases to accumulate, whereas if <m>b</m> exceeds <m>a</m> and <m>c</m>
+            the equilibrium is stable and such cases will therefore persist until
+            the stability is upset.
+        </p>
+
+        <p>
+            To demonstrate the condition for stability it is sufficient to observe
+            that the ratio
+            <md>
+                <mrow>\frac{ap^2+bpq}{bpq+cq^2}</mrow>
+            </md>
+            may be written
+            <md>
+                <mrow>\frac{p(ap+cq)+pq(b-c)}{q(ap+cq)+pq(b-a)}</mrow>
+            </md>
+            which lies between the ratios <m>p : q</m> and <m>(b-c) : (b-a)</m>, if <m>b</m> exceeds
+            <m>a</m> and <m>c</m>, but not if <m>b-c</m> and <m>b-a</m> are negative.
+        </p>
+
+        <p>
+            In organisms capable both of self- and of cross-fertilization, the
+            situation in which the heterozygote has a selective advantage tends
+            to give the offspring by cross-fertilization a higher reproductive value
+            than offspring by self-fertilization, and therefore to make it worth a
+            somewhat greater expenditure; for in a population mating at random,
+            such as is assumed above, the reproductive values of the three genotypes
+            will be simply in the ratio <m>a : b : c</m>. Hence for the genotype of
+            the first kind the average value of its offspring will be <m>pa+qb</m>, if it is
+            cross-fertilized at random, against <m>a</m> if it is self-fertilized. For the
+            heterozygote we find <m>\frac{1}{2}(pa+b+qc)</m> for cross-fertilization, against
+            <m>\frac{1}{4}(a+2b+c)</m> for self-fertilization. The average advantages in the
+            two homozygous phases are thus <m>q(b-a)</m> and <m>p(b-c)</m> respectively,
+            while in the heterozygote it is <m>\frac{1}{4}(p-q)(a-c)</m>. Remembering that
+            the frequencies with which these three phases occur are in the ratio
+            <m>p^2 : 2pq : q^2</m> we find for the average loss of value in self-fertilization
+            <md>
+                <mrow>\amp \frac{1}{2}pq\{2p(b-a)+(p-q)(a-c)+2q(b-c)\}</mrow>
+                <mrow>\amp = \frac{1}{2}pq(2b-a-c).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now according to our previous solution, equilibrium will be
+            established when
+            <md>
+                <mrow>p = \frac{b-c}{2b-a-c}, \quad q = \frac{b-a}{2b-a-c}</mrow>
+            </md>
+            and if we are to interpret <m>a</m>, <m>b</m>, and <m>c</m> as proportionate contributions to
+            the ancestry of future generations we must have also
+            <md>
+                <mrow>p^2a+2pqb+q^2c = 1,</mrow>
+            </md>
+            <!-- page 102 (PDF 122) -->
+            in which, if we substitute for <m>p</m> and <m>q</m>, we shall find the relation
+            <md>
+                <mrow>b^2-ac = 2b-a-c.</mrow>
+            </md>
+            Using these relations, we may express the average loss of value of the
+            offspring, caused by self-fertilization, as a homogeneous expression in
+            <m>a</m>, <m>b</m>, and <m>c</m> only, in the form
+            <md>
+                <mrow>\frac{(b-a)(b-c)}{2(b^2-ac)}.</mrow>
+            </md>
+            Thus, for example, if for any factor <m>a</m>, <m>b</m>, and <m>c</m> were in the ratio
+            <m>5 : 6 : 4</m> a stable genetic situation would be established in which the
+            products of self-fertilization would be worth, in respect of their
+            prospects of contributing to future generations, just <m>\frac{1}{16}</m> less than the
+            average products of cross-fertilization. Any other factors of the
+            same kind, which might happen to be present, would of course add
+            to the advantage of cross-fertilization. The formula, however, given
+            above, is that appropriate to organisms in which cross-fertilization
+            is the rule, for if self-fertilization is much practised the reproductive
+            values of the three phases will be in a higher ratio than their selective
+            factors for a single generation.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 102 -->
+    <section xml:id="ch5-section-two-factors">
+        <title>Equilibrium involving two factors</title>
+
+        <p>
+            Two factors, the alternative genes in which may be represented by
+            <m>A</m>, <m>a</m> and <m>B</m>, <m>b</m> will maintain each other mutually in genetic equilibrium,
+            if the selective advantage of <m>A</m> over <m>a</m> is reversible when <m>B</m> is substituted
+            for <m>b</m>, or <em>vice versa</em>. Without attempting to specify the exact
+            selective advantage enjoyed by each of the nine genotypes we may
+            specify the type of selection under consideration by saying that <m>A</m> is
+            advantageous in the presence of <m>B</m> but disadvantageous in the
+            presence of <m>b</m>, and that <m>B</m> is advantageous in the presence of <m>A</m> but
+            disadvantageous in the presence of <m>a</m>. Equally of course in this
+            statement we might transpose the words advantageous and disadvantageous.
+        </p>
+
+        <p>
+            Equilibrium in such a system evidently implies that the increase
+            in the frequency of <m>A</m> which takes place in the presence of <m>B</m> shall be
+            exactly counterbalanced by its decrease in the presence of <m>b</m>; and
+            that the increase in <m>B</m> which takes place in the presence of <m>A</m> shall be
+            exactly counterbalanced by its decrease in the presence of <m>a</m>. But it
+            is important to notice that the equilibrium of the frequencies of the
+            gametic combinations <m>AB</m>, <m>Ab</m>, <m>aB</m>, <m>ab</m> requires a third condition of
+            <!-- page 103 (PDF 123) -->
+            equilibrium. By the conditions of our problem, two of these, which
+            we have chosen to be <m>AB</m> and <m>ab</m>, are favoured by Natural Selection,
+            and increase in their zygotic stages, while the opposite pair <m>Ab</m> and <m>aB</m>
+            decrease. The adjustment of the ratio between the frequencies of
+            these two pairs of gametic types must take place by recombination
+            in those individuals which are heterozygotes for both factors. Of these
+            so-called double heterozygotes some arise by the union of the gametic
+            types <m>AB</m> and <m>ab</m>, and in these the effect of recombination is to
+            diminish the frequencies of these two types. This effect will be
+            partially counteracted by recombination in heterozygotes of the
+            second kind, arising from the union of <m>Ab</m> and <m>aB</m>; and, if the net
+            effect of recombination is to decrease the frequencies of <m>AB</m> and <m>ab</m>,
+            it is obvious that double heterozygotes derived from gametes of these
+            kinds must be the more numerous.
+        </p>
+
+        <p>
+            The inequality in the frequencies of the two kinds of double
+            heterozygotes in the case we are considering has an important consequence;
+            for whenever the two factors considered happen to be
+            located in the same chromosome the frequency of recombination will
+            depend upon crossing over, which is known to be much affected by
+            the genetic differences between different strains. Moreover in the
+            more numerous kind of double heterozygote recombination results in
+            the substitution of the less favoured gametic combinations for the
+            more favoured combinations, and consequently in a reduction in
+            reproductive value, and this will not be completely balanced by the
+            increase in reproductive value due to recombination in the less
+            numerous kind of double heterozygote. Consequently the presence
+            of pairs of factors in the same chromosome, the selective advantage
+            of each of which reverses that of the other, will always tend to
+            diminish recombination, and therefore to increase the intensity of
+            linkage in the chromosomes of that species. This tendency is always
+            in the same direction, and although the type of factorial interaction
+            from which it arises may be rare, yet owing to the stability of the
+            gene-ratios which it induces, we may anticipate that such cases will
+            be found present at any one time with a frequency quite disproportionate
+            to their rate of occurrence.
+        </p>
+
+        <p>
+            The discovery of an agency which tends constantly to increase the
+            intensity of linkage, naturally stimulates inquiry as to the existence
+            of other agencies having an opposite effect, and under the combined
+            action of which, with that already discussed, linkage intensity could
+            <!-- page 104 (PDF 124) -->
+            have become adjusted to its observed value. Such an agency appears
+            to be at hand in the constant spread of advantageous mutations
+            through the populations in which they occur. For, unless advantageous
+            mutations occur so seldom that each has had time to become
+            predominant before the next appears, they can only come to be
+            simultaneously in the same gamete by means of recombination. If
+            two advantageous mutations, which happen to be located in homologous
+            chromosomes, are spreading simultaneously through the same
+            species, we may look forward to a future epoch in which every
+            gamete will contain both advantageous mutants, and these will have
+            been derived in lineal succession, either from gametes of the same
+            kind or, ultimately, from individuals in which recombination has
+            taken place. Such individuals, we may infer, will have been, for this
+            reason, somewhat better represented in future generations than the
+            remainder, in which recombination frequency must have been, on the
+            average, lower. It is apparent that for this process to have been an
+            effective check upon the constant tendency to increase the intensity
+            of linkage, the stream of favourable mutations must be an abundant
+            one. There seems, however, to be no evidence against the view that
+            even in every chromosome of most species numerous favourable
+            mutations are at any one time always to be found, each as it increases
+            in frequency, adding, perhaps only a trifle, to the perfection of its
+            internal or external adaptation. If the need of combining these
+            advantages is in reality the effective check to linkage intensity, it
+            may prove possible, as data become more abundant, to gauge in
+            this way, at least roughly, the relative rates of improvement in
+            different species.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 104 -->
+    <section xml:id="ch5-section-metrical-characters">
+        <title>Simple metrical characters</title>
+
+        <p>
+            Characters which can be specified by a single measurement, such as
+            human stature, the length of an individual bone or tooth, etc., have
+            a special importance owing to the fact that they can be studied
+            relatively easily by direct biometrical methods. As has been pointed
+            out in Chapter II<!-- XREF: ch2 --> the idea of adaptation cannot be applied with its
+            full force to such simple characters, considered in isolation; but each
+            may nevertheless be supposed to possess an optimum value in relation
+            to the existing state of the organism and its environment, which we
+            may regard as nearly coincident with the mean value exhibited by
+            the species. That this must be so is evident from the extreme
+            <!-- page 105 (PDF 125) -->
+            rapidity with which such measurements are modified when selection
+            is directed to this end. For example, it appears from the observed
+            average statures of the offspring of parents of different heights that
+            no extreme selection would be needed to increase or decrease the
+            stature of a human population by one inch in each generation, and
+            even with the long generations of Man, such a rate of change would
+            transcend the largest observed racial differences, within a short
+            historical period.
+        </p>
+
+        <p>
+            If we consider any factor which affects such a measurement, and
+            of which the other effects, if any, have no appreciable influence on
+            survival, it is evident that the stability of its gene ratio requires
+            separate consideration. For it would seem at first sight, if dominance
+            were absent or incomplete, and in consequence the heterozygote were
+            intermediate between the two homozygotes, that selection favouring
+            intermediate values would tend to favour the heterozygotes, and in
+            consequence induce very generally the condition of stability which
+            has been considered. If this were so we should be faced with two
+            somewhat alarming conclusions, (i) that by the accumulation in
+            conditions of stability of a large number of factors with intermediate
+            heterozygotes, the metrical characters should indicate in their biometrical
+            properties a general absence of dominance, whereas, as has
+            been already mentioned (p.18<!-- XREF: page 18 (PDF 38), ch1, the passage there on dominance in human measurements -->) the body of human measurements
+            available give clear indications to the contrary, (ii) that the action of
+            selection in favouring the intermediate values would have the effect,
+            by preventing the extinction of all variant types of progressively
+            increasing the variance of the character in question, and consequently
+            of making the intermediate values progressively rarer.
+        </p>
+
+        <p>
+            The recognition that the specific mean adjusts itself rapidly to the
+            optimum size, however, makes the problem an essentially different
+            one from that already considered, for the selective advantage of the
+            heterozygote is dependent upon the average deviation of this genotype
+            from the optimum, and this will vary as the gene ratio changes.
+            If <m>i</m>, <m>j</m>, <m>k</m> represent the deviations of the average values of these genotypes
+            from the mean, the effect of selection will be equivalent to
+            eliminating small fractions of each genotype proportional to <m>i^2</m>, <m>j^2</m>, and
+            <m>k^2</m>. If the three geuotypes<!-- As printed: "geuotypes", with a turned n. --> are in the proportion <m>p^2 : 2pq : q^2</m>, the
+            ratios by which the two alternative genes are reduced will be proportional
+            to
+            <md>
+                <mrow>pi^2+qj^2 \text{ and } pj^2+qk^2,</mrow>
+            </md>
+            <!-- page 106 (PDF 126) -->
+            and the gene ratio will only be in equilibrium if these two quantities
+            are equal. Further from the definition of the mean, we have
+            <md>
+                <mrow>p^2i+2pqj+q^2k = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we use the latter equation to eliminate the deviations <m>i</m>, <m>j</m>, <m>k</m>,
+            replacing them by a single ratio, defined as
+            <md>
+                <mrow>\frac{\alpha}{\beta} = \frac{i-j}{j-k},</mrow>
+            </md>
+            and which depends only on the degree in which dominance is exhibited
+            in the factor in question, we find that this ratio is connected
+            with the ratio <m>p : q</m>, when the condition of equilibrium is established,
+            by the equation
+            <md>
+                <mrow>p(1-2p^2)\alpha^2+2pq(q-p)\alpha\beta-q(1-2q^2)\beta^2 = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This expression is symmetrical if <m>p</m> and <m>q</m>, <m>\alpha</m> and <m>\beta</m> are interchanged,
+            the value on the left being proportional to the rate of decrease of
+            <m>z\,(= \log p-\log q)</m>.
+        </p>
+
+        <p>
+            From the signs of the three terms it appears that one real positive
+            solution exists, if <m>q</m> exceeds <m>p</m>, only if <m>q</m> does not exceed <m>\frac{1}{2}\sqrt{2}</m>; moreover
+            since the expression is positive if <m>\beta = 0</m>, while if <m>\alpha = \beta</m> it is reduced to
+            <md>
+                <mrow>(q-p)\beta^2</mrow>
+            </md>
+            which is still positive, it follows that if <m>q</m> exceeds <m>p</m>, so must <m>\beta</m> exceed <m>\alpha</m>,
+            when equilibrium is attained. The more dominant gene must be the
+            less frequent.
+        </p>
+
+        <p>
+            If any equilibrium were stable then the expression must increase
+            as <m>p</m> is increased; its differential coefficient with respect to <m>p</m> is
+            <md>
+                <mrow>(1-6p^2)\alpha^2+(1-6pq)2\alpha\beta+(1-6q^2)\beta^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>(\alpha+\beta)^2-6(p\alpha+q\beta)^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>\alpha+\beta</m> is arbitrary, and may be taken like <m>p+q</m> to be unity,
+            then since
+            <md>
+                <mrow>2(p\alpha+q\beta) = (p+q)(\alpha+\beta)+(p-q)(\alpha-\beta)</mrow>
+            </md>
+            <!-- The page shows a small mark in the right margin level with this display; read as a speck, not punctuation. -->
+            it follows that <m>p\alpha+q\beta</m> cannot be less than <m>\frac{1}{2}</m>, for we have shown that
+            when <m>q</m> exceeds <m>p</m>, then <m>\beta</m> exceeds <m>\alpha</m>. Consequently the differential
+            coefficient at any position of equilibrium is less than
+            <md>
+                <mrow>1-\frac{3}{2},</mrow>
+            </md>
+            <!-- page 107 (PDF 127) -->
+            and is always negative. The conditions of equilibrium are always
+            unstable. Whichever gene is at less than its equilibrium frequency
+            will tend to be further diminished by selection.
+        </p>
+
+        <p>
+            All mutations therefore affecting such a character, unless they
+            possess countervailing advantages in other respects, will be initially
+            disadvantageous, and we may conceive of each coming to an equilibrium
+            at which the mutation rate is just balanced by the counterselection<!-- line-end "counter-" / "selection": closed up, as in this section's other uses -->
+            to which it is exposed. This situation resembles that of
+            intrinsically disadvantageous mutations considered in Chapter III<!-- XREF: ch3 -->,
+            but differs from it in that for sufficiently high mutation rates the
+            mutant gene will now pass the point of maximum resistance, and,
+            when it attains sufficient frequency, will be thereafter actually
+            assisted by selection. The mutation rates required to bring this
+            about depend on (i) the magnitude of the effect produced by the
+            factor, i. e. the metrical difference between the two homozygotes,
+            represented by <m>a</m>, (ii) the total variance of the species in the measurement
+            in question, represented by <m>\sigma^2</m>, (iii) the intensity of selection
+            in favour of the optimum measurement; this may be measured by
+            <m>1/\tau^2</m>, where <m>\tau^2</m> is a quantity of the same dimensions as <m>\sigma^2</m>, which
+            vanishes for infinitely intense selection, and would be infinitely great
+            if all values of the measurement were equally satisfactory.
+        </p>
+
+        <p>
+            In the absence of dominance the maximum resistance is encountered
+            when <m>p = \frac{1}{4}</m>, and this is overcome if the mutation rate, <m>k</m>, exceeds
+            <md>
+                <mrow>\frac{a^2}{64(\sigma^2+\tau^2)};</mrow>
+            </md>
+            a full discussion of the situation would require an examination of the
+            effect of selection upon the variance, for if selection is intense and <m>\tau^2</m>
+            small, it is probable that <m>\sigma^2</m> will become small also; for the present
+            we may note that the contribution of the factor in question to the
+            total variance will be at most <m>a^2/8</m>. If therefore the effect of the factor
+            is so small that it will contribute at most one part in 100,000 to the
+            total variance, a mutation rate of the order of one in a million might
+            well effect its gradual establishment. Such would be the situation of
+            factors affecting human stature by about one-fortieth of an inch.
+            Factors having less effect than this might establish a mutant form
+            at lower mutation rates, in each case the more easily, the more lax
+            is the preferential survival of the medium sizes.
+        </p>
+
+        <p>
+            Mutant genes with greater effect or lower mutation rates will be
+            <!-- page 108 (PDF 128) -->
+            hung up at all values up to <m>p = 0{\cdot}25</m>. Now at this value the mean lies
+            midway between the average values of the heterozygote and the non-mutant
+            homozygote; consequently at and below this value the
+            heterozygote might with advantage more nearly resemble the non-mutant
+            homozygote. There will, therefore, always be a tendency,
+            analogous to that discussed in Chapter III<!-- XREF: ch3 -->, for the non-mutant
+            gene to become dominant, by the modification of the heterozygote
+            towards greater resemblance with it. Dominance should then be
+            developed against mutations in whichever direction they appear; thus
+            we may expect to find in such characters mutant genes of which
+            the tendency is either to increase or to decrease the measurement,
+            indiscriminately recessive. The fact that the offspring of crosses
+            between races exhibiting differences in metrical characters are usually
+            intermediate is one which might have been inferred from this bilateral
+            tendency towards the development of dominance.
+        </p>
+
+        <p>
+            The development of dominance inevitably reacts upon the conditions
+            of equilibrium; for complete dominance, for example, the
+            maximum counterselection is met with at <m>p = 0{\cdot}5</m>, and the mutation
+            rate necessary to establish the mutant gene is four times as great
+            as the value found for factors without dominance. The condition
+            necessary for dominance to increase is that the heterozygote shall be
+            on the opposite side of the mean to the non-mutant homozygote.
+            For any particular degree of dominance, that is for any particular
+            value of <m>\alpha</m>, dominance will increase so long as
+            <md>
+                <mrow>\frac{\alpha}{\beta} \lt \frac{q^2}{p^2}.</mrow>
+            </md>
+            With sufficient time, therefore, dominance will increase, and the
+            value of <m>\beta</m> diminish, until these two values are equal. The simultaneous
+            variation of the two ratios <m>p : q</m> and <m>\alpha : \beta</m> will be made more
+            clear by the aid of the diagram (<xref ref="ch5-figure-dominance-frequency" text="custom">Fig. 9</xref>) on which the curve <m>AXZB</m>
+            represents the series of possible conditions in which there is no
+            further tendency to modify the degree of dominance, and at different
+            points along which factors may be maintained by appropriate mutation
+            rates. On the same diagram the line <m>EAYC</m> is drawn through
+            the points at which maximum counterselection is met with for
+            different values of <m>\alpha</m>. A mutation commencing without dominance
+            will start from <m>O</m>, and as its gene frequency increases, move along
+            the line <m>OE</m>, until it reaches some point on this line at which the
+            <!-- page 109 (PDF 129) -->
+            mutation rate is balanced by counterselcction<!-- As printed: "counterselcction". -->. At this stage, and
+            indeed during its progress towards this stage, selection will tend to
+            render the mutant gene recessive and the representative point will
+            pass along a line below <m>EZ</m> to come to rest on the limiting line <m>ZB</m>,
+            at all points of which, as appears from the diagram <m>\alpha</m> exceeds 0·95.
+        </p>
+
+        <!-- Original: Fig. 9, page 109 -->
+        <figure xml:id="ch5-figure-dominance-frequency">
+            <caption>The relations between frequency, mutation rate, and degree of dominance, in a factor having simple metrical effect only. For detailed explanation see text.</caption>
+            <image source="ch5-figure-1" width="90%">
+                <description>
+                    <p>
+                        A square graph with the horizontal axis labelled <q>Values of <m>\alpha</m></q>,
+                        marked from 0 to 1·0 in steps of ·1, and the vertical axis labelled
+                        <q>Values of <m>p</m></q>, marked from 0 to 1·0 in steps of 0·1. A vertical
+                        line rises from the point <m>O</m> at <m>\alpha = 0{\cdot}5</m> on the horizontal axis
+                        to the top of the frame.
+                    </p>
+                    <p>
+                        A rising S-shaped curve labelled <q>Unstable selective equilibrium</q> runs
+                        from about <m>p = 0{\cdot}29</m> at <m>\alpha = 0</m> through <m>p = 0{\cdot}5</m> at
+                        <m>\alpha = 0{\cdot}5</m> to about <m>p = 0{\cdot}71</m> at <m>\alpha = 1</m>.
+                    </p>
+                    <p>
+                        A second curve labelled <q>Maximum counterselection</q> starts a little
+                        left of the vertical line, passes through <m>E</m> (on the vertical line at
+                        about <m>p = 0{\cdot}25</m>), <m>A</m> (about <m>\alpha = 0{\cdot}68</m>,
+                        <m>p = 0{\cdot}41</m>) and <m>Y</m>, and ends at <m>C</m> on the right edge at
+                        <m>p = 0{\cdot}5</m>. A third curve starts just above <m>A</m>, passes through
+                        <m>A</m>, <m>X</m> (about <m>\alpha = 0{\cdot}78</m>, <m>p = 0{\cdot}35</m>) and <m>Z</m>
+                        (about <m>\alpha = 0{\cdot}95</m>, <m>p = 0{\cdot}19</m>), and falls steeply to <m>B</m>
+                        at <m>\alpha = 1{\cdot}0</m>, <m>p = 0</m>.
+                    </p>
+                    <p>
+                        Dashed lines with arrows: one from <m>E</m> across to <m>Z</m>, labelled
+                        <q>Increasing dominance</q>; one from <m>G</m> on the right edge (about
+                        <m>p = 0{\cdot}19</m>) leftwards to <m>Z</m>; and one from <m>D</m> on the right edge
+                        (about <m>p = 0{\cdot}27</m>) leftwards through <m>X</m> and up to <m>Y</m> on the
+                        counterselection curve.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            At any stage an alteration in the mutation rate will move the
+            representative point upwards or downwards on the diagram according
+            as the mutation rate is increased or diminished, but it is clear
+            that a factor left without change in the area <m>AEOB</m> will gravitate
+            to the appropriate level on the line <m>XB</m>. In the same way any factor
+            displaced to a point in the area <m>XDB</m> will experience selection in the
+            direction of a diminution of dominance, for with these the displacement
+            of the heterozygote from the mean of the species is in the same
+            <!-- page 110 (PDF 130) -->
+            direction as that of the non-mutant homozygote and selection will
+            favour any tendency to diminish this deviation. Such a path is
+            represented by <m>GZ</m>. From the position of the point <m>X</m> it will be seen
+            that this process cannot reduce the value of <m>\alpha</m> below about 0·79
+            unless the critical line <m>AC</m> is crossed. Factors held in equilibrium
+            will thus tend to retain at least this degree of dominance, even if their
+            mutation rate is very nearly sufficient to overcome all opposition.
+            Finally a factor placed in the region <m>CYXD</m> will, if the conditions
+            remain unchanged, diminish its dominance until it meets the line <m>AC</m>,
+            at which the effect of counterselection is a maximum and beyond
+            which it grows weaker instead of stronger, when the frequency of the
+            mutant gene is increased. The course of such factors is, with some
+            vicissitudes, similar to that of factors which, combining the advantages
+            of a high mutation rate and a very small measurable effect,
+            never encounter sufficient opposition to check their progress. The
+            lowest mutation rate which could maintain the factor on such a path
+            is very nearly double that initially required for a factor without
+            dominance to pass at <m>E</m>, and is represented by the line <m>DXY</m> separating
+            the factors which will pass <m>AC</m> from those which will be hung
+            up on the line <m>XZB</m>.
+        </p>
+
+        <p>
+            We are in the dark as to the frequencies with which different
+            mutations will attain the different stages indicated in the diagram.
+            The greater part of the area represented could, however, only come
+            to be occupied by mutations which fail by but little from passing
+            through unopposed. Mutations having a comparatively large effect
+            and possibly many others with less effect, combined with low mutation
+            rates, may be expected to be checked at low values of <m>p</m> and to
+            gravitate to points near <m>B</m> on the line <m>ZB</m>, where it will be observed
+            that dominance, while still slightly incomplete, attains a very pronounced
+            development.
+        </p>
+
+        <p>
+            A second peculiarity of metrical factors, and one which may be of
+            more consequence, is that, of any two genes having similar effect,
+            that is both increasing or both diminishing the measurement, each
+            will be most advantageous or least disadvantageous, in the absence
+            of the other. The preceding analysis has shown that this interaction
+            does not lead to stability of the gene ratios, comparable to that
+            discussed on <xref ref="ch5-section-two-factors" text="custom">p. 102</xref>; nevertheless the interaction must have exactly
+            analogous effects in favouring genotypes which exhibit close linkage.
+            Gametic combinations in which the different factorial effects are well
+            <!-- page 111 (PDF 131) -->
+            balanced and tend to a measurement of medium length, must be
+            continually favoured by selection at the expense of ill-balanced
+            combinations determining the production of very large or very small
+            values. The numbers of the latter will therefore require on the average
+            to be continually replenished by recombination, with the result that
+            crossing-over must, so far as these factors are concerned, tend to
+            lower the average reproductive value of the offspring.
+        </p>
+
+        <p>
+            It will now be clear in what way we should imagine the average
+            value of the measurements to be modified by selection whenever
+            such modification happens to be advantageous. If the optimum
+            value is increased all genes, the effect of which in contrast to their
+            existing allelomorphs is a metrical increase, will be immediately, or at
+            least rapidly, increased in frequency. In the case of those factors,
+            the effects of which upon survival can be completely expressed in
+            terms of their effect upon the measurement in question, the effects of
+            such a change of frequency will be in some cases permanent and in
+            others temporary. Some genes previously opposed by selection will
+            be shifted to frequencies at which they are favoured, and these may
+            increase to such an extent during the period of selection that when
+            this dies away they may still be favoured. Their subsequent progress
+            will thus tend to increase the value of the measurement even after it
+            has attained the new optimum. The same applies to mutant genes
+            the frequency of which is increased past the point of maximum
+            counterselection, into a region in which selection, while still opposing
+            mutation, is insufficient to check their increase. In other cases the
+            increase or decrease in frequency produced by temporary selection,
+            is itself only temporary, and these, when the new optimum is attained,
+            will tend to revert to their previous frequencies, tending incidentally
+            by so doing, to make the specific mean revert somewhat from the
+            new optimum. The system resembles one in which a tensile force is
+            capable of producing both elastic and permanent strain, and in
+            which the permanent deformations always tend to relieve the elastic
+            forces which are set up.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 111 -->
+    <section xml:id="ch5-section-meristic-characters">
+        <title>Meristic characters</title>
+
+        <p>
+            In his search for evidences of discontinuous variation Bateson paid
+            considerable attention to variations in the number of similar parts
+            occurring, like vertebrae, in series. Apart from abnormalities in
+            development, variation in such characters is bound to be discontinuous,<!-- page 112 (PDF 132): the page turns inside "discon-tinuous" -->
+            the variate exhibited by any one individual being necessarily
+            one of the series of whole numbers. There is no reason, however, to
+            suppose that the discontinuity so produced is in any way connected
+            with the discontinuity of the genetic particles in Mendelian inheritance.
+            On the contrary, it would be equally reasonable to suppose
+            <em>a priori</em>, that the actual number exhibited is but the somatic expression,
+            to the nearest whole number, of an underlying physiological
+            variate influenced, like a simple measurement, by both environmental
+            and genetic causes. That this is the true view must now be
+            regarded as established in several important cases.
+        </p>
+
+        <p>
+            The series of frequencies with which different vertebra numbers
+            occur bear a striking superficial resemblance to the series obtained
+            when a normally distributed variate is grouped in equal but somewhat
+            large intervals of its value; as if, for example, human stature
+            were recorded in a large number of individuals, to the nearest
+            multiple of three inches. The impression of similarity is increased if
+            instead of observations upon single individuals, we consider the
+            simultaneous distribution of a number of pairs of parents and offspring,
+            for in this case the average value of the meristic variate in
+            a group of offspring obtained from parents with the same value, is
+            found to increase quantitatively from group to group in a manner
+            exactly similar to that observed with simple measurements.
+        </p>
+
+        <p>
+            The actual proof that each individual possesses, in respect of a
+            character showing meristic variation, a definite genotypic or genetic
+            value, which differs from the corresponding values of other individuals
+            by amounts which are not integers, but fractions differing significantly
+            from integers, can, as Schmidt has shown, be supplied by two methods
+            of experimentation. With organisms capable of self-fertilization, or
+            vegetative reproduction, it may be possible to establish pure lines of
+            individuals genotypically identical, and a direct comparison can thus
+            be made between the averages of large numbers of individuals of two
+            or more different lines, developed in the same environment. Alternatively
+            with organisms capable of giving a sufficient number of offspring
+            at a single mating, a series of males may be bred, each to every
+            one of a series of females. By comparing the averages of these
+            progenies Schmidt determined the differences between the underlying
+            genetic values of parents of the same sex, with sufficient precision
+            to show that these differences could not possibly be integral.
+        </p>
+
+        <p>
+            If we regard such a variate as vertebra number as the somatic
+            <!-- page 113 (PDF 133) -->
+            expression of an underlying genotypic variate having continuous
+            variation, the striking constancy of such meristic characters in large
+            groups of related organisms evidently requires a special explanation.
+            This constancy is made no less remarkable by its exceptions. Among
+            the great diversity of forms developed among the mammalia, almost
+            all have constantly seven neck vertebrae, yet two of the sloths have
+            six and nine neck vertebrae respectively. A similar situation in
+            fishes, in which several families with various vertebra numbers have
+            apparently developed at different times, from a group of families in
+            which 24 vertebrae appear to be invariable, has been felt by Tate
+            Regan to present such a difficulty to the theory of Natural Selection,
+            that he is willing to fall back upon the supposed effects of changed
+            conditions in producing mutations as an alternative explanation.
+            What prospect there is of such an agency, if its existence could be
+            demonstrated, aiding us in understanding this particular problem
+            seems at present uncertain. It is therefore the more important to
+            examine whether known causes are really as ineffective as has been
+            thought in bringing about the observed effects.
+        </p>
+
+        <p>
+            In groups in which all or nearly all the individuals have the same
+            vertebra number two views are possible; (i) that there is no genetic
+            variability, and (ii) that neither genetic variability, nor the variability
+            of the developmental environment, is sufficient to produce
+            frequent departures from the central integer. The first view may be
+            set aside, not only because different species do certainly differ in the
+            number of their vertebrae, but also because, in the light of the argument
+            of the last chapter, a mutant gene affecting the underlying
+            variate, unless it have other effects, will be exempt from selection,
+            at least so long as the vertebra number is actually constant. Consequently,
+            any mutations of this kind which have occurred in the
+            past must accumulate in such species.
+        </p>
+
+        <p>
+            If we take the second view, heritable individual variation exists in
+            respect of the tendency to produce a given number of vertebrae, and
+            the species is therefore potentially plastic in this respect. Supposing
+            the mean of this distribution to coincide with the modal integer, the
+            frequency of values other than this integer may be easily calculated
+            from the standard deviation of the distribution; for example, if the
+            standard deviation is <m>\frac{1}{6}</m> of a unit, about three exceptions are to be
+            expected among a thousand individuals, for <m>\frac{1}{8}</m> of a unit only sixty-three
+            in a million, for <m>\frac{1}{10}</m> of a unit only one in two million, and so on.
+            <!-- page 114 (PDF 134) -->
+            Very extensive counts would therefore be required to exclude variation
+            of these amounts, which would nevertheless be sufficient to permit
+            of an evolutionary change in vertebra number, if at any time this
+            became advantageous.
+        </p>
+
+        <p>
+            The evolutionary fact, which on this view requires a special explanation,
+            is that in large groups of organisms with widely diverse
+            adaptations, it has so seldom been found advantageous to make such
+            a change, for in this the meristic variates offer a very striking contrast
+            to the metrical variates. The integral numbers appear to be
+            possessed of a special kind of stability favouring a conservative
+            tendency in evolution, which is not to be found in the simple measurements.
+            It is possible that the explanation of this tendency lies in
+            the simple fact that the intercalation or omission of a member of
+            a series of structures requires a corresponding modification of a
+            number of associated organs, such as attached muscles, nerves, blood-vessels,<!-- line-end "blood-" / "vessels": the entry has no other instance; hyphen kept (judgment, see notes) -->
+            etc.; and that even in cases where there is a slight advantage
+            to be gained by a complete reorganization on the basis of an increased
+            number of vertebrae, it may well be that such advantage is less than
+            the disadvantage suffered initially owing to the disorganization of
+            associated structures in any individuals which happen to have the
+            higher number. Even if the associated structures were morphologically
+            complete, it is not certain that all quantitative physiological
+            adjustments will be perfectly co-ordinated. The argument is a special
+            case of a more general one to the effect that in any highly adapted
+            organism the probability of advantage through any considerable
+            evolutionary step (saltation) rapidly becomes infinitesimal as the
+            step is increased in magnitude.
+        </p>
+
+        <p>
+            The liability to maladjustment should of course be least in species
+            showing considerable variability, such as the eel, in which we may
+            expect the developmental processes to be carried through nearly
+            perfectly whatever the actual number of vertebrae laid down. It
+            should be greatest where the meristic variate is most constant, and
+            where the capacity of the developmental mechanisms for dealing
+            with other numbers has not been subjected to selection in previous
+            generations. In these, however, the rarity of the exceptions precludes
+            the possibility of demonstrating any associated signs of abnormal
+            development. An intermediate case, for which some data are available,
+            is afforded by the herring. Ford and Bull have studied the
+            occurrence of fused and abnormal vertebrae in this fish. Out of
+            <!-- page 115 (PDF 135) -->
+            nearly 7,000 skeletons examined 95 were found to contain abnormal
+            or multiple structures. If each element in these structures is counted
+            as a whole vertebra it is found that the mean vertebra number of the
+            abnormal skeletons is 55·82, which exceeds the mean value for normal
+            skeletons by only 0·03. Although the mean values are thus brought
+            into close agreement the variability of the abnormal skeletons is very
+            much greater than that of the normal. In other words the extreme
+            vertebra numbers 53 and 58 show the highest percentages of abnormal
+            skeletons, the median vertebra numbers 55 and 56, which contain
+            nearly 90 per cent. of the fish, show the lowest percentages, while the
+            intermediate numbers 54 and 57 show intermediate percentages
+            abnormal. The actual percentages obtained from Ford and Bull's
+            data are as follows:
+        </p>
+
+        <!-- Original: Table 6, page 115.  The table prints no title, only its label. -->
+        <table xml:id="ch5-table-vertebra-abnormal">
+            <title/>
+            <tabular>
+                <col halign="left"/>
+                <col halign="center"/>
+                <col halign="center"/>
+                <col halign="center"/>
+                <col halign="center"/>
+                <col halign="center"/>
+                <col halign="center"/>
+                <row>
+                    <cell/>
+                    <cell colspan="6"><em>Vertebra number.</em></cell>
+                </row>
+                <row>
+                    <cell/>
+                    <cell>53</cell>
+                    <cell>54</cell>
+                    <cell>55</cell>
+                    <cell>56</cell>
+                    <cell>57</cell>
+                    <cell>58</cell>
+                </row>
+                <row>
+                    <cell>Per cent. abnormal</cell>
+                    <cell>45·5</cell>
+                    <cell>4·1</cell>
+                    <cell>1·2</cell>
+                    <cell>1·1</cell>
+                    <cell>2·6</cell>
+                    <cell>10·0</cell>
+                </row>
+                <row>
+                    <cell>Percentage frequency</cell>
+                    <cell>0·08</cell>
+                    <cell>1·06</cell>
+                    <cell>28·36</cell>
+                    <cell>61·30</cell>
+                    <cell>8·91</cell>
+                    <cell>0·29</cell>
+                </row>
+            </tabular>
+        </table>
+
+        <p>
+            It will be observed that the fish with the rarer vertebra numbers
+            show a very pronounced liability to develop abnormal structures. If
+            such a tendency is general in the case of unwonted meristic variations,
+            as seems on general grounds to be extremely probable, any meristic
+            variation from the existing standard must in general encounter
+            appreciable counter selection, and could scarcely establish itself
+            unless the increased number conferred advantages which could be
+            obtained in no other way.
+        </p>
+
+        <p>
+            If we are right in referring the conservative tendency, which is
+            observed to hold in meristic matters, to the liability to disorganization
+            consequent upon a sudden change, it follows that this tendency
+            must be in at least partial abeyance at periods in which the associated
+            structures, or their relationships to the vertebrae are, for other reasons,
+            in a state of reorganization. Such a pronounced change in the
+            structure and movements of the body as must have been required
+            in the adoption of the habits of the flat fish, or in the musculature of
+            the neck by the inverted position of the sloth, may thus have afforded
+            a temporary opportunity for a form of variability always present,
+            though constantly kept in subjection, to produce for once an evolutionary
+            modification.
+        </p>
+    </section>
+
+    <!-- page 116 (PDF 136) -->
+    <!-- Original: unnumbered section, page 116 -->
+    <section xml:id="ch5-section-recent-selection">
+        <title>Biometrical effects of recent selection</title>
+
+        <p>
+            The immediate effect of selection in either direction is to change the
+            average value of the metrical or meristic variate, as the case may be.
+            Such an effect can only be detected if successive average values can
+            be determined, as is the case with some palaeontological material.
+            A further effect may be anticipated in a slight reduction of the
+            variance, by the elimination of factors previously contributing to it;
+            this effect will be extremely small, and would in any case give no
+            indication as to whether the selection had favoured an increase or
+            decrease in size. Among the third degree functions of the measurements
+            there should, however, be traces of recent selection, which
+            would differ according to the direction in which the selection has
+            been applied. For a selection in favour of increased size would only
+            temporarily displace recessive genes having a dwarfing effect, and
+            these should remain in the species during such a process. On the
+            other hand a recessive gene, the effect of which is to increase the
+            metrical character, would have a chance during such a process of
+            becoming established throughout the species, by the extinction of its
+            allelomorph. Consequently after such selection has been long in
+            action the recessive genes should more frequently tend to diminish
+            than to increase the character studied. Equally when, as in the
+            development of toy breeds of dogs, selection has favoured diminished
+            size, we should expect to find an excess of recessives tending to
+            increase the average dimensions.
+        </p>
+
+        <p>
+            The biometrical detection and measurement of any prevalence of
+            dominance in one direction over that in the other would certainly
+            require very ample material, but apart from this the necessary
+            calculations appear to be straightforward. The simplest method,
+            that of measuring the asymmetry of the frequency distribution by
+            means of the third moment, will encounter some difficulties of
+            interpretation owing to the effects of environmental variations; for
+            this reason it may be inferior to the study of the asymmetry of large
+            fraternities derived from different pairs of parents. The most direct
+            investigation would be rendered possible by considering in conjunction
+            the measurements of father, mother, and offspring, and
+            expressing the regression of the size of the offspring upon the sizes of
+            the two parents in a regression formula of the form
+            <md>
+                <mrow>ax+by-cxy</mrow>
+            </md>
+            <!-- page 117 (PDF 137) -->
+            in which, <m>x</m> and <m>y</m> are the parental measurements, and <m>a</m>, <m>b</m>, <m>c</m> the
+            coefficients to be determined from the data. Selection for increased
+            size will then tend to produce positive values of <m>c</m>, or in general to
+            increase its value algebraically, while selection in the opposite
+            direction will tend to decrease it, and to produce negative values.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 117 -->
+    <section xml:id="ch5-section-summary">
+        <title>Summary</title>
+
+        <p>
+            In the two preceding chapters an attempt has been made to check
+            the adequacy of the genetic theory of Natural Selection by a detailed
+            examination of the method by which on this view new genes arise,
+            prevail, or become extinct, and in particular new gene contrasts, or
+            Mendelian factors, become temporarily or permanently established
+            as contributors to that stock of organic variability from which the
+            rate of progress of species has been shown to depend.
+        </p>
+
+        <p>
+            The examination of the important problem of the survival of
+            individual genes is much simplified by the fact that so long as few are
+            in existence all other effects are unimportant compared with the
+            fortuitous element in the survival and reproduction of their bearers.
+            In many important cases the survival for a single generation may be
+            represented by a function simply related to the Poisson series, and
+            in many other cases by the substitution for a generation of the
+            appropriate biological cycle the same formulae will supply an excellent
+            approximation.
+        </p>
+
+        <p>
+            Although initially subject to the full force of random survival,
+            beneficial mutations have a finite probability, simply related to the
+            benefit which they confer, of establishing themselves as permanent
+            in the heredity of the species. They can, therefore, have occurred but
+            a small number of times before this event is rendered practically
+            certain. The mutation rates during their period of trial must
+            therefore be generally exceedingly minute, and it must frequently
+            happen that nearly the whole of the individual genes that ultimately
+            pervade the species will have been derived by descent from a single
+            such mutant.
+        </p>
+
+        <p>
+            An examination of the statistical equilibrium established between
+            new mutations and the causes of the extinction of genes, shows that
+            advantageous mutations, at all levels of advantage, resemble neutral
+            mutations in the distribution of gene ratios established, the frequency
+            being equal in all equal intervals of the variate <m>z</m>, in which it is convenient
+            to measure variations in gene ratio. The range of <m>z</m> is longer
+            <!-- page 118 (PDF 138) -->
+            in abundant than in rare species, and for this reason the number of
+            factorial differences maintained in an abundant species bears a higher
+            ratio to the rate of occurrence of new mutations than does the
+            number maintained in rare species. The range of selective advantage
+            which may be regarded as effectively neutral is, however, extremely
+            minute, being inversely proportional to the population of the species.
+            Since it is scarcely credible that such a perfect equipoise of selective
+            advantage could be maintained during the course of evolutionary
+            change, random survival, while the dominant consideration in respect
+            to the survival of individual genes, is of merely academic interest in
+            respect to the variance maintained in the species, which must be
+            mainly supplied by definitely advantageous mutations. In particular
+            the rate of decay of variance due to random extinction in the total
+            absence of mutations is shown to be of the most trifling importance.
+        </p>
+
+        <p>
+            There are, on the theory here developed, the strongest theoretical
+            grounds for concluding that the more numerous species must <em>ceteris
+            paribus</em> tend to be the more variable, though the rate at which
+            variability should increase in relation to increased numbers can, it
+            would seem, only be established by direct observation. The relationship
+            between abundance and variability has been confirmed by a
+            fine body of observations on moths, but deserves extensive investigation
+            in other groups. An evolutionary consequence of some importance
+            is that in general a smaller number of large species must
+            be increasing in numbers at the expense of a larger number of small
+            species, the continuous extinction of the latter setting a natural check
+            to the excessive subdivision of species which would ensue upon a too
+            fine and detailed specialization.
+        </p>
+
+        <p>
+            Of great importance for our subject is the occurrence, even when
+            due to exceptional circumstances, of gene ratios which are stable
+            under selective influences; since factors of this kind cannot be
+            eliminated unless and until, in the process of evolutionary change,
+            the stability is upset. The simplest type of these occurs when the
+            heterozygote of a single factor is favoured by selection at the expense
+            of both homozygotes. It is shown that in this case an equilibrium
+            always exists and is always stable, whereas in the opposite case the
+            equilibrium is unstable, and the less numerous gene will be continuously
+            eliminated until its extinction. The accumulation of
+            factors in which the heterozygote is favoured will give a constant
+            average advantage to cross- over self-fertilization, in the sense that
+            <!-- page 119 (PDF 139) -->
+            the progeny by cross-fertilization has a higher average reproductive
+            value, and is worth more to produce, than the progeny by self-fertilization.
+            The development of separate sexes in motile animals
+            and of the many devices to ensure cross-pollination in plants, though
+            not the origin of sexual reproduction itself, seems to be ascribable to
+            the small constant individual advantages due to the favouring of the
+            heterozygote; at least if we include in this phrase the constant
+            tendency of the heterozygote to resemble the more favourable
+            homozygous form, examined in Chapter III<!-- XREF: ch3 -->.
+        </p>
+
+        <p>
+            Other types of stable equilibrium may be established by the interaction
+            of two or more factors. The importance of this group of cases
+            lies in their constant tendency, whenever two such factors are in the
+            same linkage group, for the linkage between them to be increased.
+            The same consequence ensues, without the establishment of stable
+            equilibrium, when two factors of such a group both modify the
+            magnitude of any simple physical measurement, and have no other
+            effects of importance to survival. There is thus shown to be an
+            agency constantly favouring closer linkage between factors of the
+            same group, and since linkage values are eminently liable to selective
+            modification, and are not, in most species investigated, such as to
+            preclude frequent crossing over, it is an inevitable inference that
+            some other cause must induce an equally powerful selection in favour
+            of crossing over. While the mathematical difficulties of an exact
+            investigation are worthy of a far more extended treatment, it is
+            suggested that such an agency may be found in the advantage of
+            combining different advantageous mutations, which, unless they
+            occur consecutively, can only be done by recombination. It seems
+            probable that in order to exert a perceptible influence upon linkage
+            the stream of favourable mutations would need to be a considerable
+            one, and that with further extensions of our knowledge in
+            this direction it may prove possible, by this means, to gauge its
+            magnitude.
+        </p>
+
+        <p>
+            Mutations whose effect is produced only upon simple metrical
+            characters will, unless their effects are very minute, be exposed to
+            counter-selection, and the mutant gene, whether its effect be positive
+            or negative, will tend to become recessive. Dominance in such cases
+            should be incomplete, though in most factors exposed long to counter-selection<!-- line-end "counter-" / "selection": hyphen kept, as this paragraph prints "counter-selection" mid-line -->
+            the heterozygote should differ from the non-mutant
+            homozygote by less than 1/20 of the difference between the homozygotes.<!-- page 120 (PDF 140): the page turns inside "homozy-gotes" -->
+            The evidence of dominance observed in metrical characters is
+            thus in full accord with the analytic theory.
+        </p>
+
+        <p>
+            Meristic variation is, in those cases which have been investigated,
+            certainly due to an underlying quantitative variate. Specific modification
+            in such characters is, however, constantly opposed by selection,
+            arising by the interaction of co-ordinated structures. The striking
+            conservatism manifested by large groups of organisms in meristic
+            characters is thus rendered intelligible, while the possibility of their
+            modification at any time, during the reorganization of the relationships
+            and attachments of associated structures, is constantly maintained.
+            Such anomalies as occur in the numerical variations in the
+            neck vertebrae of mammals may be cited as illustrating both sides
+            of the working of this principle.
+        </p>
+    </section>
 </chapter>
