@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: R. A. Fisher, The genetical theory of natural selection, Oxford, Clarendon Press, 1930. -->
+<!-- Catalog record: books/fisher-genetical-theory-natural-1930.yml.  Scan: internet-archive geneticaltheoryo00fishuoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-fisher-genetical-theory-natural-1930">
+        <title>The genetical theory of natural selection</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>R. A. Fisher</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface, printed pages [vii]-x -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- Original: Description of coloured plates, printed pages xiii-xiv -->
+            <xi:include href="entries/plates-description.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. The nature of inheritance, printed pages 1-21 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. The fundamental theorem of natural selection, printed pages 22-47 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. The evolution of dominance, printed pages 48-69 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Variation as determined by mutation and selection, printed pages 70-96 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Variation as determined by mutation and selection (continued), printed pages 97-120 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Sexual reproduction and sexual selection, printed pages 121-145 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Mimicry, printed pages 146-169 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Man and society, printed pages 170-187 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. The inheritance of human fertility, printed pages 188-209 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. Reproduction in relation to social class, printed pages 210-227 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: XI. The social selection of fertility, printed pages 228-255 -->
+        <xi:include href="entries/ch11.ptx"/>
+        <!-- Original: XII. Conditions of permanent civilization, printed pages 256-265 -->
+        <xi:include href="entries/ch12.ptx"/>
+
+        <backmatter>
+            <!-- Original: Works cited, printed pages 266-268 -->
+            <xi:include href="entries/works-cited.ptx"/>
+            <!-- Original: Index, printed pages 269-272 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
