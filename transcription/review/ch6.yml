@@ -1,0 +1,3 @@
+entry: ch6
+decisions: []
+summary: "The only findings file I could find (findings-claude.yml) lists no findings, and PDF 141 matches the transcription when checked against its page image. I made no changes to source/entries/ch6.ptx. Shell access was denied, so I could not list the review folder or use ./scan; a second reviewer's file under a name other than findings-codex.yml / findings-checks.yml would not have been seen."
