@@ -1,0 +1,24 @@
+entry: ch11
+decisions:
+  - pdf_page: 257
+    where: "de Candolle quotation, 'aisées ou riches'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "French quotation: the page prints 'ou' (French 'or'), not OCR damage of 'on'"
+  - pdf_page: 257
+    where: "de Candolle quotation, 'qui ont la plus petite chance'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "French quotation: the page prints 'ont' (French 'have'), not 'out'"
+  - pdf_page: 257
+    where: "de Candolle quotation, 'Leur proportion doit donc'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "French quotation: the page prints 'donc' (French 'therefore'), not 'done'"
+summary: "The only findings were three automated flags on French words in the de Candolle quotation (PDF 257). On the page they are correct French and match the scan, so the transcription is unchanged; the claude reviewer reported no findings."
