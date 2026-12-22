@@ -513,7 +513,7 @@
             <!-- page 10 (PDF 30) -->
             survival and reproduction. The effect of chance survival is easily
             susceptible of calculation, and it appears, as will be demonstrated
-            more fully (<xref ref="ch4" text="custom">Chapter IV</xref>), that in a population of <m>n</m> individuals breeding
+            more fully (Chapter IV<!-- XREF: ch4 -->), that in a population of <m>n</m> individuals breeding
             at random the variance will be halved by this cause acting alone
             in <m>1{\cdot}4\,n</m> generations. Since the number of individuals surviving to
             reproduce in each generation must in most species exceed a million,
@@ -524,7 +524,7 @@
         </p>
 
         <p>
-            It will be seen in <xref ref="ch4" text="custom">Chapter IV</xref> that selection is a much more important
+            It will be seen in Chapter IV<!-- XREF: ch4 --> that selection is a much more important
             agency in keeping the variability of species within limits. But
             even relatively intense selection will change the ratio <m>p : q</m> of the
             gene frequencies relatively slowly, and no reasonable assumptions
@@ -980,7 +980,7 @@
             if the mutant gene were opposed, even by a very minute selective
             disadvantage, the change would be brought to a standstill at a very
             early stage. The ideas necessary for a precise examination of the
-            nature of selective advantage will be developed in <xref ref="ch2" text="custom">Chapter II</xref>; but
+            nature of selective advantage will be developed in Chapter II<!-- XREF: ch2 -->; but
             it will be readily understood that if we speak of a selective advantage
             of one per cent., with the meaning that animals bearing one gene
             have an expectation of offspring only one per cent. greater than those
