@@ -1,0 +1,17 @@
+entry: ch5
+decisions:
+  - pdf_page: 125
+    where: "p. 105, last paragraph: \"If the three geuotypes are in the proportion\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the page prints \"geuotypes\" (turned n; a reader has pencil-circled it). The file keeps the misprint with an 'As printed' comment, as the rules require."
+  - pdf_page: 129
+    where: "p. 109, first line: \"balanced by counterselcction\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the page clearly prints \"counterselcction\" (c for the second e). The file keeps the misprint with an 'As printed' comment."
+summary: "The only findings were the worker's two OCR-damage checks. Both words are real misprints on the page and are already kept as printed with comments, so both are rejected and the transcription is unchanged."
