@@ -1,0 +1,9 @@
+entry: ch2
+decisions:
+  - pdf_page: 51
+    where: "last paragraph, 'If a is the magnitude of the average excess ... and α the magnitude of the average effect'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "Not an error in ch2: the zoom of PDF 51 shows italic a (with stem) for the average excess and round α for the average effect, and the transcription has exactly that (ch2.ptx line 491). But the a/α rule in conventions.md glosses them the other way round ('a (average effect) and α (average excess)'). Someone keeping conventions.md should swap the two glosses so they match the page; the glyph shapes and the instruction `a, \\alpha` need no change. ch2.ptx is left unchanged."
+summary: "The single reviewer (claude) found no errors in ch2. I checked their note on PDF 51: the page and the transcription agree (a = average excess, α = average effect). The a/α gloss in conventions.md is reversed, which is left as a question because conventions.md is read only. ch2.ptx is unchanged."

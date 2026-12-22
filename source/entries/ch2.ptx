@@ -2,7 +2,1245 @@
 <!-- Original: II. The fundamental theorem of natural selection -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The fundamental theorem of natural selection</title>
-    <p>
-        Not yet transcribed (printed pages 22-47).
-    </p>
+
+    <!-- page 22 (PDF 42) -->
+    <introduction>
+        <!-- Original: the chapter's summary list of its section titles, in small type -->
+        <p>
+            The life table and the table of reproduction.
+            The Malthusian parameter of population increase.
+            Reproductive value.
+            The genetic element in variance.
+            Natural Selection.
+            The nature of adaptation.
+            Deterioration of the environment.
+            Changes in population.
+            Summary.
+        </p>
+
+        <!-- Original: two epigraphs, set in italic, the author's name in small capitals.     -->
+        <!-- As in ch1, each is a blockquote with an attribution.                              -->
+        <blockquote>
+            <p>
+                <em>One has, however, no business to feel so much surprise at one's ignorance,
+                when one knows how impossible it is without statistics to conjecture the
+                duration of life and percentage of deaths to births in mankind.</em>
+            </p>
+            <attribution>Darwin, 1845. (<pubtitle>Life and Letters</pubtitle>, ii, 33.)</attribution>
+        </blockquote>
+
+        <blockquote>
+            <p>
+                <em>In the first place it is said</em><mdash/><em>and I take this point first, because the imputation
+                is too frequently admitted by Physiologists themselves</em><mdash/><em>that Biology differs
+                from the Physico-chemical and Mathematical sciences in being</em> <sq><em>inexact</em></sq>.
+            </p>
+            <attribution>Huxley, 1854.</attribution>
+        </blockquote>
+    </introduction>
+
+    <!-- Original: unnumbered section, page 22 -->
+    <section xml:id="ch2-section-life-table">
+        <title>The life table</title>
+
+        <p>
+            In order to obtain a distinct idea of the application of Natural
+            Selection to all stages in the life-history of an organism, use may be
+            made of the ideas developed in the actuarial study of human mortality.
+            These ideas are not in themselves very recondite, but being
+            associated with the laborious computations and the technical notation
+            employed in the practical business of life insurance, are not so
+            familiar as they might be to the majority of biologists. The text-books
+            on the subject, moreover, are devoted to the chances of death,
+            and to monetary calculations dependent on these chances, whereas
+            in biological problems at least equal care and precision of ideas is
+            requisite with respect to reproduction, and especially to the combined
+            action of these two agencies in controlling the increase or decrease of
+            the population.
+        </p>
+
+        <p>
+            The object of the present chapter is to combine certain ideas
+            derivable from a consideration of the rates of death and reproduction
+            of a population of organisms, with the concepts of the factorial
+            scheme of inheritance, so as to state the principle of Natural Selection
+            in the form of a rigorous mathematical theorem, by which the rate
+            of improvement of any species of organisms in relation to its environment
+            is determined by its present condition.
+        </p>
+
+        <p>
+            The fundamental apparatus of the actuary's craft is what is known
+            <!-- page 23 (PDF 43) -->
+            as a life table. This shows, for each year of age, of the population
+            considered, the proportion of persons born alive who live to attain
+            that age. For example, a life table may show that the proportion of
+            persons living to the age of 20 is 88 per cent., while only 80 per cent.
+            reach the age of 40. It will be easily inferred that 12 per cent. of
+            those born alive die in the first 20 years of life, and 8 per cent. in the
+            second 20 years. The life table is thus equivalent to a statement of
+            the frequency distribution of the age of death in the population concerned.
+            The amount by which each entry is less than the preceding
+            entry represents the number of deaths between these limits of age,
+            and this divided by the number living at the earlier age gives the
+            probability of death within a specified time of those living at that age.
+            Since the probability of death changes continuously throughout life,
+            the death rate at a given age can only be measured consistently by
+            taking the age interval to be infinitesimal. Consequently if <m>l_x</m> is the
+            number living to age <m>x</m>, the death rate at age <m>x</m> is given by:
+            <md>
+                <mrow>\mu_x = -\frac{1}{l_x}\frac{d}{dx}l_x = -\frac{d}{dx}(\log l_x),</mrow>
+            </md>
+            the logarithm being taken, as in most mathematical representations,
+            to be on the Natural or Naperian system. The life table thus contains
+            a statement of the death rates at all ages, and conversely can be
+            constructed from a knowledge of the course taken by the death rate
+            throughout life. This in fact is the ordinary means of constructing the
+            life tables in practical use.
+        </p>
+
+        <p>
+            It will not be necessary to discuss the technical procedure employed
+            in the construction of life tables, the various conventions employed
+            in this form of statement, nor the difficulties which arise in the interpretation
+            of the observational data available in practice for this
+            purpose. It will be sufficient to state only one point. As in all other
+            experimental determinations of theoretical values, the accuracy
+            attainable in practice is limited by the extent of the observations;
+            the result derived from any finite number of observations will be
+            liable to an error of random sampling, but this fact does not, in any
+            degree, render such concepts as death rates or expectations of life
+            obscure or inexact. These are statements of probabilities, averages
+            &amp;c., pertaining to the hypothetical population sampled, and depend
+            only upon its nature and circumstances. The inexactitude of our
+            methods of measurement has no more reason in statistics than it has
+            <!-- page 24 (PDF 44) -->
+            in physics to dim our conception of that which we measure. These
+            conceptions would be equally clear if we were stating the chances of
+            death of a single individual of unique genetic constitution, or of one
+            exposed to an altogether transient and exceptional environment.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 24 -->
+    <section xml:id="ch2-section-reproduction-table">
+        <title>The table of reproduction</title>
+
+        <p>
+            The life table, although itself a very comprehensive statement, is
+            still inadequate to express fully the relation between an organism and
+            its environment; it concerns itself only with the chances or frequency
+            of death, and not at all with reproduction. To repair this deficiency it
+            is necessary to introduce a second table giving rates of reproduction
+            in a manner analogous to the rates of death at each age. Just as a
+            person alive at the beginning of any infinitesimal age interval <m>dx</m> has
+            a chance of dying within that interval measured by <m>\mu_x\,dx</m>, so the
+            chance of reproducing within this interval will be represented by <m>b_x\,dx</m>,
+            in which <m>b_x</m> may be called the rate of reproduction at age <m>x</m>. Again, just
+            as the chance of a person chosen at birth dying within a specified
+            interval of age <m>dx</m> is <m>l_x\mu_x\,dx</m>, so the chance of such a person living to
+            reproduce in that interval will be <m>l_xb_x\,dx</m>.
+        </p>
+
+        <p>
+            Owing to bisexual reproduction a convention must be introduced
+            into the measurement of <m>b_x</m>, for each living offspring will be credited
+            to both parents, and it will seem proper to credit each with one half
+            in respect of each offspring produced. This convention will evidently
+            be appropriate for those genes which are not sex-linked (autosomal
+            genes) for with these the chance of entering into the composition of
+            each offspring is known to be one half. In the case of sex-linked genes
+            those of the heterogametic parent will be perpetuated or not according
+            as the offspring is male or female. These sexes, it is true, will not
+            be produced in exactly equal numbers, but since both must co-operate
+            in each act of sexual reproduction, it is clear that the different
+            frequencies at birth must ultimately be compensated by sexual
+            differences in the rates of death and reproduction, with the result that
+            the same convention appears in this case to be equally appropriate.
+        </p>
+
+        <p>
+            A similar convention, appropriate in the sense of bringing the
+            formal symbolism of the mathematics into harmony with the biological
+            facts, may be used with respect to the period of gestation. For it
+            will happen occasionally that a child is born after the death of its
+            father. The children born to fathers aged <m>x</m> should in fact be credited
+            to males aged three-quarters of a year younger. Such corrections are
+            <!-- page 25 (PDF 45) -->
+            not a necessity to an exact mathematical representation of the facts,
+            but are a manifest convenience in simplifying the form of expression;
+            thus with mankind we naturally think of the stage in the life-history
+            as measured in years from birth. With other organisms the variable
+            <m>x</m> which with man represents this age, may in some cases be more
+            conveniently used to indicate rather the stage in the life history
+            irrespective of chronological age, merely to give greater vividness to
+            the meaning of the symbolism, but without altering the content of
+            the symbolical statements.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 25 -->
+    <section xml:id="ch2-section-malthusian-parameter">
+        <title>The Malthusian parameter of population increase</title>
+
+        <p>
+            If we combine the two tables giving the rates of death and reproduction,
+            we may, still speaking in terms of human populations, at
+            once calculate the expectation of offspring of the newly-born child.
+            For the expectation of offspring in each element of age <m>dx</m> is <m>l_xb_x\,dx</m>,
+            and the sum of these elements over the whole of life will be the
+            total expectation of offspring. In mathematical terms this is
+            <md>
+                <mrow>\int_0^\infty l_xb_x\,dx,</mrow>
+            </md>
+            where the integral is extended from zero, at birth, to infinity, to cover
+            every possible age at which reproduction might conceivably take
+            place. If at any age reproduction ceases absolutely, <m>b_x</m> will thereafter
+            be zero and so give automatically the effect of a terminating integral.
+        </p>
+
+        <p>
+            The expectation of offspring determines whether in the population
+            concerned the reproductive rates are more or less than sufficient to
+            balance the existing death rates. If its value is less than unity the
+            reproductive rates are insufficient to maintain a stationary population,
+            in the sense that any population which constantly maintained
+            the death and reproduction rates in question would, apart from
+            temporary fluctuations, certainly ultimately decline in numbers at a
+            calculable rate. Equally, if it is greater than unity, the population
+            biologically speaking is more than holding its own, although the
+            actual number of heads to be counted may be temporarily decreasing.
+        </p>
+
+        <p>
+            This consequence will appear most clearly in its quantitative aspect
+            if we note that corresponding to any system of rates of death and
+            reproduction, there is only one possible constitution of the population
+            in respect of age, which will remain unchanged under the action of
+            this system. For if the age distribution remains unchanged the
+            <!-- page 26 (PDF 46) -->
+            relative rate of increase or decrease of numbers at all ages must be
+            the same; let us represent the relative rate of increase by <m>m</m>; which
+            will also represent a decrease if <m>m</m> is negative. Then, owing to the
+            constant rates of reproduction, the rate at which births are occurring
+            at any epoch will increase proportionately to <m>e^{mt}</m>. At any particular
+            epoch, for which we may take <m>t=0</m>, the rate at which births were
+            occurring <m>x</m> years ago will be proportional to <m>e^{-mx}</m>, and this is the rate
+            at which births were occurring at the time persons now of age <m>x</m> were
+            being born. The number of persons in the infinitesimal age interval
+            <m>dx</m> will therefore be <m>e^{-mx}l_x\,dx</m>, for of those born only the fraction <m>l_x</m>
+            survive to this age. The age distribution is therefore determinate if
+            the number <m>m</m> is uniquely determined. But knowing the numbers
+            living at each age, and the reproductive rates at each age, the rate at
+            which births are now occurring can be calculated, and this can be
+            equated to the known rate of births appropriate to <m>t=0</m>. In fact, the
+            contribution to the total rate, of persons in the age interval <m>dx</m>, must
+            be <m>e^{-mx}l_xb_x\,dx</m>, and the aggregate for all ages must be
+            <md>
+                <mrow>\int_0^\infty e^{-mx}l_xb_x\,dx,</mrow>
+            </md>
+            which, when equated to unity, supplies an equation for <m>m</m>, of which
+            one and only one real solution exists. Since <m>e^{-mx}</m> is less than unity for
+            all values of <m>x</m>, if <m>m</m> is positive, and is greater than unity for all values
+            of <m>x</m>, if <m>m</m> is negative, it is evident that the value of <m>m</m>, which reduces
+            the integral above expressed to unity, must be positive if the expectation
+            of offspring exceeds unity, and must be negative if it falls short
+            of unity.
+        </p>
+
+        <p>
+            The number <m>m</m> which satisfies this equation is thus implicit in any
+            given system of rates of death and reproduction, and measures the
+            relative rate of increase or decrease of a population when in the steady
+            state appropriate to any such system. In view of the emphasis laid
+            by Malthus upon the <sq>law of geometric increase</sq> <m>m</m> may appropriately
+            be termed the Malthusian parameter of population increase. It
+            evidently supplies in its negative values an equally good measure of
+            population decrease, and so covers cases to which, in respect of mankind,
+            Malthus paid too little attention.
+        </p>
+
+        <p>
+            In view of the close analogy between the growth of a population
+            supposed to follow the law of geometric increase, and the growth of
+            capital invested at compound interest, it is worth noting that if we
+            <!-- page 27 (PDF 47) -->
+            regard the birth of a child as the loaning to him of a life, and the birth
+            of his offspring as a subsequent repayment of the debt, the method by
+            which <m>m</m> is calculated shows that it is equivalent to answering the
+            question<mdash/>At what rate of interest are the repayments the just
+            equivalent of the loan? For the unit investment has an expectation
+            of a return <m>l_xb_x\,dx</m> in the time interval <m>dx</m>, and the present value of this
+            repayment, if <m>m</m> is the rate of interest, is <m>e^{-mx}l_xb_x\,dx</m>; consequently the
+            Malthusian parameter of population increase is the rate of interest at
+            which the present value of the births of offspring to be expected is
+            equal to unity at the date of birth of their parent. The actual values
+            of the parameter of population increase, even in sparsely populated
+            dominions, do not, however, seem to approach in magnitude the rates
+            of interest earned by money, and negative rates of interest are, I
+            suppose, unknown to commerce.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 27 -->
+    <section xml:id="ch2-section-reproductive-value">
+        <title>Reproductive value</title>
+
+        <p>
+            The analogy with money does, however, make clear the argument
+            for another simple application of the combined death and reproduction
+            rates. We may ask, not only about the newly born, but about persons
+            of any chosen age, what is the present value of their future offspring;
+            and if present value is calculated at the rate determined as before, the
+            question has the definite meaning<mdash/>To what extent will persons of
+            this age, on the average, contribute to the ancestry of future generations?
+            The question is one of some interest, since the direct action of
+            Natural Selection must be proportional to this contribution. There
+            will also, no doubt, be indirect effects in cases in which an animal
+            favours or impedes the survival or reproduction of its relatives; as a
+            suckling mother assists the survival of her child, as in mankind a
+            mother past bearing may greatly promote the reproduction of her
+            children, as a foetus and in less measure a sucking child inhibits
+            conception, and most strikingly of all as in the services of neuter
+            insects to their queen. Nevertheless such indirect effects will in very
+            many cases be unimportant compared to the effects of personal reproduction,
+            and by the analogy of compound interest the present value
+            of the future offspring of persons aged <m>x</m> is easily seen to be
+            <md>
+                <mrow>v_x = \frac{e^{mx}}{l_x}\int_x^\infty e^{-mt}l_tb_t\,dt.</mrow>
+            </md>
+            Each age group may in this way be assigned its appropriate
+            <!-- page 28 (PDF 48) -->
+            reproductive value. <xref ref="ch2-figure-reproductive-value" text="custom">Fig. 2</xref> shows the reproductive value of women
+            according to age as calculated from the rates of death and reproduction
+            current in the Commonwealth of Australia about 1911. The
+            Malthusian parameter was at that time positive, and as judged from
+            <!-- Fig. 2 is printed here, inside the paragraph; the figure follows the paragraph. -->
+            female rates was nearly equivalent to <m>1\tfrac14</m> per cent. compound interest;
+            the rate would be lower for the men, and for both sexes taken together,
+            owing to the excess of men in immigration. The reproductive value,
+            which of course is not to be confused with the reproductive rate,
+            reaches its maximum at about <m>18\tfrac12</m>, in spite of the delay in reproduction
+            caused by civilized marriage customs; indeed it would have
+            been as early as 16, were it not that a positive rate of interest gives
+            higher value to the immediate prospect of progeny of an older woman,
+            compared to the more remote children of a young girl. If this is the
+            <!-- page 29 (PDF 49) -->
+            case among a people by no means precocious in reproduction, it would
+            be surprising if, in a state of society entailing marriage at or soon after
+            puberty, the age of maximum reproductive value should fall at any
+            later age than twelve. In the Australian data, the value at birth is
+            lower, partly by reason of the effect of an increasing population in
+            setting a lower value upon remote children and partly because of the
+            risk of death before the reproductive age is reached. The value shown
+            is probably correct, apart from changes in the rate since 1911, for
+            such a purpose as assessing how far it is worth while to give assistance
+            to immigrants in respect of infants (though of course, it takes no
+            account of the factor of eugenic quality), for such infants will usually
+            emigrate with their parents; but it is overvalued from the point of
+            view of Natural Selection to a considerable extent, owing to the capacity
+            of the parents to replace a baby lost during lactation. The
+            reproductive value of an older woman on the contrary is undervalued
+            in so far as her relations profit by her earnings or domestic assistance,
+            and this to a greater extent from the point of view of the Commonwealth,
+            than from that of Natural Selection. It is probably not without
+            significance in this connexion that the death rate in Man takes a
+            course generally inverse to the curve of reproductive value. The
+            minimum of the death rate curve is at twelve, certainly not far from
+            the primitive maximum of the reproductive value; it rises more
+            steeply for infants, and less steeply for the elderly than the curve of
+            reproductive value falls, points which qualitatively we should anticipate,
+            if the incidence of natural death had been to a large extent
+            moulded by the effects of differential survival.
+        </p>
+
+        <!-- Original: Fig. 2, page 28 (PDF 48). The caption is printed in two parts: a title line -->
+        <!-- after "Fig. 2.", then a paragraph in smaller type; both are kept, in order.            -->
+        <figure xml:id="ch2-figure-reproductive-value">
+            <caption>Reproductive value of Australian women.
+            The reproductive value for female persons calculated from the birth- and death-rates
+            current in the Commonwealth of Australia about 1911. The Malthusian
+            parameter is <m>+0{\cdot}01231</m> per annum.</caption>
+            <image source="ch2-figure-1" width="80%">
+                <description>
+                    <p>
+                        A line graph in a box. The horizontal axis, labelled <q>Age in years</q>,
+                        is marked 0, 10, 20, 30, 40 and 50, with a dashed vertical line at each of
+                        10, 20, 30 and 40; the vertical axis, labelled <q>Reproductive value</q>,
+                        is marked 0, 1, 2 and 3. The curve starts at about 2 at birth, rises
+                        steeply at first and then steadily to a maximum of about 2.85 at about
+                        18 years, falls almost in a straight line through about 1.6 at 30 years
+                        to about 0.35 at 40 years, and flattens out to nearly 0 by about 47 years.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            A property that well illustrates the significance of the method of
+            valuation, by which, instead of counting all individuals as of equal
+            value in respect of future population, persons of each age are assigned
+            an appropriate value <m>v_x</m>, is that, whatever may be the age constitution
+            of a population, its total reproductive value will increase or decrease
+            according to the correct Malthusian rate <m>m</m>, whereas counting all
+            heads as equal this is only true in the theoretical case in which the
+            population is in its steady state. For suppose the number of persons
+            in the age interval <m>dx</m> is <m>n_x\,dx</m>; the value of each element of the population
+            will be <m>n_xv_x\,dx</m>; in respect of each such group there will be a gain
+            in value by reproduction at the rate of <m>n_xb_xv_o\,dx</m>, a loss by death of
+            <m>n_x\mu_xv_x\,dx</m>, and a loss by depreciation of <m>-n_x\,dv_x</m>, or in all
+            <!-- The subscript of v_o here and on page 30 is printed as an italic letter o, not the -->
+            <!-- upright figure 0 of the integrals' limits (PDF 49, 50, zoomed); kept as printed.   -->
+            <md>
+                <mrow>n_x\{(b_xv_o-\mu_xv_x)\,dx+dv_x\},</mrow>
+            </md>
+            <!-- page 30 (PDF 50) -->
+            but by differentiating the equation by which <m>v_x</m> is defined, it appears
+            that
+            <md>
+                <mrow>\frac{1}{v_x}\frac{dv_x}{dx}+\frac{1}{l_x}\frac{dl_x}{dx}-m = \frac{-l_xb_xe^{-mx}}{\dfrac{v_x}{v_o}l_xe^{-mx}} = -\frac{b_xv_o}{v_x},</mrow>
+            </md>
+            or that
+            <md>
+                <mrow>dv_x-\mu_xv_x\,dx+b_xv_o\,dx = mv_x\,dx.</mrow>
+            </md>
+            Consequently the rate of increase in the total value of the population
+            is <m>m</m> times its actual total value, irrespective of its constitution in
+            respect of age. A comparison of the total values of the population at
+            two census epochs thus shows, after allowance for migration, the
+            genuine biological increase or decrease of the population, which may
+            be entirely obscured or reversed by the crude comparison of the
+            number of heads. The population of Great Britain, for example, must
+            have commenced to decrease biologically at some date obscured by
+            the war, between 1911 and 1921, but the census of 1921 showed a
+            nominal increase of some millions, and that of 1931 will, doubtless in
+            less degree, certainly indicate a further spurious period of increase,
+            due to the accumulation of persons at ages at which their reproductive
+            value is negligible.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 30 -->
+    <section xml:id="ch2-section-genetic-variance">
+        <title>The genetic element in variance</title>
+
+        <p>
+            Let us now consider the manner in which any quantitative individual
+            measurement, such as human stature, may depend upon the individual
+            genetic constitution. We may imagine, in respect of any pair
+            of alternative genes, the population divided into two portions, each
+            comprising one homozygous type together with half of the heterozygotes,
+            which must be divided equally between the two portions. The
+            difference in average stature between these two groups may then be
+            termed the average excess (in stature) associated with the gene substitution
+            in question. This difference need not be wholly due to the
+            single gene, by which the groups are distinguished, but possibly also
+            to other genes statistically associated with it, and having similar
+            or opposite effects. This definition will appear the more appropriate
+            if, as is necessary for precision, the population used to determine its
+            value comprises, not merely the whole of a species in any one generation
+            attaining maturity, but is conceived to contain all the genetic
+            combinations possible, with frequencies appropriate to their actual
+            <!-- page 31 (PDF 51) -->
+            probabilities of occurrence and survival, whatever these may be, and
+            if the average is based upon the statures attained by all these genotypes
+            in all possible environmental circumstances, with frequencies
+            appropriate to the actual probabilities of encountering these circumstances.
+            The statistical concept of the excess in stature of a given
+            gene substitution will then be an exact one, not dependent upon
+            chance as must be any practical estimate of it, but only upon the
+            genetic nature and environmental circumstances of the species. The
+            excess in a factor will usually be influenced by the actual frequency
+            ratio <m>p : q</m> of the alternative genes, and may also be influenced, by
+            way of departures from random mating, by the varying reactions of
+            the factor in question with other factors; it is for this reason that its
+            value for the purpose of our argument is defined in the precise
+            statistical manner chosen, rather than in terms of the average sizes
+            of pure genotypes, as would be appropriate in specifying such a value
+            in an experimental population, in which mating is under control, and
+            in which the numbers of the different genotypes examined is at the
+            choice of the experimenter.
+        </p>
+
+        <p>
+            For the same reasons it is also necessary to give a statistical
+            definition of a second quantity, which may be easily confused with
+            that just defined, and may often have a nearly equal value, yet which
+            must be distinguished from it in an accurate argument; namely the
+            average effect produced in the population as genetically constituted,
+            by the substitution of the one type of gene for the other. By whatever
+            rules mating, and consequently the frequency of different gene
+            combinations, may be governed, the substitution of a small proportion
+            of the genes of one kind by the genes of another will produce a
+            definite proportional effect upon the average stature. The amount of
+            the difference produced, on the average, in the total stature of the population,
+            for each such gene substitution, may be termed the average
+            effect of such substitution, in contra-distinction to the average excess
+            as defined above. In human stature, for example, the correlation
+            found between married persons is sufficient to ensure that each gene
+            tending to increase the stature must be associated with other genes
+            having a like effect, to an extent sufficient to make the average
+            excess associated with each gene substitution exceed its average
+            effect by about a quarter.
+        </p>
+
+        <!-- a and alpha in this chapter are told apart by shape on zooms of every occurrence  -->
+        <!-- (conventions: italic a has a stem; alpha is round, with no stem). The page prints   -->
+        <!-- a for the average excess and alpha for the average effect.                         -->
+        <p>
+            If <m>a</m> is the magnitude of the average excess of any factor, and <m>\alpha</m> the
+            magnitude of the average effect on the chosen measurement, we shall
+            <!-- page 32 (PDF 52) -->
+            now show that the contribution of that factor to the genetic variance
+            is represented by the expression <m>pqa\alpha</m>.
+        </p>
+
+        <p>
+            The variable measurement will be represented by <m>x</m>, and the relation
+            of the quantities <m>\alpha</m> to it may be made more clear by supposing that
+            for any specific gene constitution we build up an <sq>expected</sq> value, <m>X</m>,
+            by adding together appropriate increments, positive or negative,
+            according to the natures of the genes present. This expected value
+            will not necessarily represent the real stature, though it may be a
+            good approximation to it, but its statistical properties will be more
+            intimately involved in the inheritance of real stature than the
+            properties of that variate itself. Since we are only concerned with
+            variation we may take as a primary ingredient of the value of <m>X</m>, the
+            mean value of <m>x</m> in the population, and adjust our positive and negative
+            increments for each factor so that these balance each other when
+            the whole population is considered. Since the increment for any one
+            gene will appear <m>p</m> times to that for its alternative gene <m>q</m> times in the
+            whole population, the two increments must be of opposite sign and in
+            the ratio <m>q : (-p)</m>. Moreover, since their difference must be <m>\alpha</m>, the
+            actual values cannot but be <m>q\alpha</m> and <m>(-p\alpha)</m> respectively.
+        </p>
+
+        <p>
+            The value of the average excess <m>a</m> of any gene substitution was
+            obtained by comparing the average values of the measurement <m>x</m> in
+            two moieties into which the population can be divided. It is evident
+            that the values of <m>\alpha</m> will only be properly determined if the same
+            average difference is maintained in these moieties between the values
+            of <m>X</m>, or in other words if in each such moiety the sum of the deviations,
+            <m>x-X</m>, is zero. This supplies a criterion mathematically
+            sufficient to determine the values of <m>\alpha</m>, which represent in the population
+            concerned the average effects of the gene substitutions. It
+            follows that the sum for the whole population of the product <m>X(x-X)</m>
+            derived from each individual must be zero, for each entry <m>q\alpha</m> or <m>(-p\alpha)</m>
+            in the first term will in the total be multiplied by a zero, and this will
+            be true of the items contributed by every factor severally. It follows
+            from this that if <m>X</m> and <m>x</m> are now each measured from the mean of
+            the population, the variance of <m>X</m>, which is the mean value of <m>X^2</m>, is
+            equal to the mean value of <m>Xx</m>. Now the mean value of <m>Xx</m> will
+            involve <m>\alpha</m> for each Mendelian factor; for <m>X</m> will contain the item <m>q\alpha</m>
+            in the <m>p</m> individuals of one moiety and <m>(-p\alpha)</m> in the <m>q</m> individuals of
+            the other, and since the average values of <m>x</m> in these two moieties
+            differ by <m>a</m>, the mean value of <m>Xx</m> must be the sum for all factors of the
+            <!-- page 33 (PDF 53) -->
+            quantities <m>pqa\alpha</m>. Thus the variance of <m>X</m> is shown to be <m>W=\Sigma(pqa\alpha)</m>
+            the summation being taken over all factors, and this quantity we may
+            distinguish as the <em>genetic</em> variance in the chosen measurement <m>x</m>.
+            That it is essentially positive, unless the effect of every gene severally
+            is zero, is shown by its equality with the variance of <m>X</m>. An extension
+            of this analysis, involving no difference of principle, leads to a
+            similar expression for cases in which one or more factors have more
+            than two different genes or allelomorphs present.
+        </p>
+
+        <p>
+            The appropriateness of the term genetic variance lies in the fact
+            that the quantity <m>X</m> is determined solely by the genes present in the
+            individual, and is built up of the average effects of these genes. It
+            therefore represents the genetic potentiality of the individual concerned,
+            in the aggregate of the mating possibilities actually open to
+            him, in the sense that the progeny averages (of <m>x</m>, as well as of <m>X</m>) of
+            two males mated with an identical series of representative females
+            will differ by exactly half as much as the genetic potentialities of
+            their sires differ. Relative genetic values may therefore be determined
+            experimentally by the diallel method, in which each animal tested is
+            mated to the same series of animals of the opposite sex, provided
+            that a large number of offspring can be obtained from each such
+            mating. Without obtaining individual values, the genetic variance
+            of the population may be derived from the correlations between
+            relatives, provided these correlations are accurately obtained. For
+            this purpose the square of the parental correlation divided by the
+            grandparental correlation supplies a good estimate of the fraction, of
+            the total observable variance of the measurement, which may be
+            regarded as genetic variance.
+        </p>
+
+        <p>
+            It is clear that the actual measurements, <m>x</m>, obtained in individuals
+            may differ from their genetic expectations by reason of fluctuations
+            due to purely environmental circumstances. It should be noted that
+            this is not the only cause of difference, for even if environmental
+            fluctuations were entirely absent, and the actual measurements
+            therefore determined exactly by the genetic composition, these
+            measurements, which may be distinguished as <em>genotypic</em>, might still
+            differ from the genetic values, <m>X</m>. A good example of this is afforded
+            by dominance, for if dominance is complete the genotypic value of
+            the heterozygote will be exactly the same as that of the corresponding
+            dominant homozygote, and yet these genotypes differ by a gene
+            substitution which may materially affect the genetic potentiality
+            <!-- page 34 (PDF 54) -->
+            represented by <m>X</m>, and be reflected in the average measurement of
+            the offspring. A similar cause of discrepancy occurs when gene
+            substitutions in different factors are not exactly additive in their
+            average effects. The genetic variance as here defined is only a portion
+            of the variance determined genotypically, and this will differ from,
+            and usually be somewhat less than, the total variance to be observed.
+        </p>
+
+        <p>
+            It is consequently not a superfluous refinement to define the purely
+            genetic element in the variance as it exists objectively, as a statistical
+            character of the population, different from the variance derived from
+            the direct measurement of individuals.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 34 -->
+    <section xml:id="ch2-section-natural-selection">
+        <title>Natural Selection</title>
+
+        <p>
+            The definitions given above may be applied to any characteristic
+            whatever; it is of special interest to apply them to the special
+            characteristic <m>m</m> which measures the relative rate of increase or
+            decrease. The two groups of individuals bearing alternative genes,
+            and consequently the genes themselves, will necessarily either have
+            equal or unequal rates of increase, and the difference between the
+            appropriate values of <m>m</m> will be represented by <m>a</m>, similarly the
+            average effect upon <m>m</m> of the gene substitution will be represented
+            by <m>\alpha</m>. Since <m>m</m> measures fitness to survive by the objective fact of
+            representation in future generations, the quantity <m>pqa\alpha</m> will represent
+            the contribution of each factor to the genetic variance in fitness;
+            the total genetic variance in fitness being the sum of these contributions,
+            which is necessarily positive, or, in the limiting case, zero.
+            Moreover, any increase <m>dp</m> in the proportion of one type of gene at the
+            expense of the other will be accompanied by an increase <m>\alpha\,dp</m> in the
+            average fitness of the species, where <m>\alpha</m> may of course be negative;
+            but the definition of <m>a</m> requires that the ratio <m>p : q</m> must be increasing
+            in geometrical progression at a rate measured by <m>a</m>, or in mathematical
+            notation that
+            <md>
+                <mrow>\frac{d}{dt}\log\left(\frac{p}{q}\right) = a</mrow>
+            </md>
+            which may be written
+            <md>
+                <mrow>\left(\frac{1}{p}+\frac{1}{q}\right)dp = a\,dt,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>dp = pqa\,dt</mrow>
+            </md>
+            whence it follows that,
+            <md>
+                <mrow>\alpha\,dp = pqa\alpha\,dt</mrow>
+            </md>
+            <!-- page 35 (PDF 55) -->
+            <!-- PDF 55 (p. 35): a folded corner of p. 37 lies over the right-hand end of the first -->
+            <!-- five text lines of this page (the scan shows p. 37's words there and its running  -->
+            <!-- head "37"). Only the letters the flap leaves visible are transcribed.               -->
+            and, taking all factors into consideration, the tota<!-- UNREADABLE: PDF page 55, the rest of this line is covered by the flap (a partial letter after "tota", probably l; then about four words). -->
+            <md>
+                <mrow>\Sigma(\alpha\,dp) = \Sigma(pqa\alpha)\,dt = W\,dt.</mrow>
+            </md>
+            If therefore the time element <m>dt</m> is positive, the total cha<!-- UNREADABLE: PDF page 55, the rest of this line is covered by the flap (the end of the word begun "cha", and about two more words; the next line begins "ness"). -->
+            ness <m>W\,dt</m> is also positive, and indeed the rate of increase in fitne<!-- UNREADABLE: PDF page 55, the rest of this line is covered by the flap (the end of the word begun "fitne", and one or two more words). -->
+            to all changes in gene ratio is exactly equal to the genetic varianc<!-- UNREADABLE: PDF page 55, the rest of this line is covered by the flap (the end of the word begun "varianc", and perhaps one more word). -->
+            fitness <m>W</m> which the population exhibits. We may consequently state
+            the fundamental theorem of Natural Selection in the form:
+        </p>
+
+        <!-- Original: the theorem is set as an italic paragraph with no heading (PDF 55). -->
+        <theorem xml:id="ch2-theorem-fundamental">
+            <statement>
+                <p>
+                    The rate of increase in fitness of any organism at any time is equal
+                    to its genetic variance in fitness at that time.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The rigour of the demonstration requires that the terms employed
+            should be used strictly as defined; the ease of its interpretation may
+            be increased by appropriate conventions of measurement. For
+            example, the ratio <m>p : q</m> should strictly be evaluated at any instant
+            by the enumeration, not necessarily of the census population, but of
+            all individuals having reproductive value, weighted according to the
+            reproductive value of each.
+        </p>
+
+        <p>
+            Since the theorem is exact only for idealized populations, in which
+            fortuitous fluctuations in genetic composition have been excluded,
+            it is important to obtain an estimate of the magnitude of the effect
+            of these fluctuations, or in other words to obtain a standard error
+            appropriate to the calculated, or expected, rate of increase in
+            fitness. It will be sufficient for this purpose to consider the special
+            case of a population mating and reproducing at random. It is
+            easy to see that if such chance fluctuations cause a difference <m>\delta p</m>
+            between the actual value of <m>p</m> obtained in any generation and that
+            expected, the variance of <m>\delta p</m> will be
+            <md>
+                <mrow>\frac{pq}{2n},</mrow>
+            </md>
+            where <m>n</m> represents the number breeding in each generation, and <m>2n</m>
+            therefore is the number of genes in the <m>n</m> individuals which live to
+            replace them. The variance of the increase in fitness, <m>\alpha\delta p</m>, due to this
+            cause, will therefore be
+            <md>
+                <mrow>\frac{1}{2n}(pq\alpha^2),</mrow>
+            </md>
+            and since, with random mating, the chance fluctuation in the different
+            gene ratios will be independent, and the values of <m>a</m> and <m>\alpha</m> are no
+            longer distinct, it follows that, on this condition, the rate of increase
+            <!-- page 36 (PDF 56) -->
+            <!-- PDF 56 (p. 36): a folded corner of p. 34 lies over the left-hand beginning of the  -->
+            <!-- first two text lines and of the line after the display (the scan shows p. 34's    -->
+            <!-- words there). Only the letters the flap leaves visible are transcribed.            -->
+            <!-- UNREADABLE: PDF page 56, the beginning of this line is covered by the flap (one or two words and the beginning of the word ending "asured"). -->asured
+            over one generation, will have a standard
+            <!-- UNREADABLE: PDF page 56, the beginning of this line is covered by the flap (two or three words and the beginning of the word ending "dom"). -->dom
+            survival equal to
+            <md>
+                <mrow>\frac{1}{T}\sqrt{\frac{W}{2n}}</mrow>
+            </md>
+            <!-- UNREADABLE: PDF page 56, the first letter of this line is covered by the flap and the next is damaged; the visible letters are "here" (probably "where"). -->here
+            <m>T</m> is the time of a generation. It will usually be convenient for
+            each organism to measure time in generations, and if this is done it
+            will be apparent from the large factor <m>2n</m> in the denominator, that
+            the random fluctuations in <m>W</m>, even measured over only a single
+            generation, may be expected to be very small compared to the average
+            rate of progress. The regularity of the latter is in fact guaranteed by
+            the same circumstance which makes a statistical assemblage of
+            particles, such as a bubble of gas obey, without appreciable deviation,
+            the laws of gases. A visible bubble will indeed contain several
+            billions of molecules, and this would be a comparatively large number
+            for an organic population, but the principle ensuring regularity is the
+            same. Interpreted exactly, the formula shows that it is only when
+            the rate of progress, <m>W</m>, when time is measured in generations, is
+            itself so small as to be comparable to <m>1/n</m>, that the rate of progress
+            achieved in successive generations is made to be irregular. Even if
+            an equipoise of this order of exactitude, between the rates of death
+            and reproduction of different genotypes, were established, it would be
+            only the rate of progress for spans of a single generation that would
+            be shown to be irregular, and the deviations from regularity over a
+            span of 10,000 generations would be just a hundredfold less.
+        </p>
+
+        <p>
+            It will be noticed that the fundamental theorem proved above
+            bears some remarkable resemblances to the second law of thermodynamics.
+            Both are properties of populations, or aggregates, true
+            irrespective of the nature of the units which compose them; both are
+            statistical laws; each requires the constant increase of a measurable
+            quantity, in the one case the entropy of a physical system and in the
+            other the fitness, measured by <m>m</m>, of a biological population. As in
+            the physical world we can conceive of theoretical systems in which
+            dissipative forces are wholly absent, and in which the entropy consequently
+            remains constant, so we can conceive, though we need not
+            expect to find, biological populations in which the genetic variance
+            is absolutely zero, and in which fitness does not increase. Professor
+            Eddington has recently remarked that <sq>The law that entropy always
+            increases<mdash/>the second law of thermodynamics<mdash/>holds, I think, the
+            <!-- page 37 (PDF 57) -->
+            supreme position among the laws of nature</sq>. It is not a little instructive
+            that so similar a law should hold the supreme position among the
+            biological sciences. While it is possible that both may ultimately be
+            absorbed by some more general principle, for the present we should
+            note that the laws as they stand present profound differences<mdash/>(1)
+            The systems considered in thermodynamics are permanent;
+            species on the contrary are liable to extinction, although biological
+            improvement must be expected to occur up to the end of their existence.
+            (2) Fitness, although measured by a uniform method, is
+            qualitatively different for every different organism, whereas entropy,
+            like temperature, is taken to have the same meaning for all physical
+            systems. (3) Fitness may be increased or decreased by changes in the
+            environment, without reacting quantitatively upon that environment.
+            (4) Entropy changes are exceptional in the physical world in
+            being irreversible, while irreversible evolutionary changes form no
+            exception among biological phenomena. Finally, (5) entropy changes
+            lead to a progressive disorganization of the physical world, at least
+            from the human standpoint of the utilization of energy, while evolutionary
+            changes are generally recognized as producing progressively
+            higher organization in the organic world.
+        </p>
+
+        <p>
+            The statement of the principle of Natural Selection in the form of
+            a theorem determining the rate of progress of a species in fitness to
+            survive (this term being used for a well-defined statistical attribute
+            of the population), together with the relation between this rate of
+            progress and its standard error, puts us in a position to judge of the
+            validity of the objection which has been made, that the principle of
+            Natural Selection depends on a succession of favourable chances. The
+            objection is more in the nature of an innuendo than of a criticism, for
+            it depends for its force upon the ambiguity of the word chance, in its
+            popular uses. The income derived from a Casino by its proprietor
+            may, in one sense, be said to depend upon a succession of favourable
+            chances, although the phrase contains a suggestion of improbability
+            more appropriate to the hopes of the patrons of his establishment. It
+            is easy without any very profound logical analysis to perceive the
+            difference between a succession of favourable deviations from the
+            laws of chance, and on the other hand, the continuous and cumulative
+            action of these laws. It is on the latter that the principle of Natural
+            Selection relies.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 38 -->
+    <section xml:id="ch2-section-adaptation">
+        <title>The nature of adaptation</title>
+
+        <!-- page 38 (PDF 58) -->
+        <p>
+            In order to consider in outline the consequences to the organic world
+            of the progressive increase of fitness of each species of organism, it is
+            necessary to consider the abstract nature of the relationship which we
+            term <sq>adaptation</sq>. This is the more necessary since any <em>simple</em>
+            example of adaptation, such as the lengthened neck and legs of the
+            giraffe as an adaptation to browsing on high levels of foliage, or the
+            conformity in average tint of an animal to its natural background,
+            lose, by the very simplicity of statement, a great part of the meaning
+            which the word really conveys. For the more complex the adaptation,
+            the more numerous the different features of conformity, the more
+            essentially adaptive the situation is recognized to be. An organism
+            is regarded as adapted to a particular situation, or to the totality of
+            situations which constitute its environment, only in so far as we can
+            imagine an assemblage of slightly different situations, or environments,
+            to which the animal would on the whole be less well adapted;
+            and equally only in so far as we can imagine an assemblage of slightly
+            different organic forms, which would be less well adapted to that
+            environment. This I take to be the meaning which the word is
+            intended to convey, apart altogether from the question whether
+            organisms really are adapted to their environments, or whether the
+            structures and instincts to which the term has been applied are
+            rightly so described.
+        </p>
+
+        <p>
+            The statistical requirements of the situation, in which one thing is
+            made to conform to another in a large number of different respects,
+            may be illustrated geometrically. The degree of conformity may be
+            represented by the closeness with which a point <m>A</m> approaches a
+            fixed point <m>O</m>. In space of three dimensions we can only represent
+            conformity in three different respects, but even with only these the
+            general character of the situation may be represented. The possible
+            positions representing adaptations superior to that represented by
+            <m>A</m> will be enclosed by a sphere passing through <m>A</m> and centred at <m>O</m>.
+            If <m>A</m> is shifted through a fixed distance, <m>r</m>, in any direction its translation
+            will improve the adaptation if it is carried to a point within this
+            sphere, but will impair it if the new position is outside. If <m>r</m> is very
+            small it may be perceived that the chances of these two events are
+            approximately equal, and the chance of an improvement tends to the
+            limit <m>\tfrac12</m> as <m>r</m> tends to zero; but if <m>r</m> is as great as the diameter of the
+            <!-- page 39 (PDF 59) -->
+            sphere or greater, there is no longer any chance whatever of improvement,
+            for all points within the sphere are less than this distance from
+            <m>A</m>. For any value of <m>r</m> between these limits the actual probability of
+            improvement is
+            <md>
+                <mrow>\frac{1}{2}\left(1-\frac{r}{d}\right),</mrow>
+            </md>
+            where <m>d</m> is the diameter of the sphere.
+        </p>
+
+        <p>
+            The chance of improvement thus decreases steadily from its
+            limiting value <m>\tfrac12</m> when <m>r</m> is zero, to zero when <m>r</m> equals <m>d</m>. Since <m>A</m> in our
+            representation may signify either the organism or its environment,
+            we should conclude that a change on either side has, when this change
+            is extremely minute, an almost equal chance of effecting improvement
+            or the reverse; while for greater changes the chance of improvement
+            diminishes progressively, becoming zero, or at least negligible, for
+            changes of a sufficiently pronounced character.
+        </p>
+
+        <p>
+            The representation in three dimensions is evidently inadequate; for
+            even a single organ, in cases in which we know enough to appreciate
+            the relation between structure and function, as is, broadly speaking,
+            the case with the eye in vertebrates, often shows this conformity in
+            many more than three respects. It is of interest therefore, that if in
+            our geometrical problem the number of dimensions be increased, the
+            form of the relationship between the magnitude of the change <m>r</m> and
+            the probability of improvement, tends to a limit which is represented
+            in <xref ref="ch2-figure-improvement" text="custom">Fig. 3</xref>. The primary facts of the three dimensional problem are
+            conserved in that the chance of improvement, for very small displacements
+            tends to the limiting value <m>\tfrac12</m>, while it falls off rapidly for increasing
+            displacements, attaining exceedingly small values, however,
+            when the number of dimensions is large, even while <m>r</m> is still small
+            compared to <m>d</m>.
+        </p>
+
+        <p>
+            For any degree of adaptation there will be a standard magnitude
+            of change, represented by <m>d/\sqrt{n}</m>, and the probability of improvement
+            will be determined by the ratio which the particular change considered
+            bears to this standard magnitude. The higher the adaptation the
+            smaller will this standard be, and consequently the smaller the probability
+            that a change of given magnitude shall effect an improvement.
+            The situation may be expressed otherwise by supposing changes of
+            a given magnitude to occur at random in all directions, and comparing
+            the rates of evolutionary progress caused by two opposite selective
+            agencies, one of which picks out and accumulates all changes which
+            <!-- page 40 (PDF 60) -->
+            increase the adaptation, and another which similarly picks out and
+            accumulates all which diminish it. For changes very small compared
+            to the standard, these two agencies will be equally effective, but, even
+            for changes of only one-tenth of the standard, the destructive selection
+            is already 28 per cent. more effective than the selection favouring
+            <!-- Fig. 3 is printed here, inside the paragraph; the figure follows the paragraph. -->
+            adaptation. At one half the standard it is over three and a half times
+            as powerful, at the standard value itself, at which the probability of
+            improvement is still, as the diagram shows, nearly one in six, the
+            selection destroying adaptation is thirteen times as effective as that
+            building it up, and at twice and three times the standard value the
+            ratio has risen to the values 236 and 7,852 respectively.
+        </p>
+
+        <!-- Original: Fig. 3, page 40 (PDF 60). The caption ends with a formula set on its own -->
+        <!-- line; a caption holds no display, so it is inline here (recorded in the notes).     -->
+        <figure xml:id="ch2-figure-improvement">
+            <caption>The relation between the magnitude of an undirected change and the probability
+            of improving adaptation, where the number of dimensions (<m>n</m>) is large
+            <m>\displaystyle p = \frac{1}{\sqrt{2\pi}}\int_x^\infty e^{-\frac12 t^2}\,dt,\ x = r\sqrt{n}/d.</m></caption>
+            <image source="ch2-figure-2" width="80%">
+                <description>
+                    <p>
+                        A line graph in a box. The horizontal axis, labelled <q>Magnitude of
+                        change <m>\div d/\sqrt{n}</m></q>, is marked 0, 1, 2 and 3; the vertical
+                        axis, labelled <q>Probability of improvement</q>, is marked 0 to 0.5 in
+                        steps of 0.1. The curve falls from 0.5 at 0, at first almost in a straight
+                        line, through about 0.16 at 1 and about 0.02 at 2, and lies close to 0
+                        beyond 2.5.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The conformity of these statistical requirements with common
+            experience will be perceived by comparison with the mechanical
+            adaptation of an instrument, such as the microscope, when adjusted
+            for distinct vision. If we imagine a derangement of the system by
+            moving a little each of the lenses, either longitudinally or transversely,
+            or by twisting through an angle, by altering the refractive index and
+            transparency of the different components, or the curvature, or the
+            polish of the interfaces, it is sufficiently obvious that any large
+            derangement will have a very small probability of improving the adjustment,
+            while in the case of alterations much less than the smallest
+            <!-- page 41 (PDF 61) -->
+            of those intentionally effected by the maker or the operator, the chance
+            of improvement should be almost exactly half.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 41 -->
+    <section xml:id="ch2-section-deterioration">
+        <title>Deterioration of the environment</title>
+
+        <p>
+            If therefore an organism be really in any high degree adapted to the
+            place it fills in its environment, this adaptation will be constantly
+            menaced by any undirected agencies liable to cause changes to either
+            party in the adaptation. The case of large mutations to the organism
+            may first be considered, since their consequences in this connexion
+            are of an extremely simple character. A considerable number of such
+            mutations have now been observed, and these are, I believe, without
+            exception, either definitely pathological (most often lethal) in their
+            effects, or with high probability to be regarded as deleterious in the
+            wild state. This is merely what would be expected on the view, which
+            was regarded as obvious by the older naturalists, and I believe by all
+            who have studied wild animals, that organisms in general are, in fact,
+            marvellously and intricately adapted, both in their internal mechanisms,
+            and in their relations to external nature. Such large mutations
+            occurring in the natural state would be unfavourable to survival, and
+            as soon as the numbers affected attain a certain small proportion in
+            the whole population, an equilibrium must be established in which the
+            rate of elimination is equal to the rate of mutation. To put the matter
+            in another way we may say that each mutation of this kind is allowed
+            to contribute exactly as much to the genetic variance of fitness in the
+            species as will provide a rate of improvement equivalent to the rate
+            of deterioration caused by the continual occurrence of the mutation.
+        </p>
+
+        <p>
+            As to the physical environment, geological and climatological
+            changes must always be slowly in progress, and these, though possibly
+            beneficial to some few organisms, must as they continue become
+            harmful to the greater number, for the same reasons as mutations in
+            the organism itself will generally be harmful. For the majority of
+            organisms, therefore, the physical environment may be regarded as
+            constantly deteriorating, whether the climate, for example, is becoming
+            warmer or cooler, moister or drier, and this will tend, in the
+            majority of species, constantly to lower the average value of <m>m</m>, the
+            Malthusian parameter of the population increase. Probably more
+            important than the changes in climate will be the evolutionary
+            changes in progress in associated organisms. As each organism
+            increases in fitness, so will its enemies and competitors increase in
+            <!-- page 42 (PDF 62) -->
+            fitness; and this will have the same effect, perhaps in a much more
+            important degree, in impairing the environment, from the point of
+            view of each organism concerned. Against the action of Natural
+            Selection in constantly increasing the fitness of every organism, at a
+            rate equal to the genetic variance in fitness which that population
+            maintains, is to be set off the very considerable item of the deterioration
+            of its inorganic and organic environment. It is only if the former
+            of these agencies exceeds the latter that there can be any actual
+            increase in population, while in the reverse case the population will
+            certainly decrease.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 42 -->
+    <section xml:id="ch2-section-population-changes">
+        <title>Changes in population</title>
+
+        <p>
+            An increase in numbers of any organism will impair its environment
+            in a manner analogous to, and probably more definitely than, an
+            increase in the numbers or efficiency of its competitors. It is a patent
+            oversimplification to assert that the environment determines the
+            numbers of each sort of organism which it will support. The numbers
+            must indeed be determined by the elastic quality of the resistance
+            offered to increase in numbers, so that life is made somewhat harder
+            to each individual when the population is larger, and easier when the
+            population is smaller. The balance left over when from the rate of
+            increase in the mean value of <m>m</m> produced by Natural Selection, is
+            deducted the rate of decrease due to deterioration in environment,
+            results not in an increase in the average value of <m>m</m>, for this average
+            value cannot greatly exceed zero, but principally in a steady increase
+            in population.
+        </p>
+
+        <p>
+            The situation is represented by the differential equation
+            <md>
+                <mrow>\frac{dM}{dt}+\frac{M}{C} = W-D</mrow>
+            </md>
+            in which <m>M</m> is the mean of the Malthusian parameter, <m>C</m> is a constant
+            expressing the relation between fitness and population increase, and
+            defined as the increase in the natural logarithm of the population,
+            supposed stationary at each stage, produced by unit increase in the
+            value of <m>M</m>, <m>W</m> is the rate of actual increase in fitness determined by
+            natural selection, and <m>D</m> is the rate of loss due to the deterioration of
+            the environment. If <m>C</m>, <m>W</m> and <m>D</m> are constant the equation has the
+            solution
+            <!-- As printed: (W-D)/C here and on page 43, where dM/dt + M/C = W - D gives a steady value C(W-D). -->
+            <md>
+                <mrow>M = \frac{W-D}{C}+Ae^{-t/C}</mrow>
+            </md>
+            <!-- page 43 (PDF 63) -->
+            in which <m>A</m> is an arbitrary constant, dependent upon the initial
+            conditions. <m>C</m> has the physical dimensions of time, and may therefore
+            be reckoned in years or generations, and the equation shows that if
+            <m>C</m>, <m>W</m>, and <m>D</m> remain constant for any length of time much greater
+            than <m>C</m>, the value of <m>M</m> will approach to the constant value given by
+            <md>
+                <mrow>M = \frac{W-D}{C}.</mrow>
+            </md>
+            In this steady state the whole of the organism's advantage or disadvantage
+            will be compensated by change in population, and not at
+            all by change in the value of <m>M</m>.
+        </p>
+
+        <p>
+            A word should perhaps be said as to the form of statement of
+            selection theory which ascribes the <sq>struggle for existence</sq> to the
+            excessive production of offspring, supposedly to be observed throughout
+            organic nature. If the numbers of a species are adjusted to that
+            level at which each adult produces on the average just two offspring
+            which attain the adult state, then, if there is any mortality whatever
+            in the previous life stages, either through inorganic causes, or by
+            reason of predators and parasites, it necessarily follows that young
+            must be produced in excess of the parental numbers. If the mortality
+            is high, then the ratio of this excess will be large. Having realized
+            this situation, if we now imagine an ideal world in which all these
+            offspring attain maturity and breed, it is obvious that in such a world
+            the numbers of the species considered will increase without limit. It
+            is usually added, though this is logically irrelevant, that the increase
+            will be in geometrical progression. We may in this sense speak of the
+            production of offspring as <sq>excessive</sq>, and the geometrical rate of
+            increase with its impressive picture of over-population, has been
+            widely represented as a logical basis of the argument for natural
+            selection. However, it should be remembered that the production of
+            offspring is only excessive in relation to an imaginary world, and the
+            <sq>high geometrical rate of increase</sq> is only attained by abolishing a
+            real death rate, while retaining a real rate of reproduction. There is
+            something like a relic of creationist philosophy in arguing from the
+            observation, let us say, that a cod spawns a million eggs, that <em>therefore</em>
+            its offspring are subject to Natural Selection; and it has the
+            disadvantage of excluding fecundity from the class of characteristics
+            of which we may attempt to appreciate the aptitude. It would be
+            instructive to know not only by what physiological mechanism a just
+            <!-- page 44 (PDF 64) -->
+            apportionment is made between the nutriment devoted to the gonads
+            and that devoted to the rest of the parental organism, but also what
+            circumstances in the life-history and environment would render
+            profitable the diversion of a greater or lesser share of the available
+            resources towards reproduction. The historical fact that both Darwin
+            and Wallace were led through reading Malthus's essay on population
+            to appreciate the efficacy of selection, though extremely instructive
+            as to the philosophy of their age, should no longer constrain us to
+            confuse the consequences of that principle with its foundations.
+        </p>
+
+        <p>
+            It will have been apparent in the earlier sections of this chapter
+            that the actuarial information necessary for the calculation of the
+            genetic changes actually in progress in a population of organisms, will
+            always be lacking; if only because the number of different genotypes
+            for each of which the Malthusian parameter is required will often,
+            perhaps always, exceed the number of organisms in the population,
+            in addition to the fact that this parameter is very imperfectly known
+            even in human population aggregates, for which vital statistics are
+            in some degree available. If, however, we are content to consider not
+            in full detail exactly what changes are in progress, but quite broadly
+            to what extent an organism is holding its own in the economy of
+            nature, it is only necessary to determine the numerical values of the
+            four quantities <m>W</m>, <m>D</m>, <m>C</m>, and <m>M</m>, which enter into the equation of
+            population growth. Our ignorance as to these is, of course, profound,
+            but, regarding the problem in this limited aspect, it is by no means
+            obvious, with respect to organisms of sufficient importance to deserve
+            detailed study, that it could not largely be removed by systematic
+            and well-directed observations. The quantity <m>C</m>, for example, which
+            is a period of time, measuring the facility with which, with increased
+            fitness, the population is allowed to increase, must be intimately
+            related to the course of population increase or decrease, with which
+            the numbers of an organism exposed to new influences, approach an
+            equilibrium value, which over short periods may be regarded as
+            stationary. An organism introduced into a new environment, to
+            which it is well suited, will increase in numbers rapidly for a comparatively
+            few years, and somewhat rapidly attain its equilibrium density.
+            The same must be true of the decrease of a population exposed by
+            man to new causes of destruction. In these cases it is probable
+            that the process of attaining equilibrium is sufficiently rapid for the
+            changes due to organic evolution, and the natural deterioration of
+            <!-- page 45 (PDF 65) -->
+            the environment, to be neglected, and further changes in the extent of
+            human intervention could, for experimental purposes, be suspended
+            locally. In such cases, at their simplest, the course of population
+            change would be represented by the equation <m>M = Ae^{-t/C}</m>, or, since
+            <m>M</m> is the relative or logarithmic growth rate of the population, by
+            <m>\log N = \log N_0 - ACe^{-t/C}</m>, where <m>N</m> is the size or density of the population,
+            and <m>N_0</m> the steady value to which it is tending. Observations of
+            <m>N</m> will then determine, at least approximately, the value of the time
+            constant <m>C</m>. It should be noticed that for such comparatively large
+            changes of population density as could be measured with sufficient
+            precision, important changes will often take place in the numbers of
+            associated organisms. The simple relation obtained above will only
+            be satisfactory if these associated changes take place rapidly in
+            comparison to the change we are studying. Otherwise it would be
+            necessary to take account by direct observation of the changes in
+            numbers of at least the more important of the associated organisms,
+            and so to determine the constants of the more complex system of
+            differential equations by which their interactions may be represented.
+        </p>
+
+        <p>
+            With respect to the other constants, the practical difficulties appear
+            to be greater, though, seeing how little attention in general has been
+            paid to the quantitative study of organisms in their natural habitats,
+            it would be rash to assume that their determination is beyond human
+            endeavour. Though it would be out of place here to outline a programme
+            of research, it is perhaps worth while to indicate a few
+            possibilities. The density of populations of animals and plants may
+            be studied in relation to the climatic and other environmental factors
+            of their habitats. Knowledge of this kind, even if only approximately
+            complete, would indicate to what extent physical changes now in
+            progress can be improving or impairing the environment. If the
+            constant <m>C</m> is also known, these effects may be translated directly
+            into terms of fitness. In certain cases, such as the slow changes in
+            composition of plant associations, the value of <m>M</m> might be directly
+            determined, and in conjunction with more or less trustworthy determinations
+            of <m>C</m> and <m>D</m>, this would lead to a more or less exact estimate
+            of the evolutionary factor <m>W</m>. The direct determination of the latter
+            quantity would seem to require a complete genealogy of the species
+            for several generations, and this will only be possible in Man. Moreover,
+            owing to the rapid changes which man is making in his environment,
+            it may be foreseen that human genealogies on a national or
+            <!-- page 46 (PDF 66) -->
+            international scale, such as has been undertaken in Sweden, while
+            throwing an immense amount of light on the current conditions of
+            human reproduction and survival, will offer special difficulties in the
+            determination and interpretation of the evolutionary value <m>W</m>.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 46 -->
+    <section xml:id="ch2-section-summary">
+        <title>Summary</title>
+
+        <p>
+            The vital statistics of an organism in relation to its environment
+            provide a means of determining a measure of the relative growth-rate
+            of the population, which may be termed the Malthusian parameter of
+            population increase, and provide also a measure of the reproductive
+            values of individuals at all ages or stages of their life-history. The
+            Malthusian parameter will in general be different for each different
+            genotype, and will measure the fitness to survive of each.
+        </p>
+
+        <p>
+            The variation in a population of any individual measurement is
+            specified quantitatively by its variance, and of this, taking account
+            of the genetic composition of all possible individuals, a definite
+            amount may be recognized as genetic variance.
+        </p>
+
+        <p>
+            The rate of increase of fitness of any species is equal to the genetic
+            variance in fitness, and the standard error of this rate of progress even
+            over a single generation, will (unless the latter is so exceedingly
+            minute as to be comparable, when time is measured in generations,
+            to the reciprocal of the number of organisms in the population) be
+            small compared to the rate of progress.
+        </p>
+
+        <p>
+            Adaptation, in the sense of conformity in many particulars between
+            two complex entities, may be shown, by making use of the geometrical
+            properties of space of many dimensions, to imply a statistical situation
+            in which the probability, of a change of given magnitude effecting
+            an improvement, decreases from its limiting value of one half, as
+            the magnitude of the change is increased. The intensity of adaptation
+            is inversely proportional to a standard magnitude of change for
+            which this probability is constant. Thus the larger the change, or
+            the more intense the adaptation, the smaller will be the chance of
+            improvement.
+        </p>
+
+        <p>
+            Against the rate of progress in fitness must be set off, if the organism
+            is, properly speaking, highly adapted to its place in nature, deterioration
+            due to undirected changes either in the organism, or in its
+            environment. The former, typified by the pathological mutations
+            observed by geneticists, annul their influence by calling into existence
+            an equivalent amount of genetic variance. The latter, which are
+            <!-- page 47 (PDF 67) -->
+            due to geological and climatological changes on the one hand, and to
+            changes in the organic environment, including the improvement of
+            enemies and competitors, on the other, may be in effect either greater
+            or less than the improvement due to Natural Selection.
+        </p>
+
+        <p>
+            Any net advantage gained by an organism will be conserved in the
+            form of an increase in population, rather than in an increase in the
+            average Malthusian parameter, which is kept by this adjustment
+            always near to zero.
+        </p>
+
+        <p>
+            Although it appears impossible to conceive that the detailed action
+            of Natural Selection could ever be brought completely within human
+            knowledge, direct observational methods may yet determine the
+            numerical values which condition the survival and progress of particular
+            species.
+        </p>
+    </section>
 </chapter>
