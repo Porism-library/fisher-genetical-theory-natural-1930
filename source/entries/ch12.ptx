@@ -2,7 +2,490 @@
 <!-- Original: XII. Conditions of permanent civilization -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Conditions of permanent civilization</title>
-    <p>
-        Not yet transcribed (printed pages 256-265).
-    </p>
+
+    <!-- page 256 (PDF 282) -->
+    <introduction>
+        <!-- Original: the chapter's summary list of its section titles, in small type -->
+        <p>
+            Apology.
+            A permanent civilization not necessarily unprogressive.
+            Redistribution of births.
+            Social promotion of fertility.
+            Inadequacy of French system.
+            Problem of existing populations.
+            Summary.
+        </p>
+
+        <!-- Original: an epigraph of two lines of verse, set in italic, the second line -->
+        <!-- indented, the author's name in small capitals. As in ch10, a poem.           -->
+        <poem>
+            <author>Shakespeare</author>
+            <line><em>And nothing 'gainst time's scythe can make defence</em></line>
+            <line indent="1"><em>Save breed to brave him when he takes thee hence.</em></line>
+        </poem>
+
+        <!-- Original: a second epigraph, one line in italic, the author's name in small -->
+        <!-- capitals. As in ch1 and ch11, a blockquote with an attribution.              -->
+        <blockquote>
+            <p>
+                <em>But a good will is as a mighty god.</em>
+            </p>
+            <attribution>Sophocles.</attribution>
+        </blockquote>
+    </introduction>
+
+    <!-- Original: unnumbered section, page 256 -->
+    <section xml:id="ch12-section-apology">
+        <title>Apology</title>
+
+        <p>
+            It is to be supposed that all scientific men accept, at least in theory,
+            the view that the advancement of biological knowledge will ultimately
+            be of service in the practical affairs of mankind; but there
+            can be little doubt that most would feel some embarrassment if their
+            views had to be made the basis of practical, and therefore controversial,
+            policy. There is good reason for this; for scientific men, no
+            less than others, imbibe, before their profession is chosen, and perhaps
+            later, the same passions and prejudices respecting human affairs as do
+            the rest of mankind; and while the standard of critical impartiality
+            necessary to science may, perhaps, be easily maintained, so long as
+            we are discussing the embryology of a sea-urchin, or the structure of
+            a stellar atmosphere, it cannot be relied on with confidence in subjects
+            in which these prejudices are aroused. Any failure in this respect is,
+            moreover, harmful to Science. The enthusiast whose sole interest in
+            science is to find support for a preconceived social policy, not only
+            deceives himself, and perhaps others, who are not aware of his bias,
+            but inevitably brings some discredit upon all other workers in the
+            same field. The investigator undoubtedly best preserves both his
+            scientific reputation and his peace of mind, who refrains from any
+            opinion respecting human affairs, and declines the responsibility for
+            any practical action which might be based upon the facts he has
+            brought to light. If such a one were to admit that mankind might,
+            with advantage, make more use of scientific knowledge of all kinds,
+            his practical policy would, apparently, go no further than to advocate
+            a more general diffusion of this scientific knowledge, its application to
+            mundane affairs being relegated to others
+            <!-- The page shows "unspecificd": the bar of the second e has not printed (a worn letter). -->
+            (unspecified) who might
+            make it their particular business.
+        </p>
+
+        <!-- page 257 (PDF 283) -->
+        <p>
+            The reader will have realized that our conclusions as to the selective
+            agencies at work in civilized societies come perilously near to being
+            capable of practical application. Conscious as I am of the inconveniences
+            of such a course, it would appear to me merely cynical if,
+            having established, as I believe, the main cause of the instability of
+            human civilizations, I were not to attempt at least to specify the
+            conditions of permanence for a civilization similar to our own. If
+            these conditions should seem to involve far-reaching changes, difficult
+            to be brought about, I trust this will not be imputed to the very
+            academic irresponsibility which I am anxious to deprecate, but to the
+            deep-seated nature of the cause to which the instability has been
+            traced.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 257 -->
+    <section xml:id="ch12-section-permanent-not-unprogressive">
+        <title>A permanent civilization not necessarily unprogressive</title>
+
+        <p>
+            By a permanent civilization it is evident that we should not mean
+            a rigid or a stagnant one. Our current civilization does already, no
+            doubt, embrace the entire earth, although it has not yet experienced
+            the final reactions to it of several important bodies of people. We
+            may, however, grant that it has no competition to fear, without
+            admitting that, to be permanent, it need not be progressive. For, so
+            long as it exists, progress in the sciences and arts will certainly change
+            the environment in which men live, and thereby change the social
+            value of different kinds of men. It is, in fact, a necessary condition
+            of the permanence of a civilization resembling our own, that the
+            human race should be capable of making biological progress in whatever
+            direction may be required by the current state of society. Even
+            if it were argued, therefore, that a rigid system of occupational castes,
+            each compelled to bear the burden of its own necessary reproduction,
+            would ensure biological permanence, much as the permanence of a
+            society of genes is ensured in cell-division, yet this could not be
+            admitted as solving the problem of a permanent civilization. On the
+            other hand, this phrase need not be taken to imply an absolute immunity
+            against destruction from all causes, but only such mundane
+            immortality as is enjoyed by one-celled animals and plants, which
+            may perish, and indeed do in great numbers, but which have, in their
+            inner constitution, no inevitable causes of senility and decay.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 257 -->
+    <section xml:id="ch12-section-redistribution-births">
+        <title>Redistribution of births</title>
+
+        <p>
+            The most obvious requirement for a society capable of making
+            evolutionary progress, in accordance with its current needs, is that
+            <!-- page 258 (PDF 284) -->
+            reproduction should be somewhat more active among its more
+            successful, than among its less successful members. In comparison
+            with the actual distribution of reproduction found in civilized
+            societies, such a condition, apart from the reason for which it is
+            propounded, or the means by which it may be brought about, would
+            seem to be attended by considerable advantages. Extreme poverty
+            would certainly be mitigated, and a more even distribution of wealth
+            insensibly brought about. There would be less need for the process
+            of transferring wealth from the rich to the poor by direct taxation,
+            and this should be welcomed by those who believe that this process is
+            in practice extremely inefficient, in that the real wealth transferred
+            to the poor is much less than the loss incurred, directly and indirectly,
+            by the rich. There is, I believe, only one undesirable consequence
+            which would seem, at first sight, to follow from a redistribution of the
+            incidence of reproduction, namely that the accumulation of capital,
+            now possible in the wealthier classes, might be diminished. Without
+            denying that this might be an effect of a more adequate birth-rate
+            among the wealthier classes, it is possible at least to see a countervailing
+            advantage; for if there were less free money for investment, or,
+            at least if a rise in interest rates, were necessary to induce the same
+            rate of the accumulation of savings, the capital withdrawn from
+            the investment as money, would in fact, have been invested in the
+            production of men of average ability somewhat above that of the
+            general population, and adequately educated for their work in life.
+            This is a form of capital which also earns dividends, and is, indeed,
+            necessary for the profitable investment of all other capital. It may be
+            suspected that wealth would accumulate just as rapidly as at present,
+            only more in the form of capable men, and perhaps, less in bricks and
+            mortar designed for hospitals and reformatories.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 258 -->
+    <section xml:id="ch12-section-social-promotion-fertility">
+        <title>Social promotion of fertility</title>
+
+        <p>
+            A moderate superiority of upper class fertility would, if we accept
+            the argument of Chapter XI<!-- XREF: ch11 -->, be established, without interference with
+            personal liberty, by a moderate tendency towards the social promotion
+            of the more fertile strains in the population, using this phrase
+            to designate those who, whether physically or psychologically, are
+            more inclined to bring children into the world. Different as such
+            a condition seems from the incidence of the system of wages and
+            <!-- The page shows "salarics": the bar of the e has not printed (a worn letter). -->
+            salaries current in this country, it certainly appears on examination
+            <!-- page 259 (PDF 285) -->
+            that our wage system could with some advantage be modified in this
+            direction, both from the point of view of the purely economic function
+            of the wage system, and from that of current canons of natural
+            justice. If, postponing the consideration of the machinery by which
+            equitable arrangements are made between different employers, we
+            contrast, with the utmost simplicity, the two systems by which the
+            amounts received by the employed may be determined, (A) equal pay
+            for equal work, implying considerable differences in the standards
+            of living, of industrially equivalent persons, supporting families of
+            different sizes, or, measured in the realities of consumption and
+            savings, a bonus for childlessness of about 12 per cent. of the basic
+            wage, for each child avoided, against (B) an equal standard of living
+            for equal work, by the inclusion in the wage of a family allowance
+            equivalent to the actual average cost of the children, it will be seen
+            that the second system (B) while abolishing the social promotion of
+            effective sterility, possesses the economic advantage of increasing the
+            inducement to increased efficiency. The wage system is simplified for
+            the recipient, whose standard of living now depends solely upon the
+            value of the services which he can perform; regarding the system of
+            differential wages or salaries as a means by which the community,
+            either directly or through the private employer, induces the individual
+            to perform socially valuable services, its capacity is now wholly
+            exerted towards this end, instead of being, as in the first system (A)
+            partially dissipated in inducing him also to refrain from parenthood.
+        </p>
+
+        <p>
+            A principal motive for the adoption of the systems of family
+            allowances, now almost universal in France, was the need of making
+            provision for the children of the poorer wage-earners in the post-war
+            period, when it was felt that French industry could not bear the
+            burden of maintaining a satisfactory standard of living among the
+            workers, if it were also saddled with the necessity of supporting a
+            higher standard of living for those among them who were childless.
+            In this respect the French system may be regarded as aimed at
+            relieving poverty without increasing the burden of wages borne by
+            the industry; though it is probable that, in the outcome, the saving
+            effected by the redistribution of wages has been divided between the
+            work-people, as wage earners, and the industries which they serve,
+            the advantage to these being in part handed on to the general body
+            of consumers in the form of lower prices. As soon as it became
+            realized that these advantages could be gained, by the simple
+            <!-- page 260 (PDF 286) -->
+            expedient of establishing equalization pools among the different employers,
+            it is easily understood that the system should have spread
+            rapidly. The actual amounts paid into or out of these pools on account
+            of individual employers are of course small, for any large employer
+            will support out of wages a number of children nearly proportional
+            to his total wage bill; they play, nevertheless an essential part in the
+            working of the system, by removing from the individual employer
+            the economic inducement, which he would otherwise have, to give
+            employment preferentially to childless persons. Any employer who
+            happens to be supporting, through the family allowances included in
+            his wage bill, more than the average number of children supported
+            by his association, will, therefore, recoup himself, by means of the
+            equalization pool, from other employers who happen to be supporting
+            less than the average number of children.
+        </p>
+
+        <p>
+            A second motive, which was important in establishing a family
+            allowance system in France, was the national desire to check the
+            tendency towards a diminution of population through the insufficiency
+            of the number of births to replace the existing adults. The
+            decline of the birth-rate had begun somewhat earlier in France than
+            elsewhere, and its onset had been more gradual, so that it was more
+            widely realized among the French people than it is now in other
+            European countries, and especially in Great Britain, which, after
+            a more sudden fall, are now failing much more considerably than is
+            France to maintain the numbers of their existing populations. Whereas,
+            however, the economic objects of the French system, in combating
+            unmerited poverty, in inducing industrial contentment, and in giving
+            full employment to the industrial population, seem to have been
+            very satisfactorily realized, the biological object of increasing the
+            number of births has met, so far, with no appreciable success, even
+            in those associations in which the allowances for the later children
+            are sufficient to give a positive economic inducement to further
+            parentage.
+            <!-- The page shows "Whcn": the bar of the e has not printed (a worn letter). -->
+            When account is taken of the age distribution of the adult
+            population, the supply of children fell short, in 1927, by about 9 per
+            cent. of the number needed to maintain a stationary population, and
+            this shortage has been increasing in recent years, although much
+            more slowly than in England, Germany or Scandinavia. A recent
+            estimate for Western and Northern Europe as a whole, in 1926, shows
+            a deficiency of 7 per cent., and in view of the rapidly falling birth-rate
+            among the larger populations in this area, it is certain that this
+            <!-- page 261 (PDF 287) -->
+            deficiency is increasing rapidly. In 1927 it appears to have been
+            about 18 per cent. for England and Wales.
+        </p>
+
+        <p>
+            It is arguable, therefore, but by no means certain, that the incorporation
+            of family allowances into the French wage-system has
+            exerted some influence towards checking the tendency to a decrease
+            in population; though, if it is ultimately to prove itself effective in
+            this respect, it must be admitted that its action is remarkably slow.
+            Whether it will prove more effective to a generation that has grown
+            up under its influence, and whether it is largely inoperative owing
+            to the example of better paid classes, to whom the system has so far
+            been very inadequately applied, further experience can alone determine.
+            Its importance for us is that it provides the only known
+            means, which has a rational expectation of proving effective, of
+            controlling a tendency to population decrease, which has already
+            gone alarmingly far in Northern and Western Europe, and may be
+            foreseen with some confidence for English-speaking peoples in other
+            parts of the world.
+        </p>
+
+        <p>
+            We need not, of course, here consider the problem of the regulation of
+            population density in general, but need only notice that the objection
+            that the wage system must be used to encourage childlessness, because
+            no other means are sufficiently powerful to restrain over-population,
+            is not one that can weigh with those familiar with modern tendencies.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 261 -->
+    <section xml:id="ch12-section-inadequacy-french">
+        <title>Inadequacy of French system</title>
+
+        <p>
+            For the purpose of counteracting the social advantage of the less
+            fertile, a purpose which was, of course, far from the minds of its
+            founders, the system of family allowances now established in France,
+            must be judged to be very inadequate. This is particularly true of
+            its failure to establish family allowances proportionate to the basic
+            wage throughout the salaried occupations, for, in the absence of such
+            a provision, the tendency to eliminate the higher levels of intellectual
+            ability, which show themselves particularly in these occupations,
+            must be almost unchecked. For a permanent and progressive
+            civilization we must postulate that this defect should be remedied,
+            a requirement which is the more moderate since the system presents
+            the same economic advantages to whatever income levels it be
+            applied. A more serious difficulty seems to be presented in counteracting
+            the social promotion of the less fertile in occupations not in
+            receipt of fixed wages or salaries, but rewarded by fees or payments
+            <!-- page 262 (PDF 288) -->
+            from many different individuals. Save in a population anxious to do
+            the best for itself, both biologically and economically, the economic
+            situation of these occupations must present a difficulty; though with
+            goodwill, and in pursuit of an intentional policy, the difficulty
+            would seem to lie rather with the establishment, than with the working,
+            of a system of mutual insurance, which would provide a redistribution
+            of income equivalent to that experienced by the earners of
+            wages and salaries. If the bulk of the population were convinced by
+            experience of the advantages of the system to those involved, it
+            would be surprising if the remainder should prove themselves unable
+            to devise and adopt co-operative schemes suitable to their own needs.
+        </p>
+
+        <p>
+            The foregoing paragraphs will have served their purpose if they
+            have put before the reader, in a sufficiently definite and concrete
+            form, the proposition that it is not inherently impossible for a
+            civilization essentially similar to our own to be so organized as to
+            obviate the disastrous biological consequences to which our own
+            seems to be exposed. It is to be presumed that much more advantageous
+            proposals could be elaborated. My point is merely that the biological
+            difficulty, though intimately related to economic organization,
+            is not imposed upon mankind by economic necessity.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 262 -->
+    <section xml:id="ch12-section-existing-populations">
+        <title>Problem of existing populations</title>
+
+        <p>
+            If we turn from the relatively easy problem of specifying the conditions,
+            on which a human society might avoid the unfortunate biological
+            consequences of the selective agencies, by which human
+            societies are threatened, to the problem of establishing an equally
+            advantageous condition, among the populations of our existing
+            civilization, it is obvious that we shall be faced with the necessity for
+            far more drastic methods than those which would suffice for the easier
+            problem. For existing populations are already stratified in respect
+            of the various innate characters which have, in recent centuries,
+            favoured social promotion. This has been demonstrated, in the case
+            of intelligence, by the comparison of the average scores attained, by
+            the children of different occupational groups, in the tests judged by
+            psychologists to be most suitable for gauging intelligence. What is,
+            perhaps, more important, is that a number of qualities of the moral
+            character, such as the desire to do well, fortitude and persistence in
+            overcoming difficulties, the just manliness of a good leader, enterprise
+            and imagination, qualities which seem essential for the progress, and
+            <!-- page 263 (PDF 289) -->
+            even for the stable organization of society, must, at least equally with
+            intelligence, have led to social promotion, and have suffered, in
+            consequence, a relative concentration in the more prosperous strata
+            of existing populations. These classes have, however, also been
+            selected for relative infertility. We have seen reason to believe that
+            they must be, to some extent, congenitally averse to the consequences
+            of normal reproduction in existing economic conditions, and to
+            some extent, also, to actions such as early and relatively imprudent
+            marriage, which are favourable to reproduction. They are now
+            producing, in countries such as England, probably less than half the
+            children needed to maintain their numbers, and there can be no
+            doubt that this fraction is still decreasing somewhat rapidly. The
+            reformer must expect to encounter deep-seated opposition in the
+            classes on which he would naturally rely for an intelligent anxiety for
+            the future of their country, owing to the fact that many in these
+            classes owe the social promotion of their forbears, and their present
+            prosperity, less to the value of their services to society than to a
+            congenital deficiency in their reproductive instincts. While it is
+            certain, however, that opposition will be experienced from this source,
+            it cannot be affirmed with certainty that members of the more
+            prosperous classes in receipt of salaries would not respond to a
+            generous system of family allowances, sufficiently to maintain their
+            numbers, after an initial loss of a considerable fraction of the valuable
+            qualities now concentrated in these classes. The decline in fertility
+            has been more rapid among the more prosperous classes than in the
+            general population and, in so far as this is due to these classes being
+            more sensitive to economic and prudential considerations, we might
+            reasonably anticipate that their response to family allowances on a
+            scale adequate to meet the actual expenditure incurred in respect of
+            children, might be more rapid and ultimately greater than that of the
+            other classes. If this were so, and if, at the same time, preferential
+            promotion of infertile strains from the less prosperous classes were
+            entirely to cease, it seems not impossible that the fertility of the upper
+            classes might be restored, by the differential elimination of the less
+            fertile strains, within no very lengthy historical period.
+        </p>
+
+        <p>
+            The length of the time necessarily required before the present
+            agencies causing racial deterioration could be completely annulled,
+            presents, perhaps, the most formidable obstacle to such an attempt.
+            It would be contrary to all experience to suppose that the history of
+            <!-- page 264 (PDF 290) -->
+            the next two centuries will not be broken by violent political vicissitudes.
+            The policy of every nation will doubtless, from time to time,
+            fall under the sway of irrational influences, and the steadfastness
+            of intention necessary to maintain a policy in pursuit of a remote,
+            though great, advantage, however clearly the reasons for that policy
+            were perceived, is not to be expected of every people. Peoples
+            naturally factious and riven by mutual distrust cannot well exert, or
+            even attempt, any great effort. This, however, is no reason for men
+            of goodwill to abandon in despair such influence for good as is placed
+            within their reach.
+        </p>
+
+        <p>
+            A people among whom no rational motive for reproduction is
+            widely recognized, but who are principally urged thereto by imprudence
+            and superstition, will, inevitably and rapidly, become irrational
+            and fanatical. The experience of previous civilizations should warn us
+            of the probability of the increase of these elements among modern
+            peoples. We should not ignore the possibility that even a rightly
+            directed policy, adopted with enthusiasm, might be frustrated by
+            this cause before it had time to work its effects. This danger would
+            perhaps be minimized if the knowledge that parenthood, by worthy
+            citizens, constituted an important public service, were widely instilled
+            in the education of all, and if this service were adequately
+            recognized as such in the economic system.
+        </p>
+
+        <p>
+            A danger of a more intellectual kind lies in the growing tendency
+            towards a divorce between theory and practice. Specialization in the
+            sphere of intellectual endeavour is necessary, and justified by the
+            limitations imposed by nature upon our individual abilities. There
+            is less justification for the thinker to detach himself from the
+            natural outcome, in the real world, of his theoretical researches.
+            Such detachment sterilizes theory as much as it blinds practice. It
+            carries with it the natural, but unfortunate consequence, that the men
+            of will and energy whose business is practical achievement, having
+            learnt a natural contempt for irresponsible theorists, should also
+            ignore the practical guidance afforded by theoretical considerations.
+        </p>
+
+        <p>
+            It would be idle to speculate upon the probability that our civilization
+            should attain that permanence which has been denied to all its
+            predecessors. The thought that the odds may be heavily against us
+            should not influence our actions. The crew of a threatened ship are
+            not interested in insurance rates, but in the practical dangers of
+            <!-- page 265 (PDF 291) -->
+            navigation. Without ignoring these dangers we may perhaps gain
+            some hope in that they are not wholly uncharted.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 265 -->
+    <section xml:id="ch12-section-summary">
+        <title>Summary</title>
+
+        <p>
+            A redistribution of births, apart from the reason for which it is
+            propounded, or the means by which it may be brought about, would
+            be attended by economic advantages.
+        </p>
+
+        <p>
+            A moderate social promotion of fertility, such as should maintain
+            a favourable birth-rate, is not incompatible with the economic
+            organization of our own civilization, and would provide a means of
+            combating the current tendency to a decrease of population.
+        </p>
+
+        <p>
+            The system of family allowances adopted in France is, however,
+            definitely inadequate to preserve the higher levels of intellectual
+            ability. There is, at present, no reason to doubt that a permanent
+            civilization might be established on a more complete system.
+        </p>
+
+        <p>
+            The composition of existing populations, graded both in social
+            ability and in effective infertility, presents special, and much graver
+            difficulties, which only a people capable of deliberate and intentional
+            policy could hope to overcome.
+        </p>
+    </section>
 </chapter>
