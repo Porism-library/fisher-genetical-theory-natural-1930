@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: fisher-genetical-theory-natural-1930
+scan: {provider: internet-archive, provider_id: "geneticaltheoryo00fishuoft", sha256: f7a59da6b19fd0981a806a8c988d4f56ab9473e93364b69217b6c46c2a4ce3ed}
