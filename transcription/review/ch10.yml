@@ -1,0 +1,10 @@
+entry: ch10
+decisions:
+  - pdf_page: 252
+    where: "Summary, third paragraph, first line"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints 'Numerous of investigations' (a misprint kept as printed, as the reviewer confirmed by zoom), but the file had no comment saying so; added the misprint comment the standing rules require. Text unchanged."
+summary: "The single reviewer (claude) reported no findings; codex and checks findings files are absent. The only change is an XML comment marking the printed misprint 'Numerous of investigations' on p. 226 (PDF 252)."
