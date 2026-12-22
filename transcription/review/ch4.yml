@@ -1,0 +1,3 @@
+entry: ch4
+decisions: []
+summary: "The one reviewer (claude) reported no findings, and there is no codex or checks file. I spot-checked the opening page (PDF 90) against the scan and it matches, so I made no changes to source/entries/ch4.ptx."
