@@ -47,7 +47,7 @@
         </p>
 
         <p>
-            Secondly, as has been mentioned on page 54<!-- XREF: page 54 (PDF 74), in ch3 -->, it is of special
+            Secondly, as has been mentioned on <xref ref="ch3-section-dominance-wild-genes" text="custom">page 54</xref>, it is of special
             importance to be able to demonstrate, in any extensive group of cases, the
             adaptive significance of the characteristics of species. For while it
             may be true, as has been urged by Robson, that even a minute
