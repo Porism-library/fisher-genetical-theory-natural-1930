@@ -7,7 +7,7 @@ The places in the scan these rules were read from are pictured in the catalog: `
 
 ## Glyphs
 
-- **a / α**: Italic a has a straight right-hand stem ending in a small hooked foot; α is a rounder bowl open on the right, its two strokes crossing into a short forward flick, with no upright stem. In Ch. II a (average effect) and α (average excess) stand side by side (pqaα); in Ch. V α : β is the dominance ratio. Write: `a, \alpha`. (see PDF 54, 55, 128)
+- **a / α**: Italic a has a straight right-hand stem ending in a small hooked foot; α is a rounder bowl open on the right, its two strokes crossing into a short forward flick, with no upright stem. In Ch. II a (average excess) and α (average effect) stand side by side (pqaα); in Ch. V α : β is the dominance ratio. Write: `a, \alpha`. (see PDF 54, 55, 128)
 - **v / ν**: Italic v is round-bottomed with a curl at the top left; ν is pointed at the foot (V-shaped) with a hooked left arm. PDF 105 prints v_ν with both together. Write: `v, \nu`. (see PDF 105, 77)
 - **u / μ**: μ has a long descender on its left stroke; italic u sits on the line with no descender. Write: `u, \mu`. (see PDF 99, 105)
 - **δ / ∂ / d**: δ (increment) is an upright-looking Greek delta with a closed bowl and a curled top; ∂ (partial derivative) leans back with an open, hooked top; the ordinary differential d is italic d with a tall straight ascender (dp, dt). Write: `\delta, \partial, d`. (see PDF 112, 108)
