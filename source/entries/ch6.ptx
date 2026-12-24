@@ -89,7 +89,7 @@
             chances of accidental death during the initial period in which it is
             represented by only one or few individuals. These chances, which are
             effectively the same with asexual or with sexual reproduction, have
-            been considered in an earlier chapter (IV<!-- XREF: ch4 -->).
+            been considered in an earlier chapter (<xref ref="ch4" text="custom">IV</xref>).
         </p>
 
         <p>
@@ -551,7 +551,7 @@
         </p>
 
         <p>
-            It has been pointed out in Chapter II<!-- XREF: ch2 --> that a detailed knowledge
+            It has been pointed out in <xref ref="ch2" text="custom">Chapter II</xref> that a detailed knowledge
             of the action of Natural Selection would require an accurate evaluation
             of the rates of death and reproduction of the species at all ages,
             and of the effects of all the possible genetic substitutions upon these
@@ -1013,7 +1013,7 @@
         <p>
             The problem of the influence of Natural Selection on the sex-ratio
             may be most exactly examined by the aid of the concept of reproductive
-            value developed in Chapter II<!-- XREF: ch2 -->. As is well known, Darwin expressly
+            value developed in <xref ref="ch2" text="custom">Chapter II</xref>. As is well known, Darwin expressly
             reserved this problem for the future as being too intricate to admit
             of any immediate solution. (<pubtitle>Descent of Man</pubtitle>, p. 399).
         </p>

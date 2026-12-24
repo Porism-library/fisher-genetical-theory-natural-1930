@@ -98,7 +98,7 @@
             species, a subject which will be considered in the next chapter.
             It may be noted, however, that whereas an increase in fitness when
             invested in an increase in numbers in the manner described in
-            Chapter II<!-- XREF: ch2 -->, is now seen to bear a substantial rate of interest in laying
+            <xref ref="ch2" text="custom">Chapter II</xref>, is now seen to bear a substantial rate of interest in laying
             the foundations of sufficiently rapid further improvement, the process
             <!-- page 99 (PDF 119) -->
             of fission, while yielding doubtless an immediate adaptive advantage,
@@ -132,7 +132,7 @@
             It is at least equally possible that the standards of sexual
             preference are slightly modified by individual size, and on this view
             the causes of homogamy can scarcely be distinguished from those
-            which, in sexual preference, to be considered in Chapter VI<!-- XREF: ch6 -->, produce
+            which, in sexual preference, to be considered in <xref ref="ch6" text="custom">Chapter VI</xref>, produce
             direct selective effects.
         </p>
     </section>
@@ -387,7 +387,7 @@
             human stature, the length of an individual bone or tooth, etc., have
             a special importance owing to the fact that they can be studied
             relatively easily by direct biometrical methods. As has been pointed
-            out in Chapter II<!-- XREF: ch2 --> the idea of adaptation cannot be applied with its
+            out in <xref ref="ch2" text="custom">Chapter II</xref> the idea of adaptation cannot be applied with its
             full force to such simple characters, considered in isolation; but each
             may nevertheless be supposed to possess an optimum value in relation
             to the existing state of the organism and its environment, which we
@@ -519,7 +519,7 @@
             disadvantageous, and we may conceive of each coming to an equilibrium
             at which the mutation rate is just balanced by the counterselection<!-- line-end "counter-" / "selection": closed up, as in this section's other uses -->
             to which it is exposed. This situation resembles that of
-            intrinsically disadvantageous mutations considered in Chapter III<!-- XREF: ch3 -->,
+            intrinsically disadvantageous mutations considered in <xref ref="ch3" text="custom">Chapter III</xref>,
             but differs from it in that for sufficiently high mutation rates the
             mutant gene will now pass the point of maximum resistance, and,
             when it attains sufficient frequency, will be thereafter actually
@@ -562,7 +562,7 @@
             homozygote; consequently at and below this value the
             heterozygote might with advantage more nearly resemble the non-mutant
             homozygote. There will, therefore, always be a tendency,
-            analogous to that discussed in Chapter III<!-- XREF: ch3 -->, for the non-mutant
+            analogous to that discussed in <xref ref="ch3" text="custom">Chapter III</xref>, for the non-mutant
             gene to become dominant, by the modification of the heterozygote
             towards greater resemblance with it. Dominance should then be
             developed against mutations in whichever direction they appear; thus
@@ -1135,7 +1135,7 @@
             the small constant individual advantages due to the favouring of the
             heterozygote; at least if we include in this phrase the constant
             tendency of the heterozygote to resemble the more favourable
-            homozygous form, examined in Chapter III<!-- XREF: ch3 -->.
+            homozygous form, examined in <xref ref="ch3" text="custom">Chapter III</xref>.
         </p>
 
         <p>
