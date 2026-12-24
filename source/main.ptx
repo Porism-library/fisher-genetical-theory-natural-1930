@@ -15,12 +15,14 @@
         <title>The genetical theory of natural selection</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>R. A. Fisher</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Preface, printed pages [vii]-x -->
             <xi:include href="entries/preface.ptx"/>
             <!-- Original: Description of coloured plates, printed pages xiii-xiv -->
