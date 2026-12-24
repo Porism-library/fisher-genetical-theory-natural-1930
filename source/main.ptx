@@ -9,6 +9,14 @@
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
         </macros>
+        <!-- PreTeXt's PDF font lacks these characters, so these lines draw them in print. The -->
+        <!-- web edition shows them as they are.                                               -->
+        <latex-image-preamble>
+            \usepackage[nointegrals]{wasysym}
+            \usepackage{newunicodechar}
+            \newunicodechar{♀}{\female}
+            \newunicodechar{♂}{\male}
+        </latex-image-preamble>
     </docinfo>
 
     <book xml:id="book-fisher-genetical-theory-natural-1930">
