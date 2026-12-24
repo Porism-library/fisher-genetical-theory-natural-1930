@@ -639,16 +639,16 @@
                 <mrow>\alpha\,dp = pqa\alpha\,dt</mrow>
             </md>
             <!-- page 35 (PDF 55) -->
-            <!-- PDF 55 (p. 35): a folded corner of p. 37 lies over the right-hand end of the first -->
-            <!-- five text lines of this page (the scan shows p. 37's words there and its running  -->
-            <!-- head "37"). Only the letters the flap leaves visible are transcribed.               -->
-            and, taking all factors into consideration, the tota<!-- UNREADABLE: PDF page 55, the rest of this line is covered by the flap (a partial letter after "tota", probably l; then about four words). -->
+            <!-- PDF 55 (p. 35): a folded corner of p. 37 hides the ends of four text lines in our scan. -->
+            <!-- The hidden words are read from another copy of the 1930 printing, line for line the same -->
+            <!-- (Internet Archive in.ernet.dli.2015.221869, page image n58). -->
+            and, taking all factors into consideration, the total increase in fitness,
             <md>
                 <mrow>\Sigma(\alpha\,dp) = \Sigma(pqa\alpha)\,dt = W\,dt.</mrow>
             </md>
-            If therefore the time element <m>dt</m> is positive, the total cha<!-- UNREADABLE: PDF page 55, the rest of this line is covered by the flap (the end of the word begun "cha", and about two more words; the next line begins "ness"). -->
-            ness <m>W\,dt</m> is also positive, and indeed the rate of increase in fitne<!-- UNREADABLE: PDF page 55, the rest of this line is covered by the flap (the end of the word begun "fitne", and one or two more words). -->
-            to all changes in gene ratio is exactly equal to the genetic varianc<!-- UNREADABLE: PDF page 55, the rest of this line is covered by the flap (the end of the word begun "varianc", and perhaps one more word). -->
+            If therefore the time element <m>dt</m> is positive, the total change of
+            fitness <m>W\,dt</m> is also positive, and indeed the rate of increase in fitness due
+            to all changes in gene ratio is exactly equal to the genetic variance of
             fitness <m>W</m> which the population exhibits. We may consequently state
             the fundamental theorem of Natural Selection in the form:
         </p>
@@ -698,17 +698,16 @@
             gene ratios will be independent, and the values of <m>a</m> and <m>\alpha</m> are no
             longer distinct, it follows that, on this condition, the rate of increase
             <!-- page 36 (PDF 56) -->
-            <!-- PDF 56 (p. 36): a folded corner of p. 34 lies over the left-hand beginning of the  -->
-            <!-- first two text lines and of the line after the display (the scan shows p. 34's    -->
-            <!-- words there). Only the letters the flap leaves visible are transcribed.            -->
-            <!-- UNREADABLE: PDF page 56, the beginning of this line is covered by the flap (one or two words and the beginning of the word ending "asured"). -->asured
+            <!-- PDF 56 (p. 36): a folded corner of p. 34 hides the beginnings of three text lines in our -->
+            <!-- scan. The hidden words are read from the same other copy (page image n59). -->
+            of fitness, when measured
             over one generation, will have a standard
-            <!-- UNREADABLE: PDF page 56, the beginning of this line is covered by the flap (two or three words and the beginning of the word ending "dom"). -->dom
+            error due to random
             survival equal to
             <md>
                 <mrow>\frac{1}{T}\sqrt{\frac{W}{2n}}</mrow>
             </md>
-            <!-- UNREADABLE: PDF page 56, the first letter of this line is covered by the flap and the next is damaged; the visible letters are "here" (probably "where"). -->here
+            where
             <m>T</m> is the time of a generation. It will usually be convenient for
             each organism to measure time in generations, and if this is done it
             will be apparent from the large factor <m>2n</m> in the denominator, that

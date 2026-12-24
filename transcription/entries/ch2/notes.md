@@ -16,7 +16,14 @@ Printed pages 22–47, PDF 42–67. Model claude-opus-5-5, skill pdf-to-pretext 
   and `assets/ch2-figure-2` (Fig. 3, PDF 60, box 30 105 322 172 pt). I checked both crops by eye:
   no caption or text slivers.
 
-## Unreadable (damage in this scanned copy): needs another copy of the book
+## Unreadable (damage in this scanned copy): settled from another copy
+
+**Settled 2026-12-24.** Every hidden word below was read on the page images of another copy of the
+1930 printing, whose lines break in the same places: Internet Archive in.ernet.dli.2015.221869,
+[p. 35](https://archive.org/details/in.ernet.dli.2015.221869/page/n58) and
+[p. 36](https://archive.org/details/in.ernet.dli.2015.221869/page/n59). They are "total increase
+in fitness,"; "total change of fit-"; "fitness due"; "variance of"; "of fitness, when measured";
+"error due to random"; "where". The two entries below are the original notes.
 
 - **PDF 55 (p. 35), top right.** A folded corner of p. 37 lies over the line ends of the first
   five text lines: the scan shows p. 37's words ("not a little instruc-", "ition among the",
