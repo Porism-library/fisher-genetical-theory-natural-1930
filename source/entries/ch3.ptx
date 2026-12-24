@@ -31,7 +31,7 @@
         <title>The dominance of wild genes</title>
 
         <p>
-            It has been seen in Chapter I<!-- XREF: ch1 --> that it is scarcely possible, in the light
+            It has been seen in <xref ref="ch1" text="custom">Chapter I</xref> that it is scarcely possible, in the light
             of the particulate nature of inheritance, to ascribe to mutations any
             importance in determining the direction of evolutionary change;
             their importance in evolution lies in playing the very different role
@@ -40,7 +40,7 @@
             direction, of evolutionary progress. Before attempting to consider in
             detail the relations between the amount of the stock of genetic
             variability in a species, the rates of mutation, and the size of the
-            population, as will be done in Chapter IV<!-- XREF: ch4 -->, it is necessary to examine,
+            population, as will be done in <xref ref="ch4" text="custom">Chapter IV</xref>, it is necessary to examine,
             as far as the present state of the evidence allows, into the character
             of the genetic changes known as mutations.
         </p>
@@ -312,7 +312,7 @@
             of special interest in the theory of Natural Selection, for they reveal
             an effect of selection which has nothing to do with its well-understood
             action in fitting a species to its place in nature. As has been indicated
-            in Chapter II<!-- XREF: ch2 -->, it is scarcely possible to imagine a problem more intricate,
+            in <xref ref="ch2" text="custom">Chapter II</xref>, it is scarcely possible to imagine a problem more intricate,
             or requiring so inconceivably detailed a knowledge of the
             bionomic situation, as that of tracing the net gain in fitness of any
             <!-- page 54 (PDF 74) -->

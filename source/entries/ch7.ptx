@@ -75,7 +75,7 @@
         </p>
 
         <p>
-            It will be clearly understood, from the argument of Chapter I<!-- XREF: ch1 -->, that
+            It will be clearly understood, from the argument of <xref ref="ch1" text="custom">Chapter I</xref>, that
             in the opinion of the author the bearings of genetical discoveries, and
             in particular of the Mendelian scheme of inheritance, upon
             evolutionary theory, is quite other than, and indeed opposite to, that
@@ -532,7 +532,7 @@
             <!-- page 156 (PDF 176) -->
             (i) Mimetic resemblances bear the hallmark of <em>adaptation</em> in the
             multiplicity of the simultaneous modifications to which they are due.
-            This feature, as was pointed out in Chapter II<!-- XREF: ch2 -->, cannot be simply
+            This feature, as was pointed out in <xref ref="ch2" text="custom">Chapter II</xref>, cannot be simply
             exemplified, since the essence of adaptation lies in its complexity.
             Mimetic resemblances involve colour, pattern, form, posture,
             movement and sometimes also sound; and many of these items, if analysed,
@@ -977,7 +977,7 @@
             personal advantage, and its evolution is only to be explained, in
             terms of known causes, by the advantage which it confers, by repute
             and prestige, upon the kindred of the hero. The human situation,
-            which will be analysed in more detail in Chapter XI<!-- XREF: ch11 --> is, however,
+            which will be analysed in more detail in <xref ref="ch11" text="custom">Chapter XI</xref> is, however,
             certainly complicated by sexual selection, of which there is no
             evidence in the case of the evolution of distasteful qualities in insects.
         </p>
@@ -1177,7 +1177,7 @@
             in the direction of a solution, namely, that the underlying condition
             for its development is that the proportionate numbers of the genes
             of some Mendelian factor, having a fairly marked effect, should be in
-            stable equilibrium, such as that considered in Chapter V<!-- XREF: ch5 -->.
+            stable equilibrium, such as that considered in <xref ref="ch5" text="custom">Chapter V</xref>.
         </p>
 
         <p>
