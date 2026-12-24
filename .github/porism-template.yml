@@ -1,16 +1,17 @@
 # Which version of the catalog's book template this repository's template files come from.
 # Written by the catalog (scripts/template-sync.mjs); do not edit by hand.
 catalog: porism-library/porism-catalog
-version: 2af4f0e730883ef98d133e2d5de129a88ab7160b
-template: 1d98688f7439
+version: b53860983c7345ab80c0efd00841923867a90728
+template: dad8a069f68b
 files:
   .github/ISSUE_TEMPLATE/report.yml: 5f69fad837ce83aa3dc995a9af6a2e25ce98213c
-  .github/scripts/check_pr.py: 11da3806b6ec37db9a2a44ddcfe30c8d7da0158c
+  .github/scripts/check_pr.py: ffb38cf62265431af7e23e1967f619fa949c5462
   .github/workflows/check.yml: 5293a79c9e3f338630f447bd9e4cac519a1026c7
   .github/workflows/pages.yml: 64657752db026af7846146e9ac8ccdd471c00b26
   .github/workflows/release.yml: 53ba38e356de49ab15115e3d6c78d4dad815ed79
   .gitignore: 9cd000e1145b3d2df97d06d0daeb12a3fd8aa827
   project.ptx: 6b95b6573f42b0d6d8f6e03bcecd5c004d079248
   publication/publication.ptx: 325a57e21fa69ae61afec873b1184a7b178af0b5
+  source/bibinfo.ptx: cd15bd48330c8c8886349b90a5ecef2f97fab0f7
   xsl/porism-html.xsl: 698cb1c17db02cf50875ef24e8d5833c1d98de0b
   xsl/porism-latex.xsl: 0bdf9c223b2297cb038a50be8114d62555a7c861
