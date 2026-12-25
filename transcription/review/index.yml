@@ -1,0 +1,11 @@
+entry: index
+decisions:
+  - pdf_page: 295
+    pdf_pages: [295, 296, 297, 298]
+    where: "Quoted title entries: 'Contributions to the study of Variation', 'Darwinism', 'Descent of Man' (p. 269); 'Foundations of the Origin of Species', 'Hereditary genius' (p. 270); 'Need for Eugenic Reform', 'Origin of species' (p. 271); 'Selective Fertilization', 'Variation of Animals and Plants under Domestication', 'Who's Who' (p. 272)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The index prints these ten titles in roman type inside single quotation marks (checked by zooming in on p. 295 and in the page text of pp. 296-298), not in italics. They were changed from pubtitle to sq."
+summary: "The single finding was right: the ten titles the index prints in roman type inside single quotation marks were marked pubtitle (italic) and are now sq. The reviewer found no other errors."
