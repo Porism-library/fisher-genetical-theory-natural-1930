@@ -1,7 +1,155 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="plates-description" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Description of coloured plates</title>
-    <p>
-        Not yet transcribed (printed pages xiii-xiv).
-    </p>
+
+    <!-- page xiii (PDF 19) -->
+    <!-- The figure labels ("Fig. 1.", "Figs. 1-3.", and the letters of "2A", "1A-3A")  -->
+    <!-- are in small capitals: typography.  The small-capital letters are written in  -->
+    <!-- lower case (2a, 1a), as in ch7's copy of the Plate II description.            -->
+    <!-- The plates themselves are in ch7 (ch7-plate-1, ch7-plate-2), where the scanned -->
+    <!-- copy has them bound.                                                           -->
+
+    <!-- Original: heading "PLATE I", centred capitals -->
+    <paragraphs xml:id="plates-description-plate-1">
+        <title>Plate I</title>
+
+        <p>
+            <!-- Original: a centred line in italic. -->
+            <em>Frontispiece</em>
+        </p>
+
+        <p>
+            <!-- Original: a centred line in italic. -->
+            <em>All the figures are of the natural size.</em>
+        </p>
+
+        <p>
+            Fig. 1. <em>Abispa</em> (<em>Monerebia</em>) <em>ephippium</em>, Fab., a common member of the
+            predominant group of Australian wasps, characterized by a dark
+            brownish-orange ground-colour and the great size and reduced number
+            of the black markings. They are mimicked by many other insects of
+            different groups including bees, flies, moths, and numerous beetles. That
+            the resemblance may be produced by quite different methods is
+            illustrated in Figs. 2 and 3.
+        </p>
+
+        <p>
+            Fig. 2. <em>Tragocerus formosus</em>, Pascoe, a Longicorn beetle. Almost the
+            whole of the mimetic pattern is developed on the elytra or wing-covers
+            which hide the unwasplike abdomen, shown from above in Fig. 2a.
+            Free movement of the wings is permitted by an arched excavation in the
+            side of each wing-cover.
+        </p>
+
+        <p>
+            Fig. 3. <em>Esthesis ferrugineus</em>, Macleay. Another Longicorn beetle in which
+            the mimetic pattern is developed on the abdomen itself; the wing-covers
+            are reduced to small rounded scales, thus freeing the wings, but at the
+            same time exposing the abdomen.
+        </p>
+
+        <p>
+            Fig. 4. <em>Heliconius erato erato</em>, Linn., a distasteful tropical American
+            butterfly with a conspicuous pattern beautifully mimicked by the day-flying
+            Hypsid moth represented below.
+        </p>
+
+        <p>
+            Fig. 5. <em>Pericopis phyleis</em>, Druce. This moth and its butterfly model were
+            taken in Peru. The striking mimetic resemblance does not extend to the
+            antennae, which are threadlike and inconspicuous in the model.
+        </p>
+
+        <p>
+            Fig. 6. <em>Methona confusa</em>, Butler, another tropical American butterfly
+            captured with one of its moth mimics (Fig. 7) in Paraguay. In this
+            butterfly and its allies, the antennae are rendered conspicuous by
+            terminal orange knobs, resembled by many of the mimics in different
+            groups of butterflies and moths.
+        </p>
+
+        <p>
+            Fig. 7. <em>Castnia linus</em>, Cramer. The antennal knobs of this day-flying moth,
+            in spite of the marked resemblance, possess a form quite different from
+            those of the model, but one characteristic of the Castniidae. This
+            example of mimetic likeness to a normally inconspicuous feature, here
+            exceptionally emphasized, may be compared with Figs. 1, 1a<ndash/>3, 3a on
+            <xref ref="ch7-plate-2" text="custom">Plate II</xref>.
+        </p>
+
+        <p>
+            <!-- Original: indented under the entry for Fig. 7. -->
+            This model and mimic also illustrate, as do Figs. 1<ndash/>3, the different
+            methods by which the resemblance may be obtained. The pale
+            transparent areas of the model are produced by the great reduction in the
+            size of the scales; in the mimic, without reduction, by their transparency
+            <!-- page xiv (PDF 20) -->
+            and by their being set at a different angle so that the light passes between
+            them. The important mimetic association illustrated by Figs. 6 and 7
+            includes numerous other species belonging to several distantly related
+            groups of butterflies and moths, and among these transparency is
+            attained by various different methods.
+        </p>
+    </paragraphs>
+
+    <!-- Original: heading "PLATE II", centred capitals -->
+    <paragraphs xml:id="plates-description-plate-2">
+        <title>Plate II</title>
+
+        <p>
+            <!-- Original: a centred line in italic.  The plate (ch7-plate-2) is bound -->
+            <!-- between pp. 156 and 157 (PDF 177-180).                               -->
+            <em>Facing <xref ref="ch7-plate-2" text="custom">p. 156</xref></em>
+        </p>
+
+        <!-- PDF 20 carries a reader's pencil marks (lines under and beside parts of  -->
+        <!-- this description and of the closing paragraph); not transcribed.         -->
+        <p>
+            Figs. 1<ndash/>3. The head of the abundant East African Acraeine butterfly
+            <em>Acraea zetes acara</em>, Hew., as seen from the front (1), from above (2) and
+            the side (3), showing that the palpi, which are inconspicuous in most
+            butterflies, are a prominent feature with their orange colour displayed
+            against the black background.
+        </p>
+
+        <p>
+            Figs. 1a<ndash/>3a. Similar aspects of the head of the Nymphaline butterfly
+            <em>Pseudacraea boisduvali trimenii</em>, Butler, a mimic of <em>A. z. acara</em> and found
+            in the same part of Africa. It is evident that the resemblance here
+            extends to the exceptionally emphasized feature, as was observed in the
+            American examples shown in Figs. 6 and 7 of
+            <xref ref="ch7-plate-1" text="custom">Plate I</xref>.
+        </p>
+
+        <p>
+            Fig. 4. <em>Danaida tytia</em>, Gray, a conspicuous Oriental Danaine butterfly
+            taken with its mimic (Fig. 5) in the Darjiling district.
+        </p>
+
+        <p>
+            Fig. 5. <em>Papilio agestor</em>, Gray, a swallowtail butterfly mimicking the pattern
+            of <em>tytia</em>.
+        </p>
+
+        <p>
+            Fig. 6. <em>Neptis imitans</em>, Oberth., a Nymphaline butterfly from S. W. China,
+            mimicking the geographical form of <em>D. tytia</em> which is found in the same
+            area.
+        </p>
+
+        <p>
+            <!-- Original: indented under the entry for Fig. 6. -->
+            Thus these two butterflies of widely separated groups both mimic this
+            peculiar Danaine pattern.
+        </p>
+
+        <p>
+            <!-- Original: set full width, after a space, as a closing note to both plates. -->
+            The butterflies and moths here represented illustrate by single examples
+            the widespread mimicry of the chief distasteful families in the tropics<mdash/>on
+            <xref ref="ch7-plate-1" text="custom">Plate I</xref> the Ithomiinae (Fig. 6) and Heliconinae (Fig. 4) of the New World;
+            on <xref ref="ch7-plate-2" text="custom">Plate II</xref>, the Danainae (Fig. 5), and Acraeinae (Figs. 1<ndash/>3) of the Old.
+            <!-- "Danainae (Fig. 5)": as printed; the Danaine butterfly is Fig. 4 (Fig. 5 is its mimic). -->
+        </p>
+    </paragraphs>
 </preface>
