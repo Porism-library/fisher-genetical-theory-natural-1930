@@ -2,7 +2,827 @@
 <!-- Original: VIII. Man and society -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Man and society</title>
-    <p>
-        Not yet transcribed (printed pages 170-187).
-    </p>
+
+    <!-- page 170 (PDF 196) -->
+    <introduction>
+        <!-- Original: the chapter's summary list of its section titles, in small type. -->
+        <p>
+            On Man, prominence of preliminary studies.
+            The decay of civilizations.
+            Sociological views.
+            Insect communities.
+            Summary.
+        </p>
+
+        <!-- Original: one epigraph, set in italic, the author's name in small capitals, -->
+        <!-- the title of the work in italic within upright brackets.                     -->
+        <blockquote>
+            <p>
+                <ellipsis/> <em>and if her wretched captives could not solve and interpret
+                these riddles, she with great cruelty fell upon them, in their hesitation and
+                confusion, and tore them to pieces.</em>
+            </p>
+            <attribution>Bacon (<pubtitle>Sphinx or Science</pubtitle>)</attribution>
+        </blockquote>
+    </introduction>
+
+    <!-- Original: unnumbered section, page 170 -->
+    <section xml:id="ch8-section-on-man">
+        <title>On Man</title>
+
+        <p>
+            <!-- Original: "The" opens with a small capital, typography. -->
+            The earlier discussions of Man in connexion with evolutionary
+            theory were principally devoted to the establishment of two points.
+            First, that man, like the other animals, owed his origin to an
+            evolutionary process governed by natural law; and next that those mental
+            and moral qualities most peculiar to mankind were analogous, in their
+            nature, to the mental and moral qualities of animals; and in their
+            mode of inheritance, to the characters of the human and animal body.
+            However necessarily the second conclusion may seem to follow from
+            the first on any unified view of organic nature, the fact that man's
+            traditional opinion of himself constituted the main difficulty to such
+            a unified view caused the researches, which have led to the final
+            acceptance of Darwin's conclusion on this matter, to follow two paths,
+            distinct in subject and method, which may be typified by the labours
+            of Huxley and of Galton. The similarity of the human to other animal
+            bodies must have been obvious from the earliest times. On the
+            crudest scientific classification, he must be placed as one of a particular
+            order of mammals. An enormous mass of investigation of the form,
+            development, and workings of his body, is found to be consonant in
+            every detail with the view that he is an old world monkey, most
+            closely allied to the tailless apes.
+        </p>
+
+        <p>
+            The minuteness with which this subject has been examined would
+            scarcely have been necessary, from the evolutionary standpoint, but
+            for the difficulties presented by the human mind. These difficulties
+            are of two kinds. The first flows from the great development of the
+            human mind compared with the minds of other animals of which we
+            know enough to make any safe comparison. The second is that
+            we have an interior view or consciousness of the human mind, and
+            find in it qualities of great consequence or value to ourselves, which,
+            so long as we remain men, must appear to us immensely superior
+            <!-- page 171 (PDF 197) -->
+            to anything else in organic nature. Without this second factor,
+            I cannot think that the mere difference in degree of development
+            would have occasioned any popular difficulty in accepting the
+            scientific standpoint. Many animals show great development of
+            particular organs, without leading to any popular misapprehension
+            of their natural affinities. The trunk of an elephant is, regarded
+            <em>merely as a structural development</em>, at least as remarkable as the human
+            brain, though it happens to be less important to us.
+        </p>
+
+        <p>
+            Unfortunately for the general adoption of such an objective view
+            of things human, as is necessary for the scientific understanding of
+            human affairs, it is often felt to be derogatory to human nature, and
+            especially to such attributes as man most highly values<mdash/>as if I had
+            said that the human brain was not more important than the trunk of
+            an elephant, or as if I had said that it ought not to be more important to
+            us, if only we were as rational as we should be. These statements would
+            be unnecessarily provocative: in addition they are scientifically void.
+            And lest there should be any doubt upon a matter, which does not in
+            the least concern science, I may add that, being a man myself, I have
+            never had the least doubt as to the importance of the human race, of
+            their mental and moral characteristics, and in particular of human
+            intellect, honour, love, generosity and saintliness, wherever these
+            precious qualities may be recognized. The supreme value which, I
+            feel, ought to be attached to these several aspects of human
+            excellence, appears to provide no good reason for asserting, as is
+            sometimes done, with a petulant indignation not unmixed with spiritual
+            arrogance, that such a low matter as natural causation cannot be of
+            importance to these sublime things. On the contrary, it introduces
+            the strongest motive for striving to know, as accurately and distinctly
+            as possible, in what ways natural causes have acted in their
+            evolutionary upbuilding, and do now act in making them more or less
+            abundant.
+        </p>
+
+        <p>
+            This reasonable, and I believe inevitable, consideration has been
+            too frequently neglected by writers on both sides of the controversy.
+            Some seem certainly to have thought that the replacement, by
+            rational, of sentimental or superstitious beliefs, on matters of fact,
+            could be paralleled, and as it seemed completed, by the
+            establishment of moral and aesthetic valuations upon an exclusively
+            scientific basis. Others, whose attitude can be explained, rather than
+            excused, by obscurantist opposition, would seem to have developed
+            <!-- page 172 (PDF 198) -->
+            a positive dislike for the higher qualities of the human consciousness,
+            at least for controversial purposes, and to delight in assimilating the
+            poetic and religious aspirations of mankind to whatever unedifying
+            proclivities may happen to have a similar physiological basis. It
+            seems to be not uncommon for medical students, who have learnt
+            something of the psychological effects of the sex hormones, to feel
+            that the poetic emotions, which the rest of mankind associate with
+            sexual love, are thereby discredited. And, although this may be
+            dismissed as an extreme and juvenile aberration, men are in general
+            somewhat reluctant to give up the early accepted dogma that
+            whatever is noblest in their nature must be due to causes, and even arise
+            by processes, which in themselves possess the same value. Perhaps
+            the basis of this dogma, which seems to be, in itself, indefensible,
+            may be found in the aristocratic tradition by which men were valued
+            at least as highly for their ancestry as for their personal qualities.
+            Whatever may be its cause, the intellectual efforts made by a man
+            such as Wallace, to avoid ascribing the higher human faculties to
+            natural causation, should warn us of a source of error so powerful
+            that it might perhaps have permanently incapacitated mankind from
+            furthering the development of what he values most.
+        </p>
+
+        <p>
+            The conscious and active being is concerned with himself habitually
+            as an original cause. If he considers the natural causes which have
+            brought himself into existence his perspective is inverted, and his
+            intuitions fail him. It is readily to be understood that differences in
+            behaviour, whether due to conscious deliberation or to impulsive
+            reaction, do in fact determine differences in the rates of death and
+            reproduction. Nor can we doubt that these differences in behaviour
+            flow from personal individuality in the constitution of the mind,
+            without which all men would act alike and the concept of voluntary
+            action would be an illusion. It is true that this concept implies that
+            we take circumstances into consideration and act, or refrain from
+            acting, accordingly; but also more emphatically that <em>we</em> weigh the
+            circumstances, and that others in like case might have acted
+            differently. Apparent as is this aspect of voluntary action it is a
+            remarkable fact that many, who would find no difficulty in conceiving the
+            involuntary reactions of mankind to be modified by a selective
+            process, yet find a difficulty in applying the same argument to matters
+            involving voluntary choice. I suspect the reason to be that voluntary
+            choice is open to modification, apart from other circumstances, by
+            <!-- page 173 (PDF 199) -->
+            persuasion, and that the importance of the effects achieved by this
+            means sometimes prevent us from perceiving very striking contrasts
+            in the ease with which persuasion is effected.
+        </p>
+
+        <p>
+            The supreme inner arbiter of our choice in matters of right and
+            wrong we call our conscience. We do not regard our consciences as
+            open to outside persuasion, and from this point of view they must be
+            regarded as wholly innate. We do, however, show some ambiguity in
+            the extent to which we recognize their individuality. Emphatically
+            your conscience is not my conscience; yet we are sometimes tempted
+            to be so uncharitable as to imply that, apart from hypocrisy or an
+            acquired callousness or blindness towards their own better nature,
+            others would assuredly comply with our own standards. From the
+            standpoint of selection it is a matter of indifference whether we
+            regard mankind as differing in their very consciences, or merely in
+            their reactions to their inward monitor. Since, however, each man is
+            aware only of his own conscience I shall be content, in what follows,
+            to take the former view.
+        </p>
+
+        <p>
+            However obvious it may seem to some, it is certainly necessary to
+            insist upon the point that the systematic position of mankind and the
+            demonstrated inheritance of the mental and moral qualities do not
+            exhaust the evolutionary interest of the human species. On the
+            contrary, these are only preliminary inquiries designed to examine
+            whether man, and if so, whether man in all his aspects, falls within
+            the scope of a naturalistic theory of evolution. They are preliminaries
+            to our interest in the evolutionary history and destiny of mankind,
+            a subject the interest of which seems to have been very inadequately
+            explored. An animal which in its comparatively recent history has
+            undergone profound changes in its habitat, diet, and habitual posture,
+            should, for these reasons alone, be of sufficient interest to the
+            evolutionist. If we add the development of a social organization
+            unparalleled within its own class, the use of artificially constructed
+            implements, and a means of expressing and recording its experiences
+            and ideas, it is obvious that to the non-human observer mankind
+            would present a number of highly interesting evolutionary inquiries
+            and would raise questions not easily to be answered only by the use
+            of comparisons and analogies.
+        </p>
+
+        <p>
+            Most modern writers on genetics seem, with respect to man, to fall
+            into two opposite, but equally unsatisfactory, attitudes. A minority
+            appear to fear that the purity of their subject, as an abstract science,
+            <!-- page 174 (PDF 200) -->
+            would be contaminated were it applied to the species to which they
+            themselves belong; and although, perhaps, interested in the practical
+            improvement of domesticated animals and plants, are careful, if any
+            point in human genetics has to be mentioned, to dissociate themselves
+            from any suggestion that it also may have practically important
+            consequences. A larger, and more enterprising school, fully imbued
+            with a sense of the universal applicability of genetic knowledge,
+            recognize in mankind a useful field for its exploitation. They are
+            more ready, and are perhaps better prepared, to appreciate the
+            similarities of human inheritance to that of <em>Drosophila</em> or Maize, than
+            they are to appreciate the special problems which the evolution of
+            man in society presents; and will sum up the human problem in a
+            cursory, and even superficial, chapter at the end of an elaborate, and
+            often admirable exposition of modern inheritance discoveries. While
+            genetic knowledge is essential for the clarity it introduces into the
+            subject, the causes of the evolutionary changes in progress can only be
+            resolved by an appeal to sociological, and even historical facts. These
+            should at least be sufficiently available to reveal the more powerful
+            agencies at work in the modification of mankind.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 174 -->
+    <section xml:id="ch8-section-decay-civilizations">
+        <title>The decay of civilizations</title>
+
+        <p>
+            The decay and fall of civilizations, including not only the historic
+            examples of the Graeco-Roman and Islamic civilizations, but also
+            those of prehistoric times, which have been shown to have preceded
+            them, offers to the sociologist a very special and definite problem<mdash/>so
+            sharply indeed that its existence appears to challenge any claim we
+            dare make to understand the nature and workings of human society.
+        </p>
+
+        <p>
+            To be used properly the term civilization must be applied not
+            merely to those societies the institutions of which we see reason to
+            admire, but to designate the aggregate of all the social adaptations
+            appropriate to the permanent existence of a dense population. In
+            general form these adaptations have a universal character. In all
+            societies which we call civilized, the personal understandings, which
+            a man can form with a small circle of immediate acquaintances, are
+            supplemented by a vastly more numerous system of conventional
+            understandings, which establishes his customary relations, his rights
+            and his obligations, with regard to the entire society of which he is
+            a member. He is thus free to devote himself to productive labour
+            even of a highly specialized character, with confidence that the
+            production<!-- page 175 (PDF 201): the word is divided "pro-" / "duction" across the page turn -->
+            of his primary necessities, the protection of his possessions
+            from violence, and even the satisfaction of his moral and intellectual
+            needs, will be undertaken by the labours of others, who make of such
+            tasks their special occupations. The specialization of occupations,
+            involving the customary acceptance of a conventional standard of
+            exchange, the maintenance of public order, and the national
+            organization of military preparations, are thus the universal characteristics of
+            the civilized in contradistinction to the uncivilized societies of
+            mankind. It is a matter of experience, which no one thinks of denying,
+            that such an organization does in fact enable a given area to support
+            a much larger population, and that at a higher level of material and
+            intellectual well-being, than the uncivilized peoples who could
+            alternatively occupy the same territory.
+        </p>
+
+        <p>
+            Such a civilized society, once organized and established, how is it
+            possible to imagine that it should fail in competition with its
+            uncivilized neighbours? The latter occupy their territory more sparsely,
+            they lack moreover the organized central government which could
+            mobilize to advantage their scanty numbers. On the contrary, our
+            experience of uncivilized populations shows them to be divided by
+            hereditary enmities and petty jealousies, which should make their
+            union, even upon a question of the simplest national interest, almost
+            an impossibility. Industrial organization gives to civilized peoples,
+            in antiquity as well as in our own times, the advantage of superior
+            weapons; while the habits of co-operative labour enable them to
+            adopt a more regular, co-ordinated, and effective system of military
+            tactics. Above all, the superior knowledge which a civilized people
+            can, and does indeed, continually accumulate, should enable them to
+            act generally with superior information, with a surer foresight of the
+            consequences of their collective action, and with the capacity to
+            profit by experience, and to improve their methods if their first
+            attempts should prove to be unfortunate. Bearing in mind the
+            unquestionable advantages of superior knowledge, of co-ordinated
+            efforts and of industrial skill, should we not confidently anticipate,
+            if we were ignorant of the actual history of our planet, that the
+            history of civilization would consist of an unbroken series of triumphs;
+            and that once the germ of an organized society had made its
+            appearance, in Babylonia, perhaps, or in Egypt, it would be only a question
+            of time for every country in the world to be in turn absorbed and
+            organized by the Babylonian, or Egyptian, civilization?
+        </p>
+
+        <!-- page 176 (PDF 202) -->
+        <p>
+            The indications which we possess of the earlier civilizations, as well
+            as the plain narrative of the historic period, differ remarkably from
+            the rational anticipation deduced above. We see, indeed, a certain
+            tenuous continuity in many elements of traditional civilization which
+            are handed on from one social group to another, as these in turn
+            become civilized. But this circumstance seldom even obscures the
+            contrasts between the social groups, involving differences between
+            the territory, language, religion, and race, associated with the highest
+            civilization at different epochs. These contrasts are obviously
+            associated, in the case of each great change, with the violent irruption
+            of some new people of uncivilized origin. The experiment of becoming
+            civilized has, in fact, been performed repeatedly, by peoples of very
+            different races, nearly always, perhaps, with some aid from the
+            traditional ideas of peoples previously civilized, but developing their
+            national and industrial organizations by their own progressive
+            powers; and in all cases without exception, if we set aside the
+            incomplete experiment of our own civilization, after a period of glory
+            and domination accompanied by notable contributions to the sciences
+            and the arts, they have failed, not only to maintain their national
+            superiority, but even to establish a permanent mediocrity among the
+            nations of the globe, and in many cases have left no other record of
+            their existence than that which we owe to the labours of archaeologists.
+        </p>
+
+        <p>
+            Before considering those causes which I propose to assign both to
+            the phenomenon in general, and to its more salient characteristics,
+            in the course of the succeeding chapters on Man, it is as well to give
+            some attention to the preliminary question: Of what sort should be an
+            explanation which we should regard as adequate? It is easy to find
+            among the peoples of antiquity institutions disagreeable enough to
+            our modern feelings, it is easy to criticize their educational ideas, or
+            the forms of government which they have successively adopted;
+            above all it is easy to find fault with their ignorance of economic law,
+            and to ascribe to their mistakes in this domain the same civil and
+            political misfortunes, which we anticipate equally from the
+            parallel<!-- the final "l" is broken in the print -->
+            errors of our political opponents! Such arguments are not only
+            inconclusive from our ignorance of the laws of causation upon
+            which they rely, they are also demonstrably insufficient to meet the
+            requirements of our special problem. For, in the first place, our
+            knowledge of the earlier stages of the history of great peoples shows
+            us customs no less repulsive, manners no less licentious, a neglect of
+            <!-- page 177 (PDF 203) -->
+            education at least equally pronounced, and ignorance of economic law
+            as absolute as any which can be ascribed to their civilized successors.
+            In the second place, moreover, in a period of national decay it would
+            be unreasonable to expect that any aspect of national life, political,
+            religious, intellectual, or economic, should remain in a healthy and
+            flourishing condition, or that the misfortunes of the times will escape
+            the complaints of observant contemporaries. That the condition of
+            agriculture, for example, was unsatisfactory in the later Roman
+            empire, though a legitimate inference from the state of that society,
+            fails to constitute in any useful sense an explanation of its progressive
+            decay. Peoples in the prime of their powers appear to find no
+            difficulty in making good use of very inferior natural resources, and adapt
+            their national organization with complete success to much more
+            violent changes than those which can be adduced to explain the
+            misfortunes of the later stages of their civilization.
+        </p>
+
+        <p>
+            A physician observing a number of patients to sicken and die in
+            similar though not identical conditions, and with similar though not
+            identical symptoms, would surely make an initial error if he did not
+            seek for a single common cause of the disorder. The complexity of
+            the symptoms, and of the disturbances of the various organs of the
+            body, should not lead him to assume that the original cause, or the
+            appropriate remedial measures, must be equally complex. Is this
+            not because the physician assumes that the workings of the body,
+            though immensely complex, are self-regulatory and capable of a
+            normal corrective response to all ordinary disturbances; while only
+            a small number of disturbances of an exceptional kind meet with no
+            effective response and cause severe illness? It is impossible to doubt
+            that we have equally a right to expect self-regulatory power in human
+            societies. If not, we should be led to predict that such societies should
+            break down under the influence of any of the innumerable accidents
+            to which they are exposed. Uncivilized societies of various kinds have
+            adapted themselves to every climate, from the Arctic, to the forests
+            and deserts of the Tropics. They share the territories of the most
+            savage or poisonous animals, and often long withstand without
+            disruption the assaults of most implacable human enemies. Social
+            progress has not been arrested by the introduction of new weapons,
+            of alcohol, or of opium, or even of infanticide; yet these introductions
+            might each of them seem to threaten the existence of the race. That
+            civilized men, possessed of more effective appliances, with access to
+            <!-- page 178 (PDF 204) -->
+            more knowledge, and organized for the most detailed co-operation,
+            should prove themselves incapable of effective response to any
+            disturbance of their social organization, surely demands some very special
+            explanation.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 178 -->
+    <section xml:id="ch8-section-sociological-views">
+        <title>Sociological views</title>
+
+        <p>
+            A philosophical view of history, which has attained to great
+            popularity in several continental countries, regards the rise as well as the
+            fall of civilizations as but the successive phases of a cycle of growth
+            and decay, which, it is supposed, repeats itself, and will repeat itself
+            endlessly, throughout human history. So long as we aim at no more
+            than an effective generalized description of the phenomena there is
+            much to be said for considering the phases of rise and development of
+            the great civilizations in conjunction with the phases of their decay
+            and collapse. It is a real advantage that the parallelisms between the
+            earlier phases of different cultures should be recognized, and that
+            their relations in time to recognizably parallel later phases should be
+            established as accurately as possible. Generalized description should,
+            however, never be regarded as an aim in itself. It is at best a means
+            towards apprehending the causal processes which have given rise to
+            the phenomena observed. Beyond a certain point it can only be
+            pursued at the cost of omitting or ignoring real discrepancies of detail,
+            which, if the causes were understood, might be details of great
+            consequence. Alternatively, somewhat different states and events are
+            subsumed under generalized and abstract terms, which, the more
+            they are made comprehensive tend to possess the less real and
+            definable content. Finally, any purely descriptive general picture of
+            events in time is in its nature fatalistic and allows no place for
+            intelligent and corrective intervention.
+        </p>
+
+        <p>
+            The early evolutionary speculations of the Greeks had this
+            fatalistic and sterile character, for the lack of any clearly understood mode
+            of causation, which could bring about the modification of living
+            organisms. It is characteristic of the scientific attitude of the
+            middle<!-- the final "e" is broken in the print -->
+            of the nineteenth century that the evolutionary theories of earlier
+            generations excited little interest in the absence of a satisfactory
+            explanation capable of expressing the means of modification in terms
+            of known causes. Even Darwin and Wallace, although Darwin at
+            least was in possession of much indirect evidence, did not put forward
+            their evolutionary theories until each had satisfied himself that, in
+            <!-- page 179 (PDF 205) -->
+            the struggle for existence, natural selection did provide the efficient
+            cause. With a clear grasp of scientific principle, which is not always
+            sufficiently appreciated, it is evident that they felt that the mere
+            historical fact of descent with modification, however great its
+            popular interest, could not usefully be discussed prior to the
+            establishment of the means by which such modification may be brought about.
+            Once the nexus of detailed causation was established, evolution
+            became not merely History, but Science. Evidently, the more special
+            and peculiar is the case considered, the less can descriptive analogy
+            be relied upon<!-- a speck over the "o" of "upon" -->, and the more essential is a knowledge of the laws of
+            causation.
+        </p>
+
+        <p>
+            In the descriptive study of the rise and decay of human
+            civilizations the closest analogy which is found with any process capable of
+            scientific study is that with the growth and death of the individual
+            organism. In both, it may be said, we find, in regular sequence, a
+            period of developmental vigour and superfluous vitality with the
+            acquisition of new powers, a period of maturity with substantial
+            achievement, a period of stagnation in which the organism or the
+            society can do little more than hold its own, and a period of decay
+            followed sooner or later by dissolution. The moment we attempt,
+            however, to interpret this generalized description in terms of known
+            causes, the analogy is seen to be as false as it well could be. The
+            <sq>youthful</sq> peoples whom we see at the dawn of their civilized history
+            have already behind them a social history far longer than the
+            civilized period before them. They have not just been begotten from
+            elements secreted by previous civilizations, elements which might
+            be supposed to carry the hereditary determiners of the cycle of
+            changes to be enacted. The healthy society may be said to grow and
+            to assimilate; it cannot be said to reproduce itself. And without
+            reproduction there is no <em>terminus a quo</em> for the sequence of growth and
+            death. Societies are potentially immortal, bearing within themselves
+            the power continually to replace every living element in their structure.
+            The phenomenon of senescence from which the whole analogy arose
+            is only observed in societies which have for some little time enjoyed
+            that closely co-operative structure which we call civilization.
+        </p>
+
+        <p>
+            If we set aside the purely descriptive point of view, it is apparent
+            that, in associating the rise and growth of civilizations in a single
+            sequence with their decay and fall, the nature of the problem has
+            only been obscured. Obviously the phenomena of decadence can only
+            <!-- page 180 (PDF 206) -->
+            be presented after a certain level of success has already been achieved.
+            But, whereas the decay of civilizations presents an abrupt and
+            unexpected problem, the advantages to be reaped from the progressive
+            adoption of those phases of culture which we call civilized are, to all,
+            obvious and familiar. Consequently, while a solution of the problem
+            presented by decadence in terms of the detailed sociological reactions
+            to which it is due, would doubtless throw light on sociological
+            causation in general, and consequently on the characteristics of the earlier
+            as well as of the later phases of civilized society, the mere fact that
+            a society, as it acquires the arts and organization of civilized life,
+            simultaneously experiences a great accession of prosperity and power,
+            is itself due to causes which are perfectly familiar and fully
+            understood. These advantages would be even further enhanced and
+            prolonged, if, as it was formerly thought could be safely assumed, life
+            in the civilized condition, as in the barbaric state, favoured the
+            survival and reproduction of those human types who could most
+            effectively promote the prosperity of their society, and who on the
+            other hand were most apt temperamentally to appreciate and exploit
+            its advantages. The evolution of man from savagery, through
+            barbarism to a final highly civilized condition might then be regarded, as
+            by Herbert Spencer, as forming a continuous and inevitable process
+            of human advancement. In the light of this highly rational optimism
+            the failure of high civilizations in the past appears as a single and
+            formidable problem.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 180 -->
+    <section xml:id="ch8-section-insect-communities">
+        <title>Insect communities</title>
+
+        <p>
+            The only animal societies in which co-operation is sufficiently highly
+            developed to justify comparison with civilized men are those of the
+            social insects. In these, specialization for the performance of various
+            tasks such as defence, building, direct social services for the benefit
+            of the rising generation, and the collection or cultivation of food, is
+            sufficiently clearly developed; nevertheless, although social life has
+            appeared independently in several distinct groups, all alike
+            present<!-- the final "t" is broken in the print -->
+            the same initial difficulty to comparison with human societies, in
+            that, in addition to showing such specialization in behaviour or
+            capacity as is necessary for organized co-operation, all display an
+            apparently superfluous specialization in reproduction. A single queen
+            termite, to take an extreme example, is said to maintain the wastage
+            among a whole society of many millions of workers, by producing
+            <!-- page 181 (PDF 207) -->
+            continuously an egg every few seconds. In general, the vast majority
+            of a community of social insects take no part in reproduction; and
+            while it cannot be denied that some small economic advantage
+            accompanies this, like other specializations for the division of labour,
+            yet the danger to the community of entrusting its future existence to
+            a single life is obvious and serious. In this respect the insect society
+            more resembles a single animal body than a human society, for
+            although many tissues are capable by cell division of the replacement
+            of damaged parts, yet the reproduction of the whole organism is
+            confined to specialized reproductive tissue, whilst the remainder of the
+            body with its various co-operative functions, co-operating with but
+            taking no part in reproduction, is in this respect analogous to the body
+            of sterile workers which constitutes the bulk of the hive. It is of some
+            interest to follow out the effects of the system of reproduction
+            adopted by the social insects in contrast to the individualistic system
+            of reproduction in human societies.
+        </p>
+
+        <p>
+            Human communities show the same kind of genetic variation as
+            is shown by the species as a whole; individuals are fitted for their
+            various special tasks, partly by direct and deliberate selection, partly
+            by indirect selection <em>via</em> social class, and partly by special education,
+            including in that term not only paid instruction in youth, but also
+            experience gained in practice. The different tissues of a metazoan
+            body, are, it seems, normally identical genetically, and owe the
+            differences which they exhibit entirely to differences in the influences
+            to which they are exposed from other developing tissues. The
+            different offspring of a single queen cannot be genetically identical,
+            for the factors in which their mother is heterozygous must segregate,
+            so that in each such factor offspring of the two kinds are produced in
+            equal numbers. Such genetic variability, however, must be different
+            in each different society, and seems not to be utilized in producing
+            polymorphism among the workers, or even between the sterile and
+            the reproductive types. Although the subject is very obscure, the
+            predominant weight of opinion appears to favour the view of Wheeler
+            that the principle controlling influence is exercised through the
+            quantity of food supplied to the larvae during development. The
+            mechanism by which polymorphism is produced is thus very different
+            from the simple Mendelian mechanism found in the polymorphic
+            butterflies, and one far more appropriate to the needs of social
+            insects. At the same time it should be noticed, as with polymorphic
+            <!-- page 182 (PDF 208) -->
+            butterflies, that the particular mechanism employed to secure
+            polymorphism throws no light whatever upon the adaptive and
+            evolutionary significance of the polymorphism itself. The manner in which
+            developmental changes are modified by restricted nutrition is a
+            variable equally exposed to selective action as the manner in which a
+            wing pattern is modified by a particular Mendelian mutant. The
+            selection in this case must act exclusively upon the reproductive
+            insects <em>via</em> the prosperity of the society from which they arise; and
+            although the effect of such selection may be to modify only the
+            sterile workers, this presents no more difficulty than that a selection
+            acting exclusively upon the gametes of a sheep, <em>via</em> the observable
+            characteristics of the animal which bears<!-- a speck after "bears" --> them, should modify the
+            nature of its wool.
+        </p>
+
+        <p>
+            Although real genetic differences must exist among the sterile
+            workers of the same society, these differences are without selective
+            effects. The relative frequencies with which the different genotypes
+            appear among the offspring of a single queen must be presumed to
+            remain constant during her reproductive period, and the selection of
+            males and females for reproduction depends only on their individual
+            qualities, and the aggregate quality of the communities from which
+            they arise. On the contrary, the genotypic differences which
+            characterize the individuals of societies practising individualistic
+            reproduction are exposed through their differential rates of death and
+            reproduction to an intra-communal selection capable of modifying
+            indefinitely the genotypic composition of the body politic. Among a
+            group of small independent competing tribes the elimination of tribes
+            containing an undue proportion of the socially incompetent, and their
+            replacement by branches of the more successful tribes, may serve
+            materially to maintain the average standard of competence
+            appropriate to that state of society. Even in such a state of society
+            intra-communal selection will undoubtedly be at work, and the larger the
+            social group becomes the greater is the importance of the
+            intra-communal element. Consequently, from the earliest times of which we have
+            knowledge, the hereditary proclivities, which undoubtedly form the
+            basis of man's fitness for social life, are found to be supplemented by
+            an economic system, which, diverse as are the opinions which different
+            writers have formed about it, appears to the writer to be one of the
+            unconscious triumphs of early human organization.
+        </p>
+
+        <p>
+            The basis of the economic system consists in the free interchange
+            <!-- page 183 (PDF 209) -->
+            of goods or services between different individuals whenever such
+            interchange appears to both parties to be advantageous. It is essential
+            to the freedom of such agreements that the arbitrary coercion of one
+            individual by another shall be prohibited, while, on the other hand,
+            the coercive enforcement of obligations freely undertaken shall be
+            supported by the public power. It is equally essential that the private
+            possession of property, representing, as in this system it must do, the
+            accumulation of services already performed to other members of the
+            society, and the effective means of calling upon equivalent return
+            services in the future, shall be rigorously protected. In the theory of
+            this system each individual is induced, by enlightened self-interest,
+            to exert himself actively in whatever ways may be serviceable to
+            others, and to discover by his ingenuity new ways or improved
+            methods of making himself valuable to the commonwealth. Such
+            individuals as succeed best in performing valuable services will receive
+            the highest rewards, including, in an important degree, the power
+            to direct the services of others in whatever ways seem to them most
+            advantageous. Those, on the contrary, who fail most completely to
+            perform socially advantageous actions have the least claim upon the
+            wealth and amenities of the community. In theory they may perish of
+            starvation, or may become indebted up to the amount of the entire
+            potential services of the remainder of their lives, or of the lives of
+            their children.
+        </p>
+
+        <p>
+            It need scarcely be said that this economic system has never
+            formed the exclusive basis of social co-operation in man. It has
+            at most been partially established in compromise with social instincts
+            already in being, founded during the existence of less closely
+            co-operative societies. Nevertheless, it bears a sufficient resemblance,
+            both to the theory of rationalistic economists, and to the practice of
+            various ancient civilizations, to indicate that we have presented, in
+            an abstract and ideal form, a real and effective factor in human social
+            organization. The biological importance of this factor lies in the
+            safeguard which it appears to provide that intra-communal selection
+            in human societies shall not favour the multiplication of unproductive
+            or parasitic types, at the expense of those who exert themselves
+            successfully for the common good. On the contrary, it seems to insure
+            that those who produce the best goods or provide the most valuable
+            services shall be continually augmented in each succeeding generation,
+            while those who, by capacity or disposition are unable to produce
+            <!-- page 184 (PDF 210) -->
+            goods equivalent to what they consume, shall be continually
+            eliminated. Nor is this beneficial selection confined to individuals in their
+            capacity of producers. In consumption and distribution an equally
+            beneficial selection would seem to be in progress. The individual who,
+            by reason of his imperfect instincts, is tempted to expend his
+            resources in ways which are not to his biological advantage, the
+            individual who from prejudice favours a bad market, or who is
+            temperamentally incompetent in striking a bargain, is equally at an economic
+            and, it would seem, at a selective, disadvantage. This selection of
+            the consumer provides in an important respect the theoretical
+            completion of the individualistic economic system, for it supplies a means
+            by which the opportunities of gaining wealth by the provision of
+            illusory benefits, shall become ever narrower, until all substantial
+            sources of profit are confined to the provision of real public benefits. The
+            population produced by such a system should become ingenious and
+            energetic industrialists, shrewd and keen in the assessment of social
+            value, and with standards of well-being perfectly attuned to their
+            biological and reproductive interests. To complete the picture, at
+            the expense of anticipating a little a subsequent argument, our
+            economic Utopians must be endowed with consciences which
+            recognize the possession of wealth, at least as a means to reproduction, as
+            the highest good, and its pursuit as the synthesis of all virtuous
+            endeavour. To them the wealthy man would enjoy not only the
+            rewards, but also the proofs of his own virtue, and that of his forbears;
+            he would be in some sort a saint, to co-operate in whose virtuous
+            proceedings would be a supreme felicity. Upon such men, no public
+            honour could be bestowed more noble than a direct cash payment,
+            and to purchase other honours for money would seem not so much
+            corrupt as insane. Charity, in the sense of the uneconomic relief of
+            poverty, would evidently be a vicious weakness, although there would
+            be some virtue in shrewdly backing for mutual advantage the capable,
+            but accidentally unfortunate.
+        </p>
+
+        <p>
+            If in practice man's sociological development had
+            indeed<!-- a speck at mid-height after "indeed", not a full stop -->
+            taken this turn it might have been said that man, by individualizing
+            property, had found the appropriate social concomitant for his
+            individualistic habit in reproduction; that he had established a type of
+            society unattainable by any order of insects, for lack of an intellectual
+            equipment adequate to deal, with the necessary justice and
+            consistency, with disputed ownership or contractual obligations<mdash/>for
+            <!-- page 185 (PDF 211) -->
+            lack, in fact, of judges and lawyers; and that for this reason the only
+            means open to them, to avoid the disastrous consequences of
+            intra-communal selection, lay in the complete elimination of competition
+            between reproductive members of the same society, by the
+            concentration of the whole duty of reproduction upon a single individual. As the
+            matter stands, however, it appears that even if an insect community
+            had achieved some efficacious system of instincts, which would
+            produce the economic effects of personal ownership, its difficulties
+            would not necessarily have been at an end; for the instinctive feelings
+            and prejudices of social man do not seem at all to have developed in
+            the direction of a more strictly economic and less <sq>sentimental</sq> basis for
+            social institutions. Whether an imaginary insect could, and whether
+            man himself can, overcome the further sociological difficulty which
+            has arisen can only be decided when that difficulty has been more
+            thoroughly examined. The important point for the present chapter
+            is that the difficulties that man has encountered and, at most,
+            partially overcome, have been evaded in all orders of social insects,
+            by forming the community from the offspring of a single individual.
+        </p>
+
+        <p>
+            The primary evolutionary process for us to notice here is the
+            enormous, though doubtless gradual, increase in individual fertility in
+            insects. As was remarked in Chapter II<!-- XREF: ch2 -->, the importance of Natural
+            Selection in moulding fertility to its optimum value has been obscured
+            by the importance attached, by early evolutionary writers, to a <sq>high
+            rate of increase</sq> as the primary driving force of Natural Selection
+            itself. When, on the contrary, we regard fertility as a secondary
+            phenomenon, determined by Natural Selection, it becomes important
+            to consider what circumstances influence the level of fertility which
+            is, in any particular case, optimal. In this connexion Major Leonard
+            Darwin has pointed out that the principal importance should be given
+            to the factor of parental care, including in that term all expenditure
+            in the form of nutriment, effort, or exposure to danger, incurred in
+            the production and nurture of the young. In organisms in which
+            that degree of parental expenditure, which yields the highest
+            proportionate probability of survival, is large compared to the resources
+            available, the optimal fertility will be relatively low. Any
+            circumstance which materially lightens the burden on the parent will
+            necessarily have an immediate effect in favouring survival; it is
+            more important that it will usually lower the optimal
+            expenditure, and consequently tend to raise the level of fertility. Major
+            <!-- page 186 (PDF 212) -->
+            Darwin illustrates this principle by the example of the parasitic
+            cuckoos, which have found a way to relieve themselves of a great part
+            of the parental burden borne by other birds, and have, in fact,
+            acquired a considerably greater fecundity than their non-parasitic
+            allies. The social insects offer an even more striking example of the
+            same principle. As soon as the young adults of any incipient social
+            form took either to performing the preparatory labour for
+            reproduction, or to tending the young, before they had themselves commenced
+            to reproduce, the balance of selective advantage would have been
+            shifted towards favouring the fertility of the foundress of the colony,
+            and favouring equally the development of the organs and instincts
+            of workers rather than of queens among her earlier, and possibly less
+            well nourished, offspring. The enormous development of fertility
+            alongside extensive sterility in all groups of social insects shows
+            how powerful is the action of selection in modifying this particular
+            character. In the following chapter (IX<!-- XREF: ch9 -->) the hereditary factors which
+            influence fertility in Man will be discussed, and it will be seen that the
+            selective modification of these factors is as important, though in a
+            very different way, to the evolution of human as to that of the insect
+            societies.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 186 -->
+    <section xml:id="ch8-section-summary">
+        <title>Summary</title>
+
+        <p>
+            The earlier evolutionary work on Man was naturally directed
+            towards establishing the two preliminary points, (i) that Man like other
+            animals has arisen by an evolutionary process, (ii) that the mental
+            and moral qualities of Man are equally with the physical qualities
+            the result of natural causation. The difficulty felt by Man in
+            readjusting his traditional opinion about himself has required that
+            these two points should have been established with considerable
+            cogency.
+        </p>
+
+        <p>
+            A naturalistic view of Man provides no means of putting on
+            an objective basis those mental valuations, moral and aesthetic, to
+            which Man attaches such high importance; it cannot, therefore, be
+            used to throw doubt upon these valuations. The high human value
+            of the moral attributes does, however, invest their natural causation
+            with a special importance.
+        </p>
+
+        <p>
+            Among the problems presented by the social evolution of Man the
+            most conspicuous is that of the decay and ruin of all civilizations
+            previous to our own, in spite of their having had every reason to
+            <!-- page 187 (PDF 213) -->
+            anticipate continued success and advancement. The purely
+            descriptive treatment of the rise and fall of civilizations is inadequate
+            without an examination of the operative causes to which changes in
+            social structure are due.
+        </p>
+
+        <p>
+            In the animal kingdom the only societies which bear comparison with
+            human civilization are those of the social insects, and these all differ
+            from human societies in the striking feature of reproductive
+            specialization. This has the effect of eliminating intra-communal selection as
+            an evolutionary process, so that the dangers to which society is
+            exposed from this source are special to Man. Human societies from
+            very early times have adopted an economic system of individualizing
+            property which might have been expected to control intra-communal
+            selection along socially advantageous lines. The logical effects to be
+            anticipated have, however, not been realized.
+        </p>
+
+        <p>
+            The specialization of reproduction in insect communities has been
+            possible owing to the efficacy of selection in modifying fertility. The
+            inheritance of fertility will be seen to be equally influential, though in
+            a very different way, in the evolution of human societies.
+        </p>
+    </section>
 </chapter>
