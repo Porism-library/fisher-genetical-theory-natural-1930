@@ -2,7 +2,1106 @@
 <!-- Original: IX. The inheritance of human fertility -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The inheritance of human fertility</title>
-    <p>
-        Not yet transcribed (printed pages 188-209).
-    </p>
+
+    <!-- page 188 (PDF 214) -->
+    <introduction>
+        <!-- Original: the chapter's summary list of its section titles, in small type -->
+        <p>
+            The great variability of human reproduction.
+            The mental and moral qualities determining reproduction.
+            Direct evidence of the inheritance of fertility.
+            The evolution of the conscience respecting voluntary reproduction.
+            Analogies of animal instinct and immunity to disease.
+            Summary.
+        </p>
+
+        <!-- Original: an epigraph of two lines of verse, set in italic, the author's name -->
+        <!-- in small capitals.                                                               -->
+        <poem>
+            <author>Shakespeare</author>
+            <line><em>Or who is he so fond will be the tomb</em></line>
+            <line indent="1"><em>Of his self-love, to stop posterity?</em></line>
+        </poem>
+    </introduction>
+
+    <!-- Original: unnumbered section, page 188 -->
+    <section xml:id="ch9-section-variability">
+        <title>The great variability of human reproduction</title>
+
+        <p>
+            The existence of statistical data for civilized man might suggest that
+            these should provide an opportunity for evaluating, in this species,
+            the probabilities of any individual leaving 0, 1, 2, <ellipsis/> offspring,
+            according to the chances of his life as considered in Chapter IV<!-- XREF: ch4 -->. The
+            case of man will be shown to differ from that of most other organisms,
+            in the high relative importance of differences in fertility and in the
+            comparative unimportance of the differences of mortality between
+            birth and the reproductive period. In view of these characteristics
+            of mankind it would be of very special interest to be able to evaluate,
+            even approximately, the magnitude of the effects of the chance
+            element in causing variation in the numbers of children actually born.
+            Two special obstacles must be encountered in such an attempt, which
+            in the present state of our knowledge can be at best only partially
+            overcome. In the first place the actual variation in the number of
+            children born, let us say, to a group of women at the end of their
+            reproductive period, cannot, with the faintest show of reason, be
+            ascribed wholly to chance. In this respect probably mankind, in the
+            civilized condition, differs materially from all other organisms except
+            the social insects. For unless the rates of reproductive selection in
+            these other organisms are materially higher than we have had reason
+            to suppose, the chance factor must, as was seen in Chapter IV<!-- XREF: ch4 -->, be
+            the dominant one in individual survival, contributing in fact nearly
+            the whole of the individual variance. In man, on the other hand, we
+            must be prepared to ascribe to differences in individual temperament
+            and disposition an amount of the variance almost as great as that
+            ascribable to chance, and therefore of an altogether different order
+            of magnitude from the reproductive selections to be anticipated in
+            other organisms.
+        </p>
+
+        <!-- page 189 (PDF 215) -->
+        <p>
+            If we cannot evaluate the chance component of the variance
+            by equating it to the total, the alternative method of evaluating
+            it <em>a priori</em>, as due to the successive occurrence of independent
+            events, is rendered, at best, extremely uncertain by the long duration
+            and persistence of human purpose. The occurrences of successive
+            children are not independent events in so far as they are conditioned
+            by the married or unmarried state of their parents, although that
+            state may be held to be influenced, though in a very minor degree, by
+            a genuinely fortuitous element. A complete statistical statement of
+            the birth-rates of the married and unmarried at each age, of the
+            frequency with which the unmarried become married, and the married
+            become unmarried by widowhood or divorce, would still afford no
+            direct measure of the extent to which different members of an
+            undifferentiated group, would differ in their number of children. The
+            process of calculation which takes not only the successive births but
+            also marriages, as conditioning the probability of births, as a series of
+            events occurring independently with the appropriate frequencies, seems
+            to err as much in ascribing marriage wholly to chance, as does the
+            simpler method of calculation in which the effect of marriage is ignored.
+        </p>
+
+        <p>
+            A. O. Powys (<pubtitle>Biometrika</pubtitle>, IV. 238) gives the number of children born
+            <!-- The page shows a faint speck between "aged" and "46" (PDF 215); read as a space. -->
+            to 10,276 married women dying aged 46 or over in New South Wales
+            from 1898<ndash/>1902. The number of children varies from 0 to 30, and the
+            number of women recorded at each value are given in <xref ref="ch9-table-7" text="custom">Table 7</xref>. The
+            average number of children was 6·19, and if the data had represented
+            women of equal natural fertility exposed throughout their lives to
+            equal risk of maternity the variance would certainly be somewhat less
+            than the average number. Actually the variance is 16·18, or considerably
+            more than double the greatest amount ascribable to pure chance.
+        </p>
+
+        <!-- Original: Table 7, with no caption beyond its label; the column heads are italic, -->
+        <!-- three pairs of columns side by side; the line "Frequency total 10,276." below.   -->
+        <!-- PreTeXt numbers the table in the chapter.                                        -->
+        <table xml:id="ch9-table-7">
+            <title/>
+            <tabular>
+                <row header="yes" bottom="minor">
+                    <cell halign="center"><em>No. of children.</em></cell>
+                    <cell halign="center"><em>Frequency.</em></cell>
+                    <cell halign="center"><em>No. of children.</em></cell>
+                    <cell halign="center"><em>Frequency.</em></cell>
+                    <cell halign="center"><em>No. of children.</em></cell>
+                    <cell halign="center"><em>Frequency.</em></cell>
+                </row>
+                <row><cell halign="center">0</cell><cell halign="right">1,110</cell><cell halign="center">11</cell><cell halign="right">568</cell><cell halign="center">22</cell><cell halign="center">1</cell></row>
+                <row><cell halign="center">1</cell><cell halign="right">533</cell><cell halign="center">12</cell><cell halign="right">422</cell><cell halign="center">23</cell><cell halign="center"><mdash/></cell></row>
+                <row><cell halign="center">2</cell><cell halign="right">581</cell><cell halign="center">13</cell><cell halign="right">226</cell><cell halign="center">24</cell><cell halign="center">1</cell></row>
+                <row><cell halign="center">3</cell><cell halign="right">644</cell><cell halign="center">14</cell><cell halign="right">129</cell><cell halign="center">25</cell><cell halign="center"><mdash/></cell></row>
+                <row><cell halign="center">4</cell><cell halign="right">702</cell><cell halign="center">15</cell><cell halign="right">57</cell><cell halign="center">26</cell><cell halign="center"><mdash/></cell></row>
+                <row><cell halign="center">5</cell><cell halign="right">813</cell><cell halign="center">16</cell><cell halign="right">39</cell><cell halign="center">27</cell><cell halign="center"><mdash/></cell></row>
+                <row><cell halign="center">6</cell><cell halign="right">855</cell><cell halign="center">17</cell><cell halign="right">12</cell><cell halign="center">28</cell><cell halign="center"><mdash/></cell></row>
+                <row><cell halign="center">7</cell><cell halign="right">976</cell><cell halign="center">18</cell><cell halign="right">5</cell><cell halign="center">29</cell><cell halign="center"><mdash/></cell></row>
+                <row><cell halign="center">8</cell><cell halign="right">963</cell><cell halign="center">19</cell><cell halign="right">2</cell><cell halign="center">30</cell><cell halign="center">1</cell></row>
+                <row><cell halign="center">9</cell><cell halign="right">847</cell><cell halign="center">20</cell><cell halign="right">2</cell><cell/><cell/></row>
+                <row><cell halign="center">10</cell><cell halign="right">786</cell><cell halign="center">21</cell><cell halign="right">1</cell><cell/><cell/></row>
+                <row><cell colspan="6" halign="center">Frequency total 10,276.</cell></row>
+            </tabular>
+        </table>
+
+        <!-- page 190 (PDF 216) -->
+        <p>
+            A great part of the variance must certainly be ascribed to age at
+            marriage. Yet the variance still exceeds the mean very strikingly if
+            data are chosen which should minimize this factor. A group of
+            2,322 wives married before 20 years of age, and living with their
+            husbands at the time of the Census (1901) 25<ndash/>30 years later, are
+            distributed as in <xref ref="ch9-table-8" text="custom">Table 8</xref>.
+        </p>
+
+        <!-- Original: Table 8, laid out as Table 7; the line "Frequency total 2322" below,   -->
+        <!-- without a full stop. PreTeXt numbers the table in the chapter.                   -->
+        <table xml:id="ch9-table-8">
+            <title/>
+            <tabular>
+                <row header="yes" bottom="minor">
+                    <cell halign="center"><em>No. of children.</em></cell>
+                    <cell halign="center"><em>Frequency.</em></cell>
+                    <cell halign="center"><em>No. of children.</em></cell>
+                    <cell halign="center"><em>Frequency.</em></cell>
+                    <cell halign="center"><em>No. of children.</em></cell>
+                    <cell halign="center"><em>Frequency.</em></cell>
+                </row>
+                <row><cell halign="center">0</cell><cell halign="center">44</cell><cell halign="center">7</cell><cell halign="center">167</cell><cell halign="center">14</cell><cell halign="center">77</cell></row>
+                <row><cell halign="center">1</cell><cell halign="center">41</cell><cell halign="center">8</cell><cell halign="center">237</cell><cell halign="center">15</cell><cell halign="center">46</cell></row>
+                <row><cell halign="center">2</cell><cell halign="center">63</cell><cell halign="center">9</cell><cell halign="center">272</cell><cell halign="center">16</cell><cell halign="center">19</cell></row>
+                <row><cell halign="center">3</cell><cell halign="center">65</cell><cell halign="center">10</cell><cell halign="center">333</cell><cell halign="center">17</cell><cell halign="center">9</cell></row>
+                <row><cell halign="center">4</cell><cell halign="center">83</cell><cell halign="center">11</cell><cell halign="center">271</cell><cell halign="center">18</cell><cell halign="center">6</cell></row>
+                <row><cell halign="center">5</cell><cell halign="center">105</cell><cell halign="center">12</cell><cell halign="center">208</cell><cell halign="center">19</cell><cell halign="center">3</cell></row>
+                <row><cell halign="center">6</cell><cell halign="center">141</cell><cell halign="center">13</cell><cell halign="center">131</cell><cell halign="center">20</cell><cell halign="center">1</cell></row>
+                <row><cell colspan="6" halign="center">Frequency total 2322</cell></row>
+            </tabular>
+        </table>
+
+        <p>
+            The mean number of children for this group of women, for whom
+            the chosen conditions are especially favourable to fertility, is 8·83,
+            but the variance is still as high as 12·43.
+        </p>
+
+        <p>
+            From these examples, and indeed from any series of similar data, it
+            is evident, that while an exact evaluation of the chance factor in
+            reproduction is not possible, yet there clearly exist, both in the age
+            at marriage, and in fertility during marriage, causes of variation so
+            great as to be comparable with the chance factor itself.
+        </p>
+
+        <p>
+            The extraordinary variation in fertility in Man has been noticed
+            in a somewhat different manner by Dr. D. Heron, using material
+            provided by the deaths (30,285 males and 21,892 females) recorded
+            in the Commonwealth of Australia for 1912. Heron finds that half
+            of the total number of children come from families of 8 or more,
+            which are supplied by only one-ninth of the men or one-seventh of the
+            women of the previous generation. It would be an overstatement to
+            suggest that the whole of this differential reproduction is selective;
+            a substantial portion of it is certainly due to chance, but on no theory
+            does it seem possible to deny that an equally substantial portion is
+            due to a genuine differential fertility, natural or artificial, among the
+            various types which compose the human population.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 190 -->
+    <section xml:id="ch9-section-mental-moral">
+        <title>The mental and moral qualities determining reproduction</title>
+
+        <p>
+            Whereas the part played by chance in producing variations in the
+            rate of reproduction is elusive and difficult to evaluate, that part,
+            <!-- page 191 (PDF 217) -->
+            which is due to constitutional and therefore hereditary differences in
+            temperament, is manifest to all. When we consider the causes which
+            normally lead to the production of children, the occasions upon which
+            individual temperament is liable to exert a decisive influence will be
+            seen to be very numerous. A considerable percentage of persons of
+            both sexes never marry: the age of marriage is very variable, and
+            with women especially the effect of age is very great: according to
+            the Australian figures of 1911 the maximum rate of reproduction for
+            married women occurs at 18, and at 31 has fallen to half the maximum
+            value. A bride of 30 may expect but 38 per cent. of the family
+            she would have borne had she married at 20, and by 35 the number
+            is further reduced by one-half, and is a little less than 19 per cent.
+            With men the potentiality of fatherhood is usually retained to a
+            considerable age, nevertheless the age at marriage is still very
+            influential, since the most frequent age for the brides increases
+            steadily with the age of the bridegroom. For bridegrooms of from
+            34 to 44 years of age, brides of the most frequent age are very
+            regularly ten years junior to their mates. Using the age of their wives
+            as a basis for calculation, men marrying at 40 to 44 may be expected
+            to have only two-fifths of the number of children of men marrying
+            20 years earlier.
+        </p>
+
+        <p>
+            The choice between celibacy and marriage, and if marriage be
+            decided upon, between the precipitation and the postponement of
+            the union, is in modern societies very much a matter of temperament.
+            Some men are little charmed by female society, others of a more
+            sociable disposition seem for long unsuited to a permanent alliance:
+            in all normal men the primary impulses of sex appear to be sufficiently
+            developed, but in civilized circumstances the strength of this
+            impulse is not directly exerted towards the conjugal condition: in
+            many men it is overcome by prudence and self denial, in others it is
+            dissipated in unproductive channels. The various privileges and
+            obligations of marriage appeal very differently to different natures:
+            patience, caution, and a strong sense of financial responsibility often
+            postpone, or prevent the initiation of desirable matches: confident,
+            passionate, and impulsive natures marry in circumstances which
+            would awake in the prudent the gravest misgivings. The influence of
+            the innate disposition in this matter is increased in our own times by
+            the absence of any strong social opinion which might regulate the
+            erring fancy of the individual, and by the conditions of urban life
+            <!-- page 192 (PDF 218) -->
+            which set no limit to the variety of acquaintance. Upon consideration
+            it would seem that while to the individual, fortuitous circumstances
+            may seem to be of much importance, their influence is easily
+            exaggerated even in determining the individual destiny. The man
+            who from an early disappointment condemns himself to celibacy,
+            is less the victim of misfortune than of his own temperament, as is
+            the unwary youth who becomes the lifelong victim of an unfortunate
+            entanglement. In each case temperament largely determines how the
+            chances of life are taken, and in the aggregate of sufficient numbers
+            the chance element is wholly negligible.
+        </p>
+
+        <p>
+            The initiative in respect of marriage is conventionally regarded as
+            confined to men, while the factors which determine celibacy or age
+            at marriage in the case of women are conditioned by the character
+            and frequency of the offers they receive. Even if this distinction
+            were absolute in practice, it would be difficult not to admit that
+            temperamental differences in young women do in fact exert the
+            predominant influence upon their respective probabilities of marriage
+            within, say, the next five years. To this probability other hereditary
+            characteristics will also contribute, in so far as they control beauty,
+            health or traits of character favoured by suitors. In point of fact,
+            however, the distinction between the sexes in this matter is far from
+            absolute and the probability of marriage in either sex is much influenced
+            by the characters, which, on a conventional basis, have been
+            ascribed to the other.
+        </p>
+
+        <p>
+            Besides these causes of varying fertility, which act through the
+            incidence of the social state of marriage or celibacy, there exist in
+            civilized and savage life, and have existed from the most ancient
+            times, a number of practices by which the increase of population is
+            artificially restricted. Infanticide, feticide or abortion, and the prevention
+            of conception, have all been or are now being practised among
+            every considerable body of people: to these should be added such
+            practices as prostitution the use of which attains the same purpose by
+            competing with instead of corrupting the conjugal condition.
+        </p>
+
+        <p>
+            The extent to which infanticide is and has been practised may be
+            appreciated by a perusal of the masterly section which Westermarck
+            devotes to the subject. Among uncivilized peoples, though not
+            universal, it is commonly customary, and frequently compulsory.
+            Though forbidden by Buddhism and Taoism it is frequent in China.
+            Among the pre-Islamic Arabs it seems to have been usual and
+            <!-- page 193 (PDF 219) -->
+            approved: it is repeatedly condemned in the Koran. It is not
+            mentioned in the Hebrew Scriptures, and may have been unknown
+            to the early Jews. In India where it was forbidden by the laws of
+            Manu, the Rajputs are said to have been particularly addicted to the
+            practice, for which, however, priestly absolution was obtained. In
+            Ancient Greece the practice of exposing healthy infants, though
+            hardly approved, was tolerated, except at Thebes where it was
+            a capital crime. In Rome, though the destruction of deformed infants
+            was enjoined, the murder, and the less decisive act of exposure, of
+            healthy infants was contrary to the prevailing moral standards.
+        </p>
+
+        <p>
+            Of those factors affecting the fertility of married persons in our
+            own civilization, by far the chief importance must be given to the
+            prevention of conception. At the present time there can be no doubt
+            of the wide prevalence of birth limitation among married couples in
+            Europe and America. It is earnestly urged in certain restricted circles,
+            that only by the adoption of these methods can private indigence and
+            public scarcity be prevented, and their use is put forward not only
+            as a blessing but as a duty. Public opinion, however, so far as one
+            can gauge it upon a topic, which, however prominently discussed
+            is essentially private, appears to resemble that of Pliny respecting
+            feticide, that it is a venial offence and one that is frequently excusable.
+            <sq>The great fertility of some women</sq>, says Pliny, <sq>may require such
+            a licence</sq>. It is important to observe that deliberate contraceptive
+            practices are confidently supposed to be the most important causes,
+            not only of the general decline of the birth-rate in recent decades, but
+            especially of the diminished fertility of the upper classes.
+        </p>
+
+        <p>
+            In the practice of, or abstention from, contraception, temperamental
+            differences, including the attitude towards sexual morality
+            generally, are particularly pronounced. This is evident, if only from
+            the various grounds on which this practice is advocated. It is certain
+            that, to some, the freedom from individual liability to the natural
+            consequences of sexual intercourse is a most attractive feature, and
+            that a radical alteration of the accepted attitude towards sexual
+            morality, including the abandonment of the conventional abstinence
+            of the unmarried, would be welcomed. To others, again, who are
+            totally averse from sexual anarchy, a genuine appeal is made through
+            the intensity of the parental instincts; for the prospect of endowing
+            or educating the earlier children may be reasonably held to be
+            impaired by later arrivals. The sentiment that the beneficent effects
+            <!-- page 194 (PDF 220) -->
+            of parental companionship also gains strength by being concentrated
+            on a few, should perhaps be classed among the excuses, rather than
+            the reasons, for family limitation. Yet even the excuses are instructive
+            from the enormous variability of the emotional response which
+            they evoke. The majority I suspect, even of those that practise it,
+            regard contraception with some degree of reluctance or aversion, but
+            according to the strength of this feeling may be induced to overcome
+            it by a greater or less intensity of economic pressure. Others, again,
+            would certainly feel themselves disgraced if they were to allow
+            economic motives to curtail in any degree the natural fruit of their
+            marriage.
+        </p>
+
+        <p>
+            If we consider the immense variety of the temperamental reactions
+            of mankind toward the two predominant factors determining fertility,
+            on the one hand marriage, and on the other the restricted or unrestricted
+            production of children by married couples, it will not be
+            surprising that, as has been seen, an exceptionally great variability
+            ascribable to these two causes should appear in the statistics of
+            civilized peoples; and that the genotypic differences in reproduction
+            outweigh any genotypic differences which it would be reasonable to
+            anticipate in mortality, the more especially since the incidence of
+            mortality among civilized peoples has been much diminished by the
+            advances which have been made in public and private hygiene. In
+            respect to mortality it is necessary to note that only deaths prior to,
+            and in less degree during, the reproductive period, have any selective
+            influence, and that these are already a minority of all deaths. The
+            <xref ref="ch2-figure-reproductive-value" text="custom">diagram</xref> in Chapter II<!-- XREF: ch2 --> showing the reproductive value of women
+            according to age gives a fair idea of the importance in this respect of
+            the death-rate at different ages. Even the highest death-rate in this
+            period, that in the first year of life, must be quite unimportant
+            compared with slight differences in reproduction; for the infantile
+            death-rate has been reduced in our country to about seven per cent.
+            of the births, and even a doubling of this rate would make only about
+            a third as much difference to survival as an increase in the family
+            from three children to four.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 194 -->
+    <section xml:id="ch9-section-direct-evidence">
+        <title>Direct evidence of the inheritance of fertility</title>
+
+        <p>
+            Great as the contribution of fortuitous circumstances to the observed
+            variance in individual reproduction undoubtedly is, it is none the less
+            possible to obtain direct evidence of the importance of hereditary
+            <!-- page 195 (PDF 221) -->
+            causes, by comparing the number of children born to individuals
+            with the number born to their parents. As a biometrical variate the
+            number of children born to an individual is peculiar in several respects.
+            It is, like the meristic variates, discontinuous and confined to the
+            positive whole numbers, while unlike most of these, the frequencies
+            begin abruptly at zero. Moreover, where reproduction is governed by
+            the civil institution of marriage, the variate will usually be the same
+            for a man and for his wife, and cannot be properly regarded as
+            distinctive of either individually. It is obvious too that where a considerable
+            fraction of the variance is contributed by chance causes,
+            the variance of any group of individuals will be inflated in comparison
+            with the covariances between related groups, with the result
+            that all correlations observable will be much diluted in comparison
+            with those to be found between metrical characters. Rather numerous
+            groups must therefore be studied if clear results are to be obtained.
+        </p>
+
+        <p>
+            From the data given by Pearson of the numbers of children born
+            to mothers and daughters, in a thousand cases extracted from the
+            British Peerage, the average number of children born to the daughter
+            is found to increase according to the size of the family to which she
+            belongs, from 2·97 from families of 1, to 6·44 for families of 12 or more,
+            in accordance with the following table:
+        </p>
+
+        <!-- Original: Table 9, with no caption beyond its label; the column heads are italic. -->
+        <!-- On the page the rows for 12 to 15 are joined in each of the last three columns   -->
+        <!-- by a right brace with the group's figure beside it: 32 cases, 206 children, and  -->
+        <!-- 6·44 children per daughter. Here each brace is a rule on the right of the four   -->
+        <!-- cells it joins, with the figure in an added column beside them, on the row for   -->
+        <!-- 13 (the page sets it between the rows for 13 and 14).                            -->
+        <!-- PreTeXt numbers the table in the chapter.                                        -->
+        <table xml:id="ch9-table-9">
+            <title/>
+            <tabular>
+                <row header="yes" bottom="minor">
+                    <cell halign="center"><em>Number of children born to mother.</em></cell>
+                    <cell halign="center"><em>Number of cases.</em></cell>
+                    <cell/>
+                    <cell halign="center"><em>Total number of children born to daughters.</em></cell>
+                    <cell/>
+                    <cell halign="center"><em>Average children per daughter.</em></cell>
+                    <cell/>
+                </row>
+                <row><cell halign="center">1</cell><cell halign="right">35</cell><cell/><cell halign="right">104</cell><cell/><cell halign="right">2·97</cell><cell/></row>
+                <row><cell halign="center">2</cell><cell halign="right">67</cell><cell/><cell halign="right">237</cell><cell/><cell halign="right">3·54</cell><cell/></row>
+                <row><cell halign="center">3</cell><cell halign="right">111</cell><cell/><cell halign="right">249</cell><cell/><cell halign="right">3·14</cell><cell/></row>
+                <row><cell halign="center">4</cell><cell halign="right">136</cell><cell/><cell halign="right">464</cell><cell/><cell halign="right">3·41</cell><cell/></row>
+                <row><cell halign="center">5</cell><cell halign="right">138</cell><cell/><cell halign="right">550</cell><cell/><cell halign="right">3·99</cell><cell/></row>
+                <row><cell halign="center">6</cell><cell halign="right">132</cell><cell/><cell halign="right">513</cell><cell/><cell halign="right">3·89</cell><cell/></row>
+                <row><cell halign="center">7</cell><cell halign="right">114</cell><cell/><cell halign="right">448</cell><cell/><cell halign="right">3·93</cell><cell/></row>
+                <row><cell halign="center">8</cell><cell halign="right">87</cell><cell/><cell halign="right">354</cell><cell/><cell halign="right">4·07</cell><cell/></row>
+                <row><cell halign="center">9</cell><cell halign="right">74</cell><cell/><cell halign="right">313</cell><cell/><cell halign="right">4·23</cell><cell/></row>
+                <row><cell halign="center">10</cell><cell halign="right">50</cell><cell/><cell halign="right">219</cell><cell/><cell halign="right">4·38</cell><cell/></row>
+                <row><cell halign="center">11</cell><cell halign="right">24</cell><cell/><cell halign="right">122</cell><cell/><cell halign="right">5·08</cell><cell/></row>
+                <row><cell halign="center">12</cell><cell halign="right" right="minor">19</cell><cell/><cell halign="right" right="minor">99</cell><cell/><cell halign="right" right="minor">5·21</cell><cell/></row>
+                <row><cell halign="center">13</cell><cell halign="right" right="minor">9</cell><cell halign="left">32</cell><cell halign="right" right="minor">77</cell><cell halign="left">206</cell><cell halign="right" right="minor">8·56</cell><cell halign="left">6·44</cell></row>
+                <row><cell halign="center">14</cell><cell halign="right" right="minor">1</cell><cell/><cell halign="right" right="minor">10</cell><cell/><cell halign="right" right="minor">10·00</cell><cell/></row>
+                <row><cell halign="center">15</cell><cell halign="right" right="minor">3</cell><cell/><cell halign="right" right="minor">20</cell><cell/><cell halign="right" right="minor">6·67</cell><cell/></row>
+            </tabular>
+        </table>
+
+        <p>
+            It will be seen from the averages, which are charted in <xref ref="ch9-figure-10" text="custom">Fig. 10</xref>, that
+            apart from the inevitable irregularities due to limited numbers, there
+            <!-- page 196 (PDF 222) -->
+            is a consistent increase in the number of children born to the daughters,
+            as the size of the family is increased, from which they were derived.
+            On the average an increase of one in the mother's family is followed
+            by an increase of 0·21 in that of the daughter, and although this is
+            <!-- Fig. 10 is printed here, inside the sentence; it follows the paragraph below. -->
+            less than one-half of what we should obtain in comparing the metrical
+            variates of individual parents and children, when these variates are
+            almost exclusively determined by hereditary causes, yet the value
+            which emerges from the data is more than six times its standard error,
+            and is unquestionably significant of a tendency for the size of a
+            daughter's family to resemble that of her mother in its deviation,
+            whether positive or negative, from the current average of her
+            generation.
+        </p>
+
+        <!-- Original: Fig. 10, page 196 (PDF 222). PreTeXt numbers it in the chapter. -->
+        <figure xml:id="ch9-figure-10">
+            <caption>Average number of children born to peeresses, according to the size of the
+            families of their mother.</caption>
+            <image source="ch9-figure-1" width="80%">
+                <description>
+                    <p>
+                        A scatter diagram of small circles with a dot at the centre, in a rectangular
+                        frame. The vertical axis is labelled <q>AVERAGE SIZE OF DAUGHTER'S FAMILY</q>
+                        and marked 0 to 7; the horizontal axis is labelled <q>SIZE OF MOTHER'S FAMILY</q>
+                        and marked 0 to 15. Below the axis, under the heading <q>NUMBER OF FAMILIES</q>,
+                        stand the numbers 35, 67, 111, 136, 138, 132, 114, 87, 74, 50 and 24 under the
+                        sizes 1 to 11, and 32 under a brace spanning 12 to 15. The points lie at about
+                        2·97, 3·54, 3·14, 3·41, 3·99, 3·89, 3·93, 4·07, 4·23, 4·38 and 5·08 for sizes 1 to
+                        11, and a single point at about 6·44 is set between 12 and 13 for the group
+                        12 to 15: a rise, irregular at first, steepest at the right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It would be important to ascertain to what extent, if at all, this
+            <!-- page 197 (PDF 223) -->
+            resemblance could be ascribed to a traditional continuity, whether in
+            religious doctrine, moral environment, or social ideas. We could only
+            adopt this explanation, to the exclusion of organic inheritance, by
+            assuming that individuals are not influenced in assimilating such
+            <!-- Fig. 11 is printed here, inside the sentence; it follows the paragraph. -->
+            ideas, or in putting them into practice, in any degree by heritable
+            traits of character, and this is disproved by the obvious differences
+            observable in members of the same family. It is moreover far from
+            obvious, in considering the causes which might influence a young
+            girl's ideas on this subject, that the environment of a large family
+            would favour a higher degree of fertility than that of a small one.
+            The example of a mother must act both by suggestion and by
+            counter suggestion, and it would seem hazardous to assume that girls
+            are more strongly influenced, in practice, by a consciousness of the
+            special advantages of their home environment, than by a consciousness
+            of its special disabilities.
+        </p>
+
+        <!-- Original: Fig. 11, page 197 (PDF 223). PreTeXt numbers it in the chapter. -->
+        <figure xml:id="ch9-figure-11">
+            <caption>Average number of children born to granddaughters, according to the
+            number born to their paternal grandmothers.</caption>
+            <image source="ch9-figure-2" width="85%">
+                <description>
+                    <p>
+                        A scatter diagram of small circles with a dot at the centre, in a rectangular
+                        frame. The vertical axis is labelled <q>AVERAGE SIZE OF GRANDDAUGHTER'S FAMILY</q>
+                        and marked 3, 4, 5 and 6, its foot a little below 3; the horizontal axis is
+                        labelled <q>SIZE OF GRANDMOTHER'S FAMILY</q> and marked 0 to 21. Below the axis,
+                        under the heading <q>NUMBER OF FAMILIES</q>, stand the numbers 67, 91, 118, 123,
+                        125, 102, 99, 98, 72, 41 and 28 under the sizes 1 to 11, and 36 under a brace
+                        spanning 12 to 21. The points lie at about 4·4, 3·8, 4·1, 4·1, 3·95, 4·6, 4·35,
+                        5·2, 5·05, 4·75 and 5·4 for sizes 1 to 11, and a single point at about 4·7 is set
+                        a little past 13 for the group 12 to 21: a scattered rise from about 4 to about 5.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            However this may be, we possess in the relationship between the
+            fertility of granddaughters and that of their paternal grandmothers,
+            an unequivocal confirmation of the view that the relationship
+            observed between mother and daughter is essentially one of organic
+            <!-- page 198 (PDF 224) -->
+            inheritance. For a corresponding table shows that the regression of
+            the granddaughter's fertility on that of the grandmother's is 0·1065,
+            almost exactly half of that found for the influence of the mother.
+            An effect due wholly to organic inheritance should approximately
+            be halved in each generation, apart from any strong tendency
+            towards homogamy, and although the grandparental effect especially,
+            though statistically significant, is subject to somewhat large sampling
+            errors, its coincidence with the expected value undoubtedly points to
+            organic inheritance as responsible, at least, for the greater part of the
+            correlations observed.
+        </p>
+
+        <p>
+            It is instructive to put this agreement in another way. In the table
+            between mother and daughter, the covariance<fn xml:id="ch9-fn-1">The mean product of the deviations from the means.</fn> between the two
+            fertilities is 20·9 per cent. of the variance observed in the fertility of
+            the daughters. In characters almost wholly determined by inheritance,
+            the covariance should be almost half of the variance, and we may
+            thus make the estimate that 41·8 per cent. of the observed variance
+            in fertility is ascribable to heritable causes. In Chapter II<!-- XREF: ch2 --> it was
+            pointed out that a good estimate of the genetic element in the variance
+            of any character could be obtained by dividing the square of the
+            correlation between parent and child, by the correlation between
+            grandparent and grandchild. In the present instance this gives us
+            <m>(0{\cdot}2096)^2 \div 0{\cdot}1123</m> or 39·1 per cent. Both methods of calculation
+            therefore agree in ascribing about 40 per cent. of the observed
+            variance to heritable causes, and this estimate, when we consider the
+            enormous predominance of the random element in individual survival
+            obtained in the discussion in Chapter IV<!-- XREF: ch4 -->, shows that the heritable
+            factors influencing human fertility must exert a selective effect of
+            quite exceptional magnitude.
+        </p>
+
+        <p>
+            We may express the selective intensities thus indicated in the
+            units we have used hitherto to express differences in the Malthusian
+            parameters, namely per cent. per generation, by recognizing that
+            the genetic variance arrived at in the preceding paragraph is in actual
+            magnitude 3·042 units, corresponding to a standard deviation, due to
+            hereditary causes only, of 1·745 children per family. Since the average
+            number of children born to the daughters is 3·923, individuals or
+            stocks differing from the average by no more than the standard
+            deviation, in opposite directions, will have families in the ratio
+            5·668 : 2·178. If the generations are of equal length, we may obtain
+            <!-- page 199 (PDF 225) -->
+            the selective advantage of the more fertile over the less fertile groups,
+            by finding the difference between the natural logarithms of these two
+            numbers. This difference is 0·9564, indicating that the selective
+            advantage produced by variations (of by no means exceptional
+            magnitude) in innate fertility, amounts to over 95 per cent. in each
+            generation. In this form the statement of the intensity of selection
+            is comparable to the selection of the order of one per cent. which it
+            has hitherto been found convenient to consider in exemplifying the
+            numerical effects of selections of determinate intensity.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 199 -->
+    <section xml:id="ch9-section-conscience">
+        <title>The evolution of the conscience respecting voluntary reproduction</title>
+
+        <p>
+            The calculations of the <xref ref="ch9-section-direct-evidence" text="custom">last section</xref> indicate that among our
+            contemporaries, at least, differences in heritable disposition play so
+            large a part in the determination of fertility, that somewhat large
+            modifications of temperament must be brought about by reproductive
+            selection within a span of ten generations, that is within a relatively
+            short historical period. We have seen that by no means extreme
+            genotypes have rates of reproduction in a ratio higher than 2 to 1,
+            and if for simplicity we imagine a population consisting of two strains,
+            which, having equal mortality, differ only to this extent in fertility,
+            it is easy to see that the numbers of one type relative to that of the
+            other will, in ten generations, be increased over a thousandfold. To
+            put the matter in another light, if at the beginning of the period the
+            population consisted of 97 per cent. of the less fertile and 3 per cent.
+            of the more fertile strain, in 5 generations the 2 strains are brought
+            to an equality, and in 5 more their situations are reversed, so that
+            the less fertile strain is represented by 3 and the more fertile by
+            97 per cent. of the population. Civilized man, in fact, judging by the
+            fertility statistics of our own time, is apparently subjected to a
+            selective process of an intensity approaching a hundredfold the
+            intensities we can expect to find among wild animals, with the
+            possible exception of groups which have suffered a recent and
+            profound change in their environment. We may therefore anticipate
+            that a correspondingly rapid evolution has taken place within
+            historical times in the appropriate mental attributes.
+        </p>
+
+        <p>
+            As is well known, the practice of infanticide is somewhat widespread
+            among uncivilized peoples. If we consider the perils of savage life,
+            and the extreme hardships to which uncivilized peoples are from
+            time to time exposed, it would, I believe, be a mistake to regard this
+            <!-- page 200 (PDF 226) -->
+            practice as altogether a maladaptation. Wherever the mortality in
+            infancy and childhood is extremely high, the reproductive value, in
+            the sense of Chapter II<!-- XREF: ch2 -->, of a new-born infant, must be small compared
+            to that of a young and fertile woman. In times of famine, or of
+            urgently enforced migration, an attempt to spare the life of the child
+            would not only be often unsuccessful, but would certainly endanger
+            the more valuable life of its mother. The act of infanticide, however
+            offensive to civilized feelings, has, in these circumstances, a certain
+            natural propriety, and it is not surprising that it should often be
+            regarded as a moral action and be, to some extent, compulsory. The
+            motive may be regarded as economic; but since among peoples with
+            whom the accumulation of property is at a minimum, foresight as to
+            future resources is only felt under urgent stress, their motives can
+            scarcely be called prudential. Among settled peoples, on the contrary,
+            prudence and the accumulation of property begin to play an
+            essential role, while the immediate effect of increasing prosperity,
+            by diminishing the selective importance of the death-rate, is to
+            enhance that of the rate of reproduction. It is not surprising therefore
+            that the religions of all civilized peoples, without exception, should
+            expressly condemn infanticide, although in several cases, such as the
+            peoples of Northern Europe and the pre-Islamic Arabs, we know it
+            to have been the practice of their barbarous ancestors.
+        </p>
+
+        <p>
+            It is evident that the natural instincts of the father and mother
+            must offer some resistance to the practice of infanticide, even when
+            it is performed under the pressure of need. Moreover, we cannot
+            doubt that savages, like civilized people, differ among themselves in
+            their degree of callousness or sensibility. The feeling of aversion and
+            repugnance to the cruel act must be more strongly developed in some
+            parents than in others, and since infanticide is always to some extent
+            at the discretion of the parents, it cannot be doubted that the former
+            allow a larger number of offspring to live. In this way there is
+            a natural tendency, wherever infanticide is practised without the
+            pressure of the severest hardship, to strengthen the feelings of tenderness
+            and compassion towards the newly born child, by the natural
+            elimination of those who are the most willing to murder their offspring,
+            for the sake of an easier or a freer life.
+        </p>
+
+        <p>
+            Amongst wholly savage peoples, although infanticide is not usually
+            regarded as wrong, it is probably not practised more frequently than
+            is on the whole racially advantageous. If however, in the course of
+            <!-- page 201 (PDF 227) -->
+            time, a people, with feelings in this matter appropriate to the condition
+            of extreme savagery, came to be placed in conditions in which
+            the accumulation of property is not only possible, but is the natural
+            aim of the more ambitious, the temptation to infanticide will be more
+            uniformly insistent, and the corresponding selection of the moral
+            instincts which resist this temptation, will be correspondingly severe.
+            If we accept the view that all long civilized peoples have been purged
+            of their more callous or murderous elements by passing through this
+            period of severe selection, we shall be in a position to realize why
+            it is that the consciences of civilized peoples, as expressed in their
+            religious teaching, should so unhesitatingly condemn infanticide.
+        </p>
+
+        <p>
+            An interesting example of such a transitional period is supplied by
+            the Arabs. The extreme hardship of the life of the desert Bedouin
+            must have presented many occasions in which infanticide was,
+            not merely economically, but biologically advantageous. Property
+            existed, but was principally tribal, and tribal feeling is evident in the
+            restriction of infanticide to female children. In the pre-Islamic period
+            we hear of reluctant parents being urged to kill their baby daughters
+            for the sake of their tribe. In the little trading centres the conditions
+            of life were doubtless much ameliorated, and the possession of
+            property was certainly largely individualized, though moral opinion
+            was doubtless dominated by the Bedouin tradition. The Koraish, the
+            tribe of Muhammad, seems to have been in possession of Mecca for
+            about five generations before his birth. At that time it is evident that
+            the public conscience was beginning to rebel against the usages of
+            their ancestors, from the importance which his little band of proselytes
+            attached to abstaining from infanticide. It is abjured in one of
+            the few clauses of the <sq>First Homage</sq>, and is repeatedly forbidden
+            in the Koran. One of the first acts of Muhammad, after his conquest
+            of Mecca, was to obtain an oath of abstinence from infanticide from
+            the Meccan women. To avoid the misapprehension that this doctrine
+            was connected with the military ambitions of the Moslem state, it
+            should be noted that the <sq>First Homage</sq> was taken before Muhammad's
+            flight from Mecca, at a time when the idea of upholding their
+            faith by force of arms was entirely remote from the minds of the
+            faithful.
+        </p>
+
+        <p>
+            If it be conceded that the selective effect of infanticide has been
+            gradually to extinguish those hereditary types of temperament which
+            are least unwilling to conform to this savage custom, a similar selective
+            <!-- page 202 (PDF 228) -->
+            effect is to be expected from the equivalent act of feticide or
+            abortion, whenever from prudential motives this practice has become
+            sufficiently common. The history of the evolution of moral opinion
+            in ancient Greece and Rome, during a period when feticide was very
+            widely practised, is therefore of considerable interest. It is fortunate
+            that an examination of the historical evidence relevant to the theories
+            under discussion does not require a detailed knowledge of the practice
+            of peoples at different epochs, but of the prevailing moral opinion as
+            to what is right and what is reprehensible. An investigation into
+            practice would be a matter of the greatest difficulty, as is evident from
+            our ignorance of the current practices of our own time. The practice
+            of different individuals at any one time is, moreover, certainly far
+            more variable than their moral opinions, which are usually held in
+            common to a rather remarkable degree. The majority of those who
+            do what is thought to be wrong certainly do so without departing far,
+            in their moral opinions, from the rest of the society to which they
+            belong. We can seldom indeed find distinct differences of moral
+            opinion, even between the protagonists in religious controversy. If,
+            therefore, we find pronouncements upon social practices in the
+            writings of moral philosophers of high repute in their own generation,
+            we are on very safe ground in inferring that their expressed opinions
+            on these subjects were not shocking to any considerable body of their
+            contemporaries, but, on the contrary, were nicely designed to express
+            the common ground of thoughtful and high-minded opinion in their
+            own time.
+        </p>
+
+        <p>
+            <!-- As printed: "opprobium" (PDF 228). -->
+            In the fourth and fifth centuries B.C. no opprobium seems to have
+            been attached to the practice of feticide. We find high-minded men
+            of the greatest moral weight commending its utility. Plato advocates
+            it principally for eugenic, Aristotle for economic motives, much as
+            high-minded men of our own day may be found to advocate more
+            modern methods of birth limitation. A few centuries later a somewhat
+            changed outlook is unmistakable. Polybius, in whose time, in
+            the second century B.C., the increase of the custom had led to an
+            evident depopulation, regards this as a political evil, and evidently
+            felt that the rich, at least, should be blamed as unpatriotic. <sq>For this
+            evil grew upon us rapidly, and without attracting attention, by our
+            men becoming perverted to a passion for show and money and the
+            pleasures of an idle life, and accordingly either not marrying at all,
+            or, if they did marry, refusing to rear the children that were born,
+            <!-- page 203 (PDF 229) -->
+            or at most one or two out of a number, for the sake of leaving them
+            well off or bringing them up in extravagant luxury.</sq> He believes that
+            this should be changed, <sq>by the men themselves if possible changing
+            their objects of ambition; or, if that cannot be done, by passing laws
+            for the preservation of infants</sq>. In the first century A.D. Pliny, whom
+            we have already quoted, is almost apologetic, but evidently broad-minded.
+            Seneca is more severe. Writing in praise of his mother
+            Helvia he specially mentions her virtue in never having committed
+            feticide, an act which he evidently reckons among the follies and vices
+            of the fashionable world. We may see by these instances, and by
+            many other less direct indications, that a profound change had taken
+            place in the public conscience of the Roman Empire before its conversion
+            to Christianity. A few centuries later, what had seemed
+            patriotic and high-minded to Plato and Aristotle, a venial offence
+            and a fashionable folly to Pliny and Seneca, was anathematized as a
+            damnable sin by the Christian fathers, such as Tertullian, and was
+            made a capital offence in the laws of Valentinian.
+        </p>
+
+        <p>
+            Since the change in moral opinion with respect to feticide, together
+            with associated changes in sexual morality, took place over a period
+            during which the ancient world experienced the religious revolution
+            of conversion to Christianity, and since these concurrent changes were
+            ultimately connected causally, it is important to avoid the misapprehension
+            that the change in moral feeling, with which we are
+            concerned, was derived as a consequence from the acceptance of
+            Christian doctrine. It would, I believe, be a fundamental mistake to
+            imagine that the moral attitude of any religious community is to any
+            important extent deducible from the intellectual conceptions of their
+            theology (however much preachers make it their business so to
+            deduce it), and still more to suppose that official doctrine is not itself
+            largely moulded by the state of the popular conscience. The facts
+            available to guide us in the present case are:
+            <ol marker="(i)">
+                <li>
+                    <p>
+                        The progressive change of moral opinion among pagan writers
+                        from Plato to the jurist Julius Paulus, who, about the beginning of
+                        the third century A.D., stated the opinion that the exposure of children
+                        was morally, though not legally, equivalent to murder, and expressed
+                        strong disapproval of the practice of feticide. The opinion of these
+                        writers, who either knew nothing of Christianity, or rejected its
+                        doctrine, cannot easily be ascribed to the state of Christian feeling
+                        upon the subject.
+                    </p>
+                </li>
+                <li>
+                    <!-- page 204 (PDF 230) -->
+                    <p>
+                        Our earliest authentic source of Christian doctrine, the story
+                        as told in the Gospels, teaches an attitude of gentleness, forbearance
+                        and self-sacrifice which has ever since been regarded as ideally
+                        Christian. It contains, however, no condemnation of feticide; and cannot
+                        even be regarded as the source of the theological doctrine of the
+                        damnation of unbaptized infants, even if born dead, which undoubtedly
+                        at a later date exerted an important influence in crystallizing
+                        Christian opinion upon this subject. It cannot easily be argued
+                        that, while not specifically condemning feticide, the gentle and
+                        humane character of the Gospel teaching in reality determined the
+                        later attitude of the church, for there is nothing gentle or humane
+                        in the doctrine we have quoted, and the early Christian legislation
+                        against sexual offences certainly seems to err on the side of excessive
+                        ferocity. On a statute of Constantine Gibbon remarks:
+                    </p>
+                    <!-- Original: the quotation is set in small type, indented, without quotation marks. -->
+                    <blockquote>
+                        <p>
+                            The successful ravisher was punished with death; and as if simple
+                            death were inadequate to the enormity of his guilt he was either burnt
+                            alive, or torn in pieces by wild beasts in the amphitheatre. The virgin's
+                            declaration that she had been carried away with her own consent,
+                            instead of saving her lover, exposed her to share his fate. The slaves,
+                            whether male or female, who were convicted of having been accessory
+                            to the rape or seduction, were burnt alive or put to death by the
+                            ingenious torture of pouring down their throats a quantity of melted
+                            lead.
+                        </p>
+                    </blockquote>
+                    <p>
+                        We can understand the temper of such legislation as the work of
+                        men filled with a temperamental fear and loathing of sexual licence,
+                        working in a frenzy of fanatical enthusiasm; we cannot explain it
+                        as the work of broad-minded and tolerant men convinced by the
+                        Gospel story of the divinity of Jesus.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        That a stricter sexual morality, including a more vehement
+                        condemnation of feticide, did in fact characterize Christian as
+                        opposed to Pagan ethics, when these are contrasted contemporaneously,
+                        must be ascribed in large part to the direct appeal made by
+                        Christianity to the sanction of the individual conscience, which made
+                        it the more responsive to popular feeling, even when latent and unexpressed.
+                        This effect was certainly enhanced by the solicitude of
+                        the early Church for persons of the meanest occupational status,
+                        since, as will be shown more fully in Chapter XI<!-- XREF: ch11 -->, the evolutionary
+                        effects of variations in reproduction are greatest in the lowest social
+                        class. In these respects the influence of the rise of Christianity upon
+                        <!-- page 205 (PDF 231) -->
+                        the change in moral opinion was intimate and direct; it would be
+                        beyond the scope of our subject to consider this association as a factor
+                        in determining the triumph of Christianity in the Roman world.
+                    </p>
+                </li>
+            </ol>
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 205 -->
+    <section xml:id="ch9-section-analogies">
+        <title>Analogies of animal instinct and immunity to disease</title>
+
+        <p>
+            To a remote spectator the evolution which the human instincts of
+            reproduction have undergone during civilized periods would seem
+            scarcely more remarkable in kind than the analogous modifications
+            which the reproductive instincts of other animals have undoubtedly
+            experienced in their evolutionary development. The principal contrast
+            would probably seem to lie in the great intensity of the selective
+            process in Man, and the correspondingly rapid evolutionary progress,
+            in spite of the great length of the human generation. The moral
+            qualities are so important to ourselves, and appear to possess so
+            absolute a sanction, that it is not easy at once to take up this remote
+            view-point; yet any sympathetic consideration of the contingencies of
+            reproduction among the higher animals must convince us that their
+            moral nature also must have been in many cases modified by a
+            strictly analogous form of selection. The astonishing courage shown
+            by many ordinarily timid species of mammals and birds in the
+            defence of their young, and even the abstention of carnivorous
+            mothers from infanticide, are cases in which we can at least be sure
+            that the emotional response to a situation connected with reproduction
+            has been modified in a manner analogous to the modifications
+            of the moral emotions found necessary in man to overcome the temptation
+            to the specific vices to which he is exposed.
+        </p>
+
+        <p>
+            An even closer analogy might perhaps be found in the evolution of
+            immunity to specific diseases and to morbid cravings as for alcohol,
+            through the selective action of the death-rate, parallel to the evolution
+            of immunity to sexual vices through the selective action of the rate
+            of reproduction. In the case of diseases it is, I believe, accepted that
+            a special or specific immunity must be acquired independently against
+            each disease in turn; on the other hand it is I think evident that immunity
+            to such crude vices as infanticide is usually acquired through
+            mental modifications, which themselves aid in conferring some degree
+            of immunity to the more insidious temptations to feticide or to
+            contraception. Certain types of vital statistics are at least suggestive
+            of the view that, if they could be tested under equal conditions in
+            the same environment, the most anciently civilized peoples, or rather
+            <!-- page 206 (PDF 232) -->
+            those groups in whose collective ancestry exposure to civilized conditions
+            has been greatest, are the most prolific, while those most
+            recently civilized are least able to maintain their numbers in a civilized
+            community. For example, in the maternity statistics of the State of
+            Rhode Island as reported by Dr. Hoffmann we have the proportion
+            of women married at the time of the Census (1905) who at that time
+            were still childless, stated according to religious denominations,
+            Protestant, Catholic, or Jew, and for American born and Foreign
+            born women respectively. The percentages given are:
+        </p>
+
+        <!-- Original: Table 10, with no caption beyond its label; the column heads are italic. -->
+        <!-- Each row label is followed by leader dots ("Protestant . ."), not transcribed.     -->
+        <!-- PreTeXt numbers the table in the chapter.                                         -->
+        <table xml:id="ch9-table-10">
+            <title/>
+            <tabular>
+                <row header="yes" bottom="minor">
+                    <cell/>
+                    <cell halign="center"><em>American born.</em></cell>
+                    <cell halign="center"><em>Foreign born.</em></cell>
+                </row>
+                <row><cell>Protestant</cell><cell halign="center">30·7</cell><cell halign="center">19·4</cell></row>
+                <row><cell>Catholic</cell><cell halign="center">24·2</cell><cell halign="center">16·9</cell></row>
+                <row><cell>Jewish</cell><cell halign="center">18·9</cell><cell halign="center">11·4</cell></row>
+            </tabular>
+        </table>
+
+        <p>
+            The contrast between the American born and the Foreign born is
+            apparently one of social class comparable to the occupational differences
+            to be considered more fully in the next chapter<!-- XREF: ch10 -->. The religious
+            differences might conceivably be ascribed to the direct effect of
+            religious doctrine as to the practice of contraception, which is condemned
+            by the religious heads of both the Catholic and of the Jewish
+            communities. It seems more probable that the differences are racial
+            in origin, and on this view it is at least interesting that the racial
+            stock of Protestant peoples should be relatively recently civilized,
+            while that of the Jews has been largely exposed to the influence of
+            civilization from times prior even to the classical civilization of the
+            Mediterranean area.
+        </p>
+
+        <p>
+            The bare fact of a people having become gradually averse to a
+            specific action, such as feticide, owing to its effect upon the proportionate
+            survival of different individuals in the ancestry of subsequent
+            generations, throws very little light upon the mental processes by
+            which this feeling of aversion is brought about. As a cause of such
+            changes Natural Selection is entirely indifferent to the means, so long
+            as the required end of effective reproduction is achieved. The Chinese
+            belief respecting infanticide, that the ghosts of the murdered babies
+            bring misfortune, indicates a method of modifying the reproductive
+            instincts by the preferential survival of the more credulous and superstitiously
+            fearful. It may well be considered that the source of such
+            a belief is to be found in an innate tendency to experience a feeling of
+            <!-- page 207 (PDF 233) -->
+            guilt on committing infanticide; but when such a belief has grown
+            up, and has become widely accepted, its existence will undoubtedly
+            modify the incidence of selection in the particular mental qualities
+            which are favoured. Although the progressive strengthening of the
+            reproductive instincts, which may be regarded as the principal effect
+            of reproductive selection, will be steadily pursued, a variety of psychological
+            modifications, together with sociological changes consequent
+            upon these, may all be, in different circumstances, effective means to
+            that end. It is convenient to regard as the primary effect of selection
+            directed against a conscious and voluntary action, the development
+            of moral aversion towards that action, while other mental attributes
+            which produce the same effect, through the pursuit of illusory ends,
+            constitute a kind of mimicry of the appropriate morality. Which type
+            of mental attribute will turn out in practice to be the most effective,
+            <!-- The page shows a speck beside the comma after "modification" (PDF 233); read as a comma. -->
+            and in consequence be subject to the most rapid modification, must
+            depend in part on the extent to which knowledge of natural causation
+            is diffused among the people in question.
+        </p>
+
+        <p>
+            A consideration which is relevant to the conscious choice of the
+            parents in reproduction, equally with their moral attitude towards
+            the methods of family limitation available, is the motive for which
+            that limitation is desired. Parents in whom economic ambition is
+            strong, will, in like circumstances, be more inclined to limit their
+            families than those in whom it is weak. Consequently a progressive
+            weakening of the economic ambition, or at least in the average
+            intensity with which this motive is felt among the great body of
+            citizens, is to be expected as a concomitant to the strengthening of
+            the moral aversion towards family limitation. The attitude of men
+            and women towards their economic welfare cannot, however, be
+            ordinarily reduced by this cause to indifference, for in countries in
+            which the poorest class are frequently decimated by famine, it is
+            apparent that a stage will be reached at which what is gained in the
+            birth-rate is lost in the death-rate; and even where the extremes of
+            distress are ordinarily avoided, some loss of civil liberty, and of the
+            opportunities for reproduction, has been the common effect of indigence.
+            Moreover the rational pursuit of economic advantage must,
+            even in the most civilized countries, frequently place the individual
+            in a position favourable to normal reproduction. It would, apparently,
+            in most societies, be as disastrous to the biological prospects of the
+            individual to lack entirely the acquisitive instincts as to lack the
+            <!-- page 208 (PDF 234) -->
+            primary impulses of sex, notwithstanding that the abuse of either
+            passion must meet with counter-selection. The moral attitude of
+            civilized peoples towards money, as towards sex, must be therefore
+            the product of much more complicated evolutionary forces than is his
+            attitude towards infanticide or feticide, as might perhaps be inferred
+            from the hypocrisy and fanaticism, the passions and the passionate
+            inhibitions, found among long-civilized peoples on both subjects. We
+            may at least gather a hint of one of the reasons for the moral disrepute
+            commonly associated with mercenary motives, a disrepute which
+            itself contrasts rather strangely with the economic theory that payments
+            are the conventional equivalents of services freely recognized
+            as worth such payment; though there is nothing in our argument so
+            far to show why the prevailing attitude towards wealth should differ
+            from that sketched at the end of the last chapter<!-- XREF: ch8, the end of the chapter -->, where it was assumed
+            that the normal destiny of accumulated wealth was to provide
+            for a numerous posterity.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered section, page 208 -->
+    <section xml:id="ch9-section-summary">
+        <title>Summary</title>
+
+        <p>
+            The number of children actually born to different individuals in
+            civilized societies is, as in other organisms, largely influenced by chance.
+            Whereas in most wild organisms the contribution of other causes to
+            the actual variation is probably so small that it could not easily be
+            detected, the total variance in the number of offspring produced in
+            civilized man is so great that a considerable fraction must be ascribed
+            to causes other than chance.
+        </p>
+
+        <p>
+            Temperamental qualities exert a great influence in determining
+            celibacy, or age at marriage, both in men and women. They are, and
+            throughout human history generally have been, at least equally
+            important in conditioning the use or abstinence from the use of artificial
+            methods of family limitation.
+        </p>
+
+        <p>
+            The number of children born to women is significantly correlated
+            with the number born to their mothers. Statistics of the upper social
+            <!-- As printed: "ninteenth" (PDF 234). -->
+            classes in the ninteenth century suggest that about 40 per cent. of the
+            total variance observed may be ascribed to heritable causes. Of these
+            by far the most important must be inherited qualities of the mind, and
+            especially of the moral temperament. The intensity of selection by
+            differences of fertility, due to innate causes of the order found, is
+            relatively enormous in comparison to selective intensities to be
+            expected in nature. In spite of the late maturity of man, it is sufficient
+            <!-- page 209 (PDF 235) -->
+            to produce considerable evolutionary changes in relatively short
+            historical periods.
+        </p>
+
+        <p>
+            The custom of infanticide in the towns of pre-Islamic Arabia was
+            accompanied by a change in moral outlook which finally forbade the
+            custom. The widespread use of exposure and feticide in the earlier
+            ages of the Graeco-Roman civilization was accompanied by a gradual
+            and persistent change of opinion in regard to these practices, until
+            they finally became capital crimes. The influence of Christian teaching
+            upon the abolition of these views was very great, but this influence
+            sprang rather from the consciences of the people than from dogmatic
+            doctrine.
+        </p>
+
+        <p>
+            Races may be regarded as becoming immune to race-destroying
+            vices in a manner analogous to the acquirement of immunity against
+            disease by means of selective mortality. There is some evidence in
+            modern statistics that those races are most immune, even to modern
+            methods of birth limitation, which have had the longest social
+            experience of civilized conditions.
+        </p>
+
+        <p>
+            The evidences examined leave little room for doubt that the most
+            powerful selective agency in civilized man is that acting upon the
+            mental and moral qualities by way of the birth-rate, and that this
+            agency is at work with an intensity which cannot easily be paralleled
+            in other species.
+        </p>
+    </section>
 </chapter>
