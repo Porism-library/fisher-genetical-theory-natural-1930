@@ -370,7 +370,7 @@
         <title>Selection the predominant cause of the inverted birth-rate</title>
 
         <p>
-            It has been shown in Chapter IX<!-- XREF: ch9 --> that not merely physiological
+            It has been shown in <xref ref="ch9" text="custom">Chapter IX</xref> that not merely physiological
             infertility, but also the causes of low reproduction dependent upon
             voluntary choice, such as celibacy, postponement of marriage, and
             birth limitation by married couples, are also strongly influenced by

@@ -32,7 +32,7 @@
             The existence of statistical data for civilized man might suggest that
             these should provide an opportunity for evaluating, in this species,
             the probabilities of any individual leaving 0, 1, 2, <ellipsis/> offspring,
-            according to the chances of his life as considered in Chapter IV<!-- XREF: ch4 -->. The
+            according to the chances of his life as considered in <xref ref="ch4" text="custom">Chapter IV</xref>. The
             case of man will be shown to differ from that of most other organisms,
             in the high relative importance of differences in fertility and in the
             comparative unimportance of the differences of mortality between
@@ -49,7 +49,7 @@
             civilized condition, differs materially from all other organisms except
             the social insects. For unless the rates of reproductive selection in
             these other organisms are materially higher than we have had reason
-            to suppose, the chance factor must, as was seen in Chapter IV<!-- XREF: ch4 -->, be
+            to suppose, the chance factor must, as was seen in <xref ref="ch4" text="custom">Chapter IV</xref>, be
             the dominant one in individual survival, contributing in fact nearly
             the whole of the individual variance. In man, on the other hand, we
             must be prepared to ascribe to differences in individual temperament
@@ -362,7 +362,7 @@
             respect to mortality it is necessary to note that only deaths prior to,
             and in less degree during, the reproductive period, have any selective
             influence, and that these are already a minority of all deaths. The
-            <xref ref="ch2-figure-reproductive-value" text="custom">diagram</xref> in Chapter II<!-- XREF: ch2 --> showing the reproductive value of women
+            <xref ref="ch2-figure-reproductive-value" text="custom">diagram</xref> in <xref ref="ch2" text="custom">Chapter II</xref> showing the reproductive value of women
             according to age gives a fair idea of the importance in this respect of
             the death-rate at different ages. Even the highest death-rate in this
             period, that in the first year of life, must be quite unimportant
@@ -553,7 +553,7 @@
             the daughters. In characters almost wholly determined by inheritance,
             the covariance should be almost half of the variance, and we may
             thus make the estimate that 41·8 per cent. of the observed variance
-            in fertility is ascribable to heritable causes. In Chapter II<!-- XREF: ch2 --> it was
+            in fertility is ascribable to heritable causes. In <xref ref="ch2" text="custom">Chapter II</xref> it was
             pointed out that a good estimate of the genetic element in the variance
             of any character could be obtained by dividing the square of the
             correlation between parent and child, by the correlation between
@@ -562,7 +562,7 @@
             therefore agree in ascribing about 40 per cent. of the observed
             variance to heritable causes, and this estimate, when we consider the
             enormous predominance of the random element in individual survival
-            obtained in the discussion in Chapter IV<!-- XREF: ch4 -->, shows that the heritable
+            obtained in the discussion in <xref ref="ch4" text="custom">Chapter IV</xref>, shows that the heritable
             factors influencing human fertility must exert a selective effect of
             quite exceptional magnitude.
         </p>
@@ -630,7 +630,7 @@
             <!-- page 200 (PDF 226) -->
             practice as altogether a maladaptation. Wherever the mortality in
             infancy and childhood is extremely high, the reproductive value, in
-            the sense of Chapter II<!-- XREF: ch2 -->, of a new-born infant, must be small compared
+            the sense of <xref ref="ch2" text="custom">Chapter II</xref>, of a new-born infant, must be small compared
             to that of a young and fertile woman. In times of famine, or of
             urgently enforced migration, an attempt to spare the life of the child
             would not only be often unsuccessful, but would certainly endanger
@@ -861,7 +861,7 @@
                         it the more responsive to popular feeling, even when latent and unexpressed.
                         This effect was certainly enhanced by the solicitude of
                         the early Church for persons of the meanest occupational status,
-                        since, as will be shown more fully in Chapter XI<!-- XREF: ch11 -->, the evolutionary
+                        since, as will be shown more fully in <xref ref="ch11" text="custom">Chapter XI</xref>, the evolutionary
                         effects of variations in reproduction are greatest in the lowest social
                         class. In these respects the influence of the rise of Christianity upon
                         <!-- page 205 (PDF 231) -->

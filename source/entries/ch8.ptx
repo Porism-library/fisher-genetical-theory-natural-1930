@@ -727,7 +727,7 @@
         <p>
             The primary evolutionary process for us to notice here is the
             enormous, though doubtless gradual, increase in individual fertility in
-            insects. As was remarked in Chapter II<!-- XREF: ch2 -->, the importance of Natural
+            insects. As was remarked in <xref ref="ch2" text="custom">Chapter II</xref>, the importance of Natural
             Selection in moulding fertility to its optimum value has been obscured
             by the importance attached, by early evolutionary writers, to a <sq>high
             rate of increase</sq> as the primary driving force of Natural Selection
@@ -762,7 +762,7 @@
             well nourished, offspring. The enormous development of fertility
             alongside extensive sterility in all groups of social insects shows
             how powerful is the action of selection in modifying this particular
-            character. In the following chapter (IX<!-- XREF: ch9 -->) the hereditary factors which
+            character. In the following chapter (<xref ref="ch9" text="custom">IX</xref>) the hereditary factors which
             influence fertility in Man will be discussed, and it will be seen that the
             selective modification of these factors is as important, though in a
             very different way, to the evolution of human as to that of the insect

@@ -168,12 +168,12 @@
     <p xml:id="preface-p-8">
         No efforts of mine could avail to make the book easy reading.
         I have endeavoured to assist the reader by giving short summaries
-        at the ends of all chapters, except Chapter IV<!-- XREF: ch4 -->, which is summarized
-        conjointly with Chapter V<!-- XREF: ch5 -->. Those who prefer to do so may regard
-        Chapter IV<!-- XREF: ch4 --> as a mathematical appendix to the corresponding part
+        at the ends of all chapters, except <xref ref="ch4" text="custom">Chapter IV</xref>, which is summarized
+        conjointly with <xref ref="ch5" text="custom">Chapter V</xref>. Those who prefer to do so may regard
+        <xref ref="ch4" text="custom">Chapter IV</xref> as a mathematical appendix to the corresponding part
         of the summary. The deductions respecting Man are strictly
         inseparable from the more general chapters, but have been placed
-        together in a group commencing with Chapter VIII<!-- XREF: ch8 -->. I believe no
+        together in a group commencing with <xref ref="ch8" text="custom">Chapter VIII</xref>. I believe no
         one will be surprised that a large number of the points considered
         demand a far fuller, more rigorous, and more comprehensive
         treatment. It seems impossible that full justice should be done to the
