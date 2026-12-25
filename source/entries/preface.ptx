@@ -1,7 +1,192 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
-    <p>
-        Not yet transcribed (printed pages [vii]-x).
+    <!-- page [vii] (PDF 13) -->
+    <!-- The first word, "NATURAL", is printed with a drop capital and small capitals: typography. -->
+    <p xml:id="preface-p-1">
+        Natural Selection is not Evolution. Yet, ever since the two
+        words have been in common use, the theory of Natural Selection
+        has been employed as a convenient abbreviation for the theory of
+        Evolution by means of Natural Selection, put forward by Darwin
+        and Wallace. This has had the unfortunate consequence that the
+        theory of Natural Selection itself has scarcely ever, if ever, received
+        separate consideration. To draw a physical analogy, the laws of
+        conduction of heat in solids might be deduced from the principles of
+        statistical mechanics, yet it would have been an unfortunate
+        limitation, involving probably a great deal of confusion, if statistical
+        mechanics had only received consideration in connexion with the
+        conduction of heat. In this case it is clear that the particular physical
+        phenomena examined are of little theoretical interest compared to
+        the principle by which they can be elucidated. The overwhelming
+        importance of evolution to the biological sciences partly explains
+        why the theory of Natural Selection should have been so fully
+        identified with its role as an evolutionary agency, as to have suffered neglect
+        as an independent principle worthy of scientific study.
+    </p>
+    <p xml:id="preface-p-2">
+        The other biological theories which have been put forward, either
+        as auxiliaries, or as the sole means of organic evolution, are not quite
+        in the same position. For advocates of Natural Selection have not
+        failed to point out, what was evidently the chief attraction of the
+        theory to Darwin and Wallace, that it proposes to give an account
+        of the means of modification in the organic world by reference only
+        to <sq>known</sq>, or independently demonstrable, causes. The alternative
+        theories of modification rely, avowedly, on hypothetical properties
+        of living matter which are inferred from the facts of evolution
+        themselves. Yet, although this distinction has often been made clear, its
+        logical cogency could never be fully developed in the absence of a
+        separate investigation of the independently demonstrable modes of
+        causation which are claimed as its basis. The present book, with all
+        the limitations of a first attempt, is at least an attempt to consider
+        the theory of Natural Selection on its own merits.
+    </p>
+    <!-- Reader's pencil underlining on the last four lines of PDF 13 and the first three of PDF 14: not transcribed. -->
+    <p xml:id="preface-p-3">
+        When the theory was first put forward, by far the vaguest element
+        in its composition was the principle of inheritance. No man of
+        learning or experience could deny this principle, yet, at the time, no
+        approach could be given to an exact account of its working. That an
+        <!-- page viii (PDF 14) -->
+        independent study of Natural Selection is now possible is principally
+        due to the great advance which our generation has seen in the science
+        of genetics. It deserves notice that the first decisive experiments,
+        which opened out in biology this field of exact study, were due to
+        a young mathematician, Gregor Mendel, whose statistical interests
+        extended to the physical and biological sciences. It is well known
+        that his experiments were ignored, to his intense disappointment,
+        and it is to be presumed that they were never brought under the
+        notice of any man whose training qualified him to appreciate their
+        importance. It is no less remarkable that when, in 1900, the genetic
+        facts had been rediscovered by De Vries, Tschermak, and Correns, and
+        the importance of Mendel's work was at last recognized, the principal
+        opposition should have been encountered from the small group of
+        mathematical statisticians then engaged in the study of heredity.
+    </p>
+    <p xml:id="preface-p-4">
+        The types of mind which result from training in mathematics and
+        in biology certainly differ profoundly; but the difference does not
+        seem to lie in the intellectual faculty. It would certainly be a mistake
+        to say that the manipulation of mathematical symbols requires more
+        intellect than original thought in biology; on the contrary, it seems
+        much more comparable to the manipulation of the microscope and
+        its appurtenances of stains and fixatives; whilst original thought in
+        both spheres represents very similar activities of an identical faculty.
+        This accords with the view that the intelligence, properly speaking,
+        is little influenced by the effects of training. What is profoundly
+        susceptible of training is the imagination, and mathematicians and
+        biologists seem to differ enormously in the manner in which their
+        imaginations are employed. Most biologists will probably feel that
+        this advantage is all on their side. They are introduced early to the
+        immense variety of living things; their first dissections, even if only
+        of the frog or dog fish, open up vistas of amazing complexity and
+        interest, at the time when the mathematician seems to be dealing
+        only with the barest abstractions, with lines and points, infinitely
+        thin laminae, and masses concentrated at ideal centres of gravity.
+        Perhaps I can best make clear that the mathematician's imagination
+        also has been trained to some advantage, by quoting a remark
+        dropped casually by Eddington in a recent book<mdash/>
+    </p>
+    <!-- The quotation is set in smaller type, indented. -->
+    <blockquote xml:id="preface-quote-eddington">
+        <p>
+            <sq>We need scarcely add that the contemplation in natural science of a
+            wider domain than the actual leads to a far better understanding of the
+            actual.</sq> (p. 267, <pubtitle>The Nature of the Physical World</pubtitle>.)
+        </p>
+    </blockquote>
+    <!-- page ix (PDF 15) -->
+    <!-- The paragraph continues after the quotation: "For a mathematician" is printed flush left, not indented. -->
+    <p xml:id="preface-p-5">
+        For a mathematician the statement is almost a truism. From a
+        biologist, speaking of his own subject, it would suggest an
+        extraordinarily wide outlook. No practical biologist interested in
+        sexual reproduction would be led to work out the detailed
+        consequences experienced by organisms having three or more sexes;
+        yet what else should he do if he wishes to understand why the sexes
+        are, in fact, always two? The ordinary mathematical procedure in
+        dealing with any actual problem is, after abstracting what are
+        believed to be the essential elements of the problem, to consider it
+        as one of a system of possibilities infinitely wider than the actual,
+        the essential relations of which may be apprehended by generalized
+        reasoning, and subsumed in general formulae, which may be applied
+        at will to any particular case considered. Even the word possibilities
+        in this statement unduly limits the scope of the practical procedures
+        in which he is trained; for he is early made familiar with the
+        advantages of imaginary solutions, and can most readily think of a wave, or
+        an alternating current, in terms of the square root of minus one.
+        <!-- "The most serious difficulty" begins a line flush left, with no indent, after a full line: no new paragraph is printed here. -->
+        The most serious difficulty to intellectual co-operation would seem
+        to be removed if it were clearly and universally recognized that the
+        essential difference lies, not in intellectual methods, and still less
+        in intellectual ability, but in an enormous and specialized extension
+        of the imaginative faculty, which each has experienced in relation
+        to the needs of his special subject. I can imagine no more beneficial
+        change in scientific education than that which would allow each to
+        appreciate something of the imaginative grandeur of the realms of
+        thought explored by the other.
+    </p>
+    <!-- Reader's pencil marks in the margins of PDF 15 and 16 (strokes, brackets, a figure "20", a word above "based"): not transcribed. -->
+    <p xml:id="preface-p-6">
+        In the future, the revolutionary effect of Mendelism will be seen
+        to flow from the particulate character of the hereditary elements.
+        On this fact a rational theory of Natural Selection can be based, and
+        it is, therefore, of enormous importance. The merit for this discovery
+        must mainly rest with Mendel, whilst among our countrymen, Bateson
+        played the leading part in its early advocacy. Unfortunately he was
+        unprepared to recognize the mathematical or statistical aspects of
+        biology, and from this and other causes he was not only incapable
+        of framing an evolutionary theory himself, but entirely failed to see
+        how Mendelism supplied the missing parts of the structure first
+        erected by Darwin. His interpretation of Mendelian facts was from
+        the first too exclusively coloured by his earlier belief in the
+        discontinuous origin of specific forms. Though his influence upon
+        <!-- page x (PDF 16) -->
+        evolutionary theory was thus chiefly retrogressive, the mighty body
+        of Mendelian researches throughout the world has evidently
+        outgrown the fallacies with which it was at first fostered. As a pioneer of
+        genetics he has done more than enough to expiate the rash polemics
+        of his early writings.
+    </p>
+    <p xml:id="preface-p-7">
+        <!-- "mimimize": as printed (confirmed on the image, PDF 16). -->
+        To treat Natural Selection as an agency based independently on
+        its own foundations is not to mimimize its importance in the theory
+        of evolution. On the contrary, as soon as we require to form opinions
+        by other means than by comparison and analogy, such an
+        independent deductive basis becomes a necessity. This necessity is
+        particularly to be noted for mankind; since we have some knowledge of the
+        structure of society, of human motives, and of the vital statistics of
+        this species, the use of the deductive method can supply a more
+        intimate knowledge of the evolutionary processes than is elsewhere
+        possible. In addition it will be of importance for our subject to call
+        attention to several consequences of the principle of Natural Selection
+        which, since they do not consist in the adaptive modification of specific
+        forms, have necessarily escaped attention. The genetic phenomena of
+        dominance and linkage seem to offer examples of this class, the future
+        investigation of which may add greatly to the scope of our subject.
+    </p>
+    <p xml:id="preface-p-8">
+        No efforts of mine could avail to make the book easy reading.
+        I have endeavoured to assist the reader by giving short summaries
+        at the ends of all chapters, except Chapter IV<!-- XREF: ch4 -->, which is summarized
+        conjointly with Chapter V<!-- XREF: ch5 -->. Those who prefer to do so may regard
+        Chapter IV<!-- XREF: ch4 --> as a mathematical appendix to the corresponding part
+        of the summary. The deductions respecting Man are strictly
+        inseparable from the more general chapters, but have been placed
+        together in a group commencing with Chapter VIII<!-- XREF: ch8 -->. I believe no
+        one will be surprised that a large number of the points considered
+        demand a far fuller, more rigorous, and more comprehensive
+        treatment. It seems impossible that full justice should be done to the
+        subject in this way, until there is built up a tradition of mathematical
+        work devoted to biological problems, comparable to the researches
+        upon which a mathematical physicist can draw in the resolution of
+        special difficulties.
+    </p>
+    <!-- The initials are set flush right; the place and date below them, flush left, "ROTHAMSTED" in small capitals and "June" in italic. -->
+    <p xml:id="preface-signature">
+        R. A. F.
+    </p>
+    <p xml:id="preface-place-date">
+        Rothamsted, <em>June</em> 1929.
     </p>
 </preface>
