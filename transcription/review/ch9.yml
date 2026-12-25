@@ -1,0 +1,17 @@
+entry: ch9
+decisions:
+  - pdf_page: 226
+    where: "§ The evolution of the conscience, \"the religions of all civilized peoples\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"the religions of all civilized peoples\" (plural noun), as transcribed; not OCR damage"
+  - pdf_page: 227
+    where: "§ The evolution of the conscience, \"his little band of proselytes\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"his little band of proselytes\", as transcribed; \"band\" is right here"
+summary: "The Claude reviewer found nothing. The two flagged words from the worker's checks ('religions', 'band') are both what the page prints, so both are rejected. The transcription is unchanged."
