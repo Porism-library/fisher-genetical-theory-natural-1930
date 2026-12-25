@@ -1,7 +1,483 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index</title>
-    <p>
-        Not yet transcribed (printed pages 269-272).
+    <!-- The printed index, set in two columns; each run of entries under one initial letter -->
+    <!-- (separated in print by a blank line) is one unbulleted list.  Every bare number is -->
+    <!-- a page of the original edition (roman numerals: the preface; arabic: the chapters); -->
+    <!-- these locators are kept as printed, without links (see notes.md).                 -->
+    <!-- page 269 (PDF 295) -->
+    <p xml:id="index-a">
+        <ul marker="">
+            <li><em>Abispa</em> (<em>Monerebia</em>) <em>ephippium</em>, Fab., Plate I<!-- XREF: ch7, Plate I -->.</li>
+            <li><em>Abraxas grossulariata</em>, 161.</li>
+            <li>Abundance, 97.</li>
+            <li><em>Acraea zetes acara</em>, Hew., Plate II<!-- XREF: ch7, Plate II -->.</li>
+            <li>Adaptation, 38.</li>
+            <li>Age at death, 23.</li>
+            <li>Age at marriage, 190, 191.</li>
+            <li>Age distribution, 25, 26.</li>
+            <li>Agouti, 123.</li>
+            <li>Agriculture, 177.</li>
+            <li>Albinism, 19, 51, 52, 56.</li>
+            <li>Ancestry, 125.</li>
+            <li><em>Anosia plexippus</em>, 161.</li>
+            <li>Ants, 16, 156, 252.</li>
+            <li>Aquatic organisms, 128.</li>
+            <li>Arabs, 192, 201, 243, 247.</li>
+            <li>Argyll, Duke of, 133.</li>
+            <li>Aristotle, 202.</li>
+            <li>Australia, Commonwealth of, 28, 190, 191.</li>
+        </ul>
+    </p>
+    <p xml:id="index-b">
+        <ul marker="">
+            <!-- As printed: no page number after "Bacon." -->
+            <li>Bacon.</li>
+            <li>Barbarians, 242, 243.</li>
+            <li>Bates, 147, 148, 149, 157, 168.</li>
+            <li>Bateson, ix, 1, 54, 111, 124.</li>
+            <li>Bean, 18.</li>
+            <li>Bengalese marriages, 248.</li>
+            <li>Biometrical methods, 104.</li>
+            <li>Biometry, 17, 18.</li>
+            <li>Birds, 135, 141, 151, 159.</li>
+            <li>Blending theory of inheritance, 1, 5, 6, 9, 11, 17, 18, 20.</li>
+            <li>Blood feud, 243.</li>
+            <li>Blunt, Wilfrid, 243.</li>
+            <li>Bridges, 53.</li>
+            <li>Buddhism, 192.</li>
+            <li>Budgerigars, 60.</li>
+            <li>Buff-tip moth, 160.</li>
+            <li>Bull, 114, 115.</li>
+            <li>Butterflies, 54, 147, 159, 162, 182.</li>
+        </ul>
+    </p>
+    <p xml:id="index-c">
+        <ul marker="">
+            <li>Cameron, 161.</li>
+            <li>Canaries, Cinnamon, 60.</li>
+            <li>Castle, 165.</li>
+            <li><em>Castnia linus</em>, Cramer, Plate I<!-- XREF: ch7, Plate I -->.</li>
+            <li>Catholic, 206.</li>
+            <li>Caverns, 128.</li>
+            <li>Cavy, 53.</li>
+            <li>Chance of improvement, 39.</li>
+            <li>China, 192, 222.</li>
+            <li>Chinese, 206.</li>
+            <li>Christianity, 203.</li>
+            <li>Chromosomes, 9, 51, 103.</li>
+            <li>Chrysomelid beetles, 161.</li>
+            <li>Claudius, 241.</li>
+            <li>Climate, changes of, 41.</li>
+            <li>Cobb, J. A., 231, 233, 253.</li>
+            <li><em>Colias</em>, 167, 168, 169.</li>
+            <li>Comb, 60.</li>
+            <li>Conscience, 173, 199.</li>
+            <li>Constantine, 204.</li>
+            <li>Contraception, 192.</li>
+            <li><pubtitle>Contributions to the study of Variation</pubtitle>, 124.</li>
+            <!-- The page shows a speck over the comma after 33, so that it looks like a semicolon; read as a comma. -->
+            <li>Correlation, 4, 17, 33, 198.</li>
+            <li>Correns, vi.</li>
+            <li>Cotton, 59.</li>
+            <li>Crest, 60.</li>
+            <li>Crinkled Dwarf, 59.</li>
+            <li>Cross-fertilization, 101, 102, 118, 119.</li>
+            <li>Crossing over, 103.</li>
+            <li>Crows, 133.</li>
+            <li>Cuckoos, 186, 223.</li>
+            <li><em>Cynthia cardui</em>, 161.</li>
+        </ul>
+    </p>
+    <p xml:id="index-d">
+        <ul marker="">
+            <li><em>Danaida tytia</em>, Gray, Plate II<!-- XREF: ch7, Plate II -->.</li>
+            <li>Danaine butterflies, 161.</li>
+            <li>Darwin, vii and ix, 1, 4, 5, 6, 10, 12, 20, 22, 44, 66, 67, 97, 98, 131, 138, 139, 141, 170, 178.</li>
+            <li>Darwin, Major L., 185, 229.</li>
+            <li><pubtitle>Darwinism</pubtitle>, 134.</li>
+            <li>Deaf-mutism, 19.</li>
+            <li>Death-rate, 23, 25.</li>
+            <li>De Candolle, 7, 231, 233, 253.</li>
+            <li><pubtitle>Descent of Man</pubtitle>, 141.</li>
+            <li>Destructive selection, 40, 251.</li>
+            <li>De Vries, viii.</li>
+            <li>Diffusion, 127, 211.</li>
+            <li>Dimensional representation of adaptation, 39, 40.</li>
+            <li>Discontinuity, 111, 124.</li>
+            <li>Dispersal, 127.</li>
+            <li>Distastefulness, 158, 246.</li>
+            <li>Dixey, 153.</li>
+            <li>Dogs, 116.</li>
+            <li>Dominance, x, 8, 9, 18, Chap. III<!-- XREF: ch3 -->, 48, 105, 108.</li>
+            <li>Dominant white, 60, 167.</li>
+            <li><em>Drosophila</em>, 18, 19, 51, 53, 55, 56, 64, 65, 164, 174.</li>
+            <li>Dunlop, Dr. J. C., 216, 217.</li>
+            <li>Dutch pattern, 165.</li>
+        </ul>
+    </p>
+    <p xml:id="index-e">
+        <ul marker="">
+            <li>Economic system, 182.</li>
+            <li>Eddington, viii, 36.</li>
+            <!-- page 270 (PDF 296) -->
+            <li>Education of birds, 149.</li>
+            <li>Eel, 114.</li>
+            <li>Effect of gene substitution, 31.</li>
+            <li>England, 212, 216, 260.</li>
+            <li>England and Wales, 261.</li>
+            <li>Environment, deterioration of, 41.</li>
+            <li>Epistatic, 54.</li>
+            <li><em>Ethesis ferrugineus</em>, Macleay, Plate I<!-- XREF: ch7, Plate I -->.</li>
+            <li>Excess associated with gene substitution, 30.</li>
+            <li>Eye, 19, 39.</li>
+            <li>Eyes, loss of, 128.</li>
+        </ul>
+    </p>
+    <p xml:id="index-f">
+        <ul marker="">
+            <li>Family allowances, 259, 260, 261.</li>
+            <li>Fecundity, 43.</li>
+            <li>Feebleness of mind, 19.</li>
+            <li>Fertility, 185, 188, 189, 194.</li>
+            <li>Fertility of women in N.S.W., 189.</li>
+            <li>Feticide, 192, 202.</li>
+            <li>Fiji, 154.</li>
+            <li>Fishes, 113, 142.</li>
+            <li>Fission of species, 99, 125, 131.</li>
+            <li>Fixation, 127.</li>
+            <li>Flat fish, 115.</li>
+            <li>Ford, E., 114, 115.</li>
+            <li>Ford, E. B., 55, 97.</li>
+            <li>Forel, 252, 253, 255.</li>
+            <li>Forked, 65.</li>
+            <li><pubtitle>Foundations of the Origin of Species</pubtitle>, 3, 6.</li>
+            <li>France, 214, 259, 260, 261.</li>
+            <li>Fryer, 166, 167.</li>
+            <li>Fundamental Theorem of Natural Selection, Chap. II<!-- XREF: ch2 -->, 22, 35.</li>
+            <li>Fusion, Theory of Inheritance, 1.</li>
+        </ul>
+    </p>
+    <p xml:id="index-g">
+        <ul marker="">
+            <li><em>Gallus bankiva</em>, 60.</li>
+            <li>Galton, 170, 228, 229, 232, 234, 253.</li>
+            <li><em>Gammarus chevreuxi</em>, 55.</li>
+            <li>Gaul, 241.</li>
+            <li>Gene-ratio, stability of, 99, 105, 118, 166.</li>
+            <li>Genotypic and Genetic values, 33, 112.</li>
+            <li>Geographical range, 98, 126.</li>
+            <li>Geometrical representation of adaptation, 39, 40.</li>
+            <li>Germans, 243.</li>
+            <li>Germany, 260.</li>
+            <!-- The first e of "Germinal" prints without its crossbar, like a c ("Gcrminal"): a broken letter. -->
+            <li>Germinal selection, 16.</li>
+            <li>Gerould, 167.</li>
+            <li>Gibbon, 204.</li>
+            <li>Gobineau, Comte de, 238, 239.</li>
+            <li>Gothic moth, 160.</li>
+            <li>Great Britain, 215, 216, 260.</li>
+            <li>Greece, 193, 202.</li>
+            <li>Greeks, 178.</li>
+            <li>Gregarious larvae, 159.</li>
+            <li>Guinea-pig, 53.</li>
+        </ul>
+    </p>
+    <p xml:id="index-h">
+        <ul marker="">
+            <li>Harland, C. S., 59.</li>
+            <li>Hawks, 133.</li>
+            <li>Hebrew scriptures, 193.</li>
+            <li>Heiresses, 229.</li>
+            <li><em>Heliconius erato erato</em>, Linn., Plate I<!-- XREF: ch7, Plate I -->.</li>
+            <li>Helvia, 203.</li>
+            <li><pubtitle>Hereditary genius</pubtitle>, 229.</li>
+            <li>Heroism, 162, 245.</li>
+            <li>Heron, D., 190, 213, 214, 219.</li>
+            <li>Herring, 114.</li>
+            <li>Hesiod, 228.</li>
+            <li>Heterozygote, superiority of, 100.</li>
+            <li>Heterozygotes, 103.</li>
+            <li>Hoffman, 206.</li>
+            <li>Homeric poems, 243.</li>
+            <li>Homogamy, 99, 129.</li>
+            <li>Hooded pattern, 165.</li>
+            <li>Hooker, 97.</li>
+            <li>Hormones, 131, 140.</li>
+            <li>Howard, 135.</li>
+            <li>Huntington, 220, 235, 236.</li>
+            <li>Hutchinson, J. B., 59.</li>
+            <li>Huxley, 1, 6, 22, 170.</li>
+        </ul>
+    </p>
+    <p xml:id="index-i">
+        <ul marker="">
+            <li>Icelandic sagas, 243, 247.</li>
+            <li>Imms, A. D., 160.</li>
+            <li>Immunity, 205.</li>
+            <li>Improvement, chance of, 39.</li>
+            <li>India, 222.</li>
+            <li>Infanticide, 192, 199.</li>
+            <li>Intra-communal selection, 182, 183.</li>
+        </ul>
+    </p>
+    <p xml:id="index-j">
+        <ul marker="">
+            <li>Jesus, 204.</li>
+            <li>Jews, 193, 206.</li>
+            <li>Johannsen, 18.</li>
+            <li>Jones, D. F., 129.</li>
+            <li>Judges, 229.</li>
+            <li>Julius Paulus, 203.</li>
+        </ul>
+    </p>
+    <p xml:id="index-k">
+        <ul marker="">
+            <li>Koraish, 201.</li>
+            <li>Koran, 193, 201.</li>
+        </ul>
+    </p>
+    <p xml:id="index-l">
+        <ul marker="">
+            <li>Lancefield, 65.</li>
+            <!-- As printed: "Lankester" stands before "Lamarck". -->
+            <li>Lankester, Ray, 128.</li>
+            <li>Lamarck, 12.</li>
+            <li><em>Lebistes</em>, 164.</li>
+            <li>Lethal mutations, 18.</li>
+            <li>Life Table, 22.</li>
+            <!-- The final e of "Linkage" prints without its crossbar, like a c ("Linkagc"): a broken letter. -->
+            <li>Linkage, x, 8, 9, 103, 110, 119.</li>
+            <li>London, 213, 214, 219.</li>
+        </ul>
+    </p>
+    <p xml:id="index-m">
+        <ul marker="">
+            <li>Magpie moth, 161.</li>
+            <!-- The final e of "Maize" prints without its crossbar, like a c ("Maizc"): a broken letter. -->
+            <li>Maize, 129.</li>
+            <li>Malthus, 26, 44.</li>
+            <li>Malthusian parameter, 25, 41, 213.</li>
+            <li>Mammals, 56, 113.</li>
+            <!-- page 271 (PDF 297) -->
+            <li><em>Mania typica</em>, 160.</li>
+            <li>Man, x, 19, 129, 162, Chaps. VIII<ndash/>XII<!-- XREF: ch8, ch9, ch10, ch11, ch12 -->, 170, 186, 188.</li>
+            <li>Manu, laws of, 193.</li>
+            <li>Marshall, G. A. K., 150, 152, 153, 162, 163, 169.</li>
+            <li>Mecca, 201.</li>
+            <li>Mendel, viii, ix, 8, 9.</li>
+            <li>Mental and moral qualities, 190.</li>
+            <li>Meristic characters, 111, 116.</li>
+            <li><em>Methona confusa</em>, Butler, Plate I<!-- XREF: ch7, Plate I -->.</li>
+            <li>Metrical characters, 104, 114, 116.</li>
+            <li>Migration, 127.</li>
+            <li>Mimicry, Chap. VII<!-- XREF: ch7 -->, 146, 207.</li>
+            <li>Mites, 156.</li>
+            <li>Morgan, 53.</li>
+            <li>Moths, 97, 160.</li>
+            <li>Motile animals, 119.</li>
+            <li>Mouse, 123.</li>
+            <li>Muhammad, 201.</li>
+            <li>Mulattoes, 17.</li>
+            <li>Müller, 147, 149, 168.</li>
+            <li>Mutation, 12, 16, 18, 19, 49, 104.</li>
+            <li>Mutation rates, 13, 19, 20, 21, 52, 78, 107, 108, 122.</li>
+        </ul>
+    </p>
+    <p xml:id="index-n">
+        <ul marker="">
+            <li>Nasturtium, 55.</li>
+            <li>Neck, 113, 115.</li>
+            <li><pubtitle>Need for Eugenic Reform</pubtitle>, 229.</li>
+            <li>Negroes, 17.</li>
+            <li><em>Neptis imitans</em>, Oberth., Plate II<!-- XREF: ch7, Plate II -->.</li>
+            <li>Nest, 133.</li>
+            <li>New South Wales, 189.</li>
+            <li>New Zealand, 243.</li>
+            <li>Normal distribution, 17.</li>
+        </ul>
+    </p>
+    <p xml:id="index-o">
+        <ul marker="">
+            <li><em>Oenothera</em>, 129.</li>
+            <li><em>Onethocampa processionea</em>, 161.</li>
+            <li><pubtitle>Origin of species</pubtitle>, 2, 97.</li>
+        </ul>
+    </p>
+    <p xml:id="index-p">
+        <ul marker="">
+            <li>Painted lady, 161.</li>
+            <li><em>Papilio agestor</em>, Gray, Plate II<!-- XREF: ch7, Plate II -->.</li>
+            <li><em>Papilio aristolochiae</em>, 166.</li>
+            <li><em>Papilio hector</em>, 166.</li>
+            <li><em>Papilio polytes</em>, 163, 165, 166, 167, 168, 169.</li>
+            <li>Parasitism, 252.</li>
+            <li>Parental expenditure, burden of, 142, 185.</li>
+            <li>Particulate theory of Inheritance, ix, 1, 2, 7, 9, 10, 11, 12, 13, 17, 20.</li>
+            <li>Peacock butterfly, 161.</li>
+            <li>Pearson, 195.</li>
+            <li>Peerage, 195, 229.</li>
+            <li><em>Pericopis phyleis</em>, Druce, Plate I<!-- XREF: ch7, Plate I -->.</li>
+            <li>Peruvian cotton, 59.</li>
+            <li>Pigmentation, 17, 52, 53, 165.</li>
+            <li>Plato, 202.</li>
+            <li><em>Platypoecilus</em>, 164.</li>
+            <li>Pliny, 193, 203.</li>
+            <li>Poisson series, 75, 117.</li>
+            <li>Pollen, 129.</li>
+            <li>Polybius, 202.</li>
+            <li>Polygamy, 249.</li>
+            <li>Polymorphism, 163, 166, 181, 182.</li>
+            <li>Polynesians, 243.</li>
+            <li>Population, 42, 240.</li>
+            <li>Poulton, 146, 149, 154, 155, 157, 159, 160.</li>
+            <li>Poultry, 60, 61.</li>
+            <li>Powys, A. O., 189.</li>
+            <li>Prostitution, 192.</li>
+            <li>Protestants, 206.</li>
+            <li><em>Pseudacraea boisduvali trimenii</em>, Butler, Plate II<!-- XREF: ch7, Plate II -->.</li>
+            <li>Psychophysical experiments, 15.</li>
+            <li>Punnett, 162, 163, 164, 169.</li>
+            <li>Pure lines, 18, 20, 112.</li>
+            <li><em>Pyrameis atalanta</em>, 161.</li>
+        </ul>
+    </p>
+    <p xml:id="index-r">
+        <ul marker="">
+            <li>Rajputs, 193.</li>
+            <li>Range, 98, 126, 131.</li>
+            <li>Rats, 165.</li>
+            <li><em>Receptaculum seminis</em>, 16.</li>
+            <li>Recessive pied, 165.</li>
+            <li>Recombination, 103, 238, 240.</li>
+            <li>Red Admiral, 161.</li>
+            <li>Regan, Tate, 113.</li>
+            <li>Regression, 116.</li>
+            <li>Reproduction (Man), Chaps. IX, X<!-- XREF: ch9, ch10 -->.</li>
+            <li>Reproduction, table of, 24.</li>
+            <li>Reproductive value, 27, 28, 73.</li>
+            <li>Reversion, 6, 9.</li>
+            <li>Rhode Island, 206.</li>
+            <li>Risley, 248.</li>
+            <li>Robertson Smith, 48.</li>
+            <li>Robson, 54, 146.</li>
+            <li>Rodent, 52.</li>
+            <li>Roman Britain, 241.</li>
+            <li>Roman Empire, 177.</li>
+            <li>Rome, 193, 202.</li>
+            <li><em>Romulus</em> (form of <em>Papilio polytes</em>), 166.</li>
+        </ul>
+    </p>
+    <p xml:id="index-s">
+        <ul marker="">
+            <li>Salinity, 128.</li>
+            <li>Saltations, 162.</li>
+            <li>Samoa, 243.</li>
+            <li>Saw-fly larvae, 161.</li>
+            <li>Scandinavia, 260.</li>
+            <li>Scotland, 212, 216.</li>
+            <li>Schmidt, 112.</li>
+            <li>Sea Island cotton, 59.</li>
+            <li>Selection value, 15.</li>
+            <li>Selective advantage, 19.</li>
+            <!-- page 272 (PDF 298) -->
+            <li><pubtitle>Selective Fertilization</pubtitle>, 129.</li>
+            <li>Self-fertilization, 101, 102, 112, 118, 119.</li>
+            <li>Semi-forked, 65.</li>
+            <li>Seneca, 203.</li>
+            <li>Sex, 164.</li>
+            <li>Sex-ratio, 141.</li>
+            <li>Sexual preference, 99, 129.</li>
+            <li>Sexual reproduction, ix, 119, Chap. VI<!-- XREF: ch6 -->, 121.</li>
+            <li>Sexual selection, 66, 121, 131, 247.</li>
+            <li>Shakespeare, 188, 210, 256.</li>
+            <li>Shrimp, 55.</li>
+            <li>Sloths, 113, 115.</li>
+            <li>Social insects, 180.</li>
+            <li>Sophocles, 70, 256.</li>
+            <li>Specific modifier, 54.</li>
+            <li>Spedan Lewis, 62.</li>
+            <li>Spencer, Herbert, 180, 211, 231.</li>
+            <li>Stability of gene ratio, 99, 105, 118, 166.</li>
+            <li>Stature, 17, 99, 105, 107.</li>
+            <li>Stevenson, Dr. T. H. C., 216, 218, 219.</li>
+            <li><em>Strongylognathus testaceus</em>, 252, 255.</li>
+            <li>Struggle for existence, 43.</li>
+            <li>Sturtevant, 53.</li>
+            <li>Style, 129.</li>
+            <li>Sutherland, H. E. G., 237.</li>
+            <li>Swynnerton, C. F. M., 149.</li>
+        </ul>
+    </p>
+    <p xml:id="index-t">
+        <ul marker="">
+            <li>Tacitus, 243.</li>
+            <li>Taoism, 192.</li>
+            <li>Tartars, 243.</li>
+            <li>Termites, 180.</li>
+            <li>Territory, 135, 159.</li>
+            <li>Tertullian, 203.</li>
+            <li><em>Tetramorium cespitum</em>, 252, 253, 255.</li>
+            <li>Thebes, 193.</li>
+            <li>Thermo-dynamics, second law of, 36.</li>
+            <li>Thomson, Godfrey H., 237.</li>
+            <li>Time of relaxation, 87.</li>
+            <li>Tortoise-shell butterfly, 161.</li>
+            <!-- As printed: no full stop after 116. -->
+            <li>Toy breeds, 116</li>
+            <li><em>Tragocerus formosus</em>, Pascoe, Plate I<!-- XREF: ch7, Plate I -->.</li>
+            <li>Tschermak, viii.</li>
+            <li>Turks, 243.</li>
+            <li>Turner, H. H., 154.</li>
+        </ul>
+    </p>
+    <p xml:id="index-u">
+        <ul marker="">
+            <li>Upland cotton, 59.</li>
+            <li>Urban, 15.</li>
+            <li>U.S.A., 220, 235.</li>
+        </ul>
+    </p>
+    <p xml:id="index-v">
+        <ul marker="">
+            <li>Valentinian, 203.</li>
+            <li><em>Vanessa</em>, 161.</li>
+            <li>Variability, 97, 98.</li>
+            <li>Variance, 4, 9, 10, 11, 18, 30, 97, 98.</li>
+            <li>Variance, genetic, 30.</li>
+            <li><pubtitle>Variation of Animals and Plants under Domestication</pubtitle>, 2, 3, 7.</li>
+            <li>Varieties, 127.</li>
+            <li>Vertebrae, 111, 112, 113, 114, 115.</li>
+        </ul>
+    </p>
+    <p xml:id="index-w">
+        <ul marker="">
+            <li>Wallace, vii, 44, 132, 133, 134, 141, 172, 178.</li>
+            <li>Weismann, 13, 16, 66.</li>
+            <li>Weiss, 55.</li>
+            <li>Westermarck, 192.</li>
+            <li>Wheeler, 156, 181.</li>
+            <li>Whetham, W. C. Dampier, 215.</li>
+            <li>Whitney and Huntington, 220, 235, 236.</li>
+            <li><pubtitle>Who's Who</pubtitle>, 215, 235, 236.</li>
+            <li>Wing-colour, 97.</li>
+            <li>Wright, S., 53, 87.</li>
+            <li>Wrinkled leaf, 59.</li>
+        </ul>
+    </p>
+    <p xml:id="index-y">
+        <ul marker="">
+            <li>Yale, 236.</li>
+        </ul>
+    </p>
+    <p xml:id="index-z">
+        <ul marker="">
+            <li><em>Zygaera bucephala</em>, 160.</li>
+        </ul>
+    </p>
+    <!-- The printer's imprint at the foot of p. 272, set in small capitals.  The pencilled -->
+    <!-- library marks below it ("O", "76", "527") are not the book's and are left out.    -->
+    <p xml:id="index-imprint">
+        PRINTED IN GREAT BRITAIN AT THE UNIVERSITY PRESS, OXFORD BY JOHN JOHNSON, PRINTER TO THE UNIVERSITY
     </p>
 </appendix>
