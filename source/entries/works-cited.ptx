@@ -1,7 +1,230 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="works-cited" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Works cited</title>
-    <p>
-        Not yet transcribed (printed pages 266-268).
-    </p>
+    <!-- page 266 (PDF 292) -->
+    <!-- The original prints the list under the heading WORKS CITED alone, with no second
+         heading, as hanging-indent paragraphs; authors' names are in small capitals.
+         Each entry is a paragraph with its own xml:id, word for word in the printed order
+         and punctuation. (A PreTeXt references division cannot open an appendix without
+         a block before it, and would add a second heading.) -->
+        <p xml:id="works-cited-bates-1862">
+            <!-- The page prints an opening quotation mark with no closing one. -->
+            H. W. Bates (1862). <lsq/>Contributions to the Insect Fauna of the Amazon Valley. <pubtitle>Trans. Linn. Soc. Lond.</pubtitle> xxiii, p. 495.
+        </p>
+        <p xml:id="works-cited-bateson-1894">
+            W. Bateson (1894). <pubtitle>Contributions to the Study of Variation</pubtitle>. London.
+        </p>
+        <p xml:id="works-cited-bateson-1909">
+            W. Bateson (1909). <sq>Heredity and Variation in Modern Lights</sq>. <pubtitle>Darwin and Modern Science</pubtitle>, pp. 85<ndash/>101. Cambridge: University Press.
+        </p>
+        <p xml:id="works-cited-blunt-1903">
+            W. S. Blunt (1903). <pubtitle>The Seven Golden Odes of Pagan Arabia</pubtitle>. Chiswick Press.
+        </p>
+        <p xml:id="works-cited-candolle-1873">
+            A. de Candolle (1873). <pubtitle>Histoire des Sciences et des savants depuis deux siècles</pubtitle>, pp. 157<ndash/>61. Geneva.
+        </p>
+        <p xml:id="works-cited-cameron-1882">
+            P. Cameron (1882). <pubtitle>Monograph on the British phytophagus hymenoptera</pubtitle>, vol. i. London: Ray Society.
+        </p>
+        <p xml:id="works-cited-castle-1914">
+            W. E. Castle (1914). <sq>Piebald Rats and Selection; an Experimental test of the Effectiveness of Selection and of the Theory of Gametic Purity in Mendelian Crosses.</sq> <pubtitle>Carnegie Inst. Publ.</pubtitle> No. 195, 56 pp.
+        </p>
+        <p xml:id="works-cited-cobb-1913">
+            J. A. Cobb (1913). <sq>Human Fertility.</sq> <pubtitle>Eugenics Review</pubtitle>, iv, pp. 379<ndash/>82.
+        </p>
+        <p xml:id="works-cited-cdarwin-1859">
+            C. Darwin (1859). <pubtitle>The Origin of Species</pubtitle>. London: John Murray.
+        </p>
+        <p xml:id="works-cited-cdarwin-1868">
+            C. Darwin (1868). <pubtitle>Variation of Animals and Plants under Domestication</pubtitle>. (Chapter xxii and p. 301.) London: John Murray.
+        </p>
+        <p xml:id="works-cited-cdarwin-1871">
+            C. Darwin (1871). <pubtitle>The Descent of Man, and Selection in Relation to Sex</pubtitle>, p. 399. London: John Murray.
+        </p>
+        <p xml:id="works-cited-fdarwin-1887">
+            F. Darwin (1887). <pubtitle>Life and Letters of Charles Darwin</pubtitle>. London: John Murray.
+        </p>
+        <p xml:id="works-cited-fdarwin-1903">
+            F. Darwin (1903). <pubtitle>More Letters of Charles Darwin</pubtitle>. London: John Murray.
+        </p>
+        <p xml:id="works-cited-fdarwin-1909">
+            F. Darwin (1909). <pubtitle>Foundations of the <sq>Origin of Species</sq></pubtitle>, pp. 2, 77<ndash/>8, 84<ndash/>6.
+        </p>
+        <p xml:id="works-cited-ldarwin-1926">
+            L. Darwin (1926). <pubtitle>The Need for Eugenic Reform</pubtitle>. London: John Murray. 529 pp.
+        </p>
+        <p xml:id="works-cited-dixey-1908">
+            F. A. Dixey (1908). <sq>On Müllerian Mimicry and Diaposematism.</sq> <pubtitle>Trans. Ent. Soc.</pubtitle>, 1908, pp. 559<ndash/>83.
+        </p>
+        <p xml:id="works-cited-dunlop-1914">
+            J. C. Dunlop (1914). <sq>Fertility of Marriage in Scotland.</sq> <pubtitle>Journ. Roy. Stat. Soc.</pubtitle> lxxvii. 259.
+        </p>
+        <p xml:id="works-cited-eddington-1927">
+            A. S. Eddington (1927). <pubtitle>The Nature of the Physical World</pubtitle>.
+        </p>
+        <p xml:id="works-cited-fisher-1922">
+            R. A. Fisher (1922). <sq>On the Dominance Ratio.</sq> <pubtitle>Proc. Roy. Soc. Edin.</pubtitle> xlii, pp. 321<ndash/>41.
+        </p>
+        <p xml:id="works-cited-fisher-ford-1928">
+            R. A. Fisher and E. B. Ford (1928). <sq>The Variability of Species in the Lepidoptera, with reference to Abundance and Sex.</sq> <pubtitle>Trans. Ent. Soc.</pubtitle>, 1928, pp. 367<ndash/>84.
+        </p>
+        <p xml:id="works-cited-ford-bull-1926">
+            E. Ford and H. O. Bull (1926). <sq>Abnormal Vertebrae in Herrings.</sq> <pubtitle>Jour. Marine Biol. Ass.</pubtitle> xiv, pp. 509<ndash/>17.
+        </p>
+        <p xml:id="works-cited-forel-1900">
+            <!-- The page prints no title: "Forel (1900)." stands alone on its line, and the
+                 journal follows on the next, indented as a continuation line. -->
+            Forel (1900). <pubtitle>Mittl. Schweiz. Ent. Gesell</pubtitle>, x, pp. 267<ndash/>87.
+        </p>
+        <p xml:id="works-cited-fraser-1909">
+            J. G. Fraser (1909). <pubtitle>Psyche's Task</pubtitle>. London: Macmillan &amp; Co.
+        </p>
+        <p xml:id="works-cited-fryer-1913">
+            J. C. F. Fryer (1913). <sq>An Investigation by Pedigree Breeding into the Polymorphism of <em>Papilio polytes</em>.</sq> <pubtitle>Phil Trans.</pubtitle> B, vol. cciv, pp. 227<ndash/>54.
+        </p>
+        <p xml:id="works-cited-galton-1869">
+            F. Galton (1869). <pubtitle>Hereditary Genius</pubtitle>, pp. 123<ndash/>33.
+        </p>
+        <p xml:id="works-cited-gerould-1923">
+            <!-- The page prints an opening quotation mark with no closing one. -->
+            J. H. Gerould (1923). <lsq/>Inheritance of White Wing Colour, a Sex-limited (Sex-controlled) Variation in Yellow Pierid Butterflies. <pubtitle>Genetics</pubtitle>, xiii, pp. 495<ndash/>51.
+        </p>
+        <p xml:id="works-cited-gibbon-1776">
+            E. Gibbon (1776). <pubtitle>The Decline and Fall of the Roman Empire</pubtitle>, chapter xiv.
+        </p>
+        <p xml:id="works-cited-gobineau-1854">
+            Le Comte de Gobineau (1854). <pubtitle>Essai sur l'inégalité des races humaines</pubtitle>. Paris: Firmin-Didot et Cie.
+        </p>
+        <p xml:id="works-cited-heron-1914">
+            D. Heron (1914). <sq>Note on Reproductive Selection.</sq> <pubtitle>Biometrika</pubtitle>, x, pp. 419<ndash/>20.
+        </p>
+        <p xml:id="works-cited-heron-1906">
+            D. Heron (1906). <pubtitle>On the Relation of Fertility in Man to Social Status</pubtitle>. London, Dulau &amp; Co.
+        </p>
+        <!-- page 267 (PDF 293) -->
+        <p xml:id="works-cited-hoffman-1912">
+            F. L. Hoffman (1912). <sq>Maternity Statistics of the State of Rhode Island, State Census of 1905.</sq> <pubtitle>Problems in Eugenics</pubtitle>. London: Chas. Knight.
+        </p>
+        <p xml:id="works-cited-howard-1920">
+            H. E. Howard (1920). <pubtitle>Territory in Bird Life</pubtitle>.
+        </p>
+        <p xml:id="works-cited-huntington-whitney-1928">
+            E. Huntington and L. F. Whitney (1928). <pubtitle>The Builders of America</pubtitle>. London: Chapman &amp; Hall.
+        </p>
+        <p xml:id="works-cited-huxley-1854">
+            T. H. Huxley (1854). <sq>On the Educational Value of the Natural History Sciences.</sq> <pubtitle>Collected Essays</pubtitle>, vol. iii, p. 46.
+        </p>
+        <p xml:id="works-cited-jones-1928">
+            D. F. Jones (1928). <pubtitle>Selective Fertilisation</pubtitle>. University of Chicago.
+        </p>
+        <p xml:id="works-cited-knibbs-1917">
+            G. H. Knibbs (1917). <pubtitle>Census (1911) of the Commonwealth of Australia</pubtitle>. Melbourne: McCarron, Bird &amp; Co. 466 pp.
+        </p>
+        <p xml:id="works-cited-lancefield-1918">
+            D. E. Lancefield (1918). <sq>An Autosomal Bristle Modifier Affecting a Sex-linked Character.</sq> <pubtitle>Amer. Nat.</pubtitle> lii, pp. 462<ndash/>4.
+        </p>
+        <p xml:id="works-cited-lankester-1925">
+            Ray Lankester (1925). <sq>The Blindness of Cave Animals.</sq> <pubtitle>Nature</pubtitle>, cxvi. 745.
+        </p>
+        <p xml:id="works-cited-march-1912">
+            L. March (1912). <sq>The Fertility of Marriages according to Profession and Social Class.</sq> <pubtitle>Problems in Eugenics</pubtitle>, p. 208. London: Chas. Knight.
+        </p>
+        <p xml:id="works-cited-marshall-1908">
+            G. A. K. Marshall (1908). <sq>On Diaposematism, with Reference to some Limitations of the Müllerian Hypothesis of Mimicry.</sq> <pubtitle>Trans. Ent. Soc.</pubtitle> (1908), pp. 93<ndash/>142.
+        </p>
+        <p xml:id="works-cited-mendel-1865">
+            G. J. Mendel (1865). <sq>Versuche über Pflanzen-Hybriden.</sq> <pubtitle>Verh. Naturf. Ver. in Brünn</pubtitle>, vol. x.
+        </p>
+        <p xml:id="works-cited-morgan-bridges-sturtevant-1925">
+            T. H. Morgan, C. B. Bridges, and A. H. Sturtevant (1925). <sq>The Genetics of <em>Drosophila</em>.</sq> <pubtitle>Bibliographica Genetica</pubtitle>, vol. ii, pp. 1<ndash/>262.
+        </p>
+        <p xml:id="works-cited-muller-1879">
+            F. Müller (1879). <sq>Ituna and Thuridia: a Remarkable Case of Mimicry in Butterflies.</sq> <pubtitle>Trans. Ent. Soc.</pubtitle>, 1879, p. xx.
+        </p>
+        <p xml:id="works-cited-pearson-1899">
+            K. Pearson (1899). <sq>Mathematical Studies in Evolution; VI Genetic (Reproductive) Selection.</sq> <pubtitle>Phil. Trans.</pubtitle> A, vol. cxcii. 257.
+        </p>
+        <p xml:id="works-cited-plato">
+            Plato. <pubtitle>The Republic</pubtitle>, Book V.
+        </p>
+        <p xml:id="works-cited-pliny">
+            Pliny. <pubtitle>Natural History</pubtitle>, Book 29, chapter iv.
+        </p>
+        <p xml:id="works-cited-polybius">
+            Polybius. <pubtitle>Histories</pubtitle>, Book XXXVII.
+        </p>
+        <p xml:id="works-cited-poulton-1908">
+            E. B. Poulton (1908). <pubtitle>Essays on Evolution</pubtitle>. Oxford: Clarendon Press.
+        </p>
+        <p xml:id="works-cited-poulton-1924">
+            <!-- "Enploeine" and "Hypolimnus" as printed. -->
+            E. B. Poulton (1924). <sq>Mimicry in the Butterflies of Fiji considered in Relation to the Enploeine and Danaine Invasions of Polynesia and to the Female Forms of <em>Hypolimnus bolina</em> L., in the Pacific.</sq> <pubtitle>Trans. Ent. Soc.</pubtitle> (1924), pp. 564<ndash/>691.
+        </p>
+        <p xml:id="works-cited-powys-1905">
+            A. O. Powys (1905). <sq>Data for the Problem of Evolution in Man. On Fertility, Duration of Life and Reproductive Selection.</sq> <pubtitle>Biometrika</pubtitle>, iv, p. 233.
+        </p>
+        <p xml:id="works-cited-punnett-1915">
+            R. C. Punnett (1915). <pubtitle>Mimicry in Butterflies</pubtitle>. Cambridge: University Press.
+        </p>
+        <p xml:id="works-cited-regan-1925">
+            C. Tate Regan (1925). <pubtitle>Organic Evolution</pubtitle>. Presidential Address to Section D of the British Association, 1925.
+        </p>
+        <p xml:id="works-cited-risley-1891">
+            <!-- The page shows a stray speck between the two initials ("H.·H."). -->
+            H. H. Risley (1891). <pubtitle>Tribes and Castes of Bengal</pubtitle>.
+        </p>
+        <p xml:id="works-cited-robson-1928">
+            G. C. Robson (1928). <pubtitle>The Species Problem</pubtitle>. Edinburgh: Oliver &amp; Boyd.
+        </p>
+        <p xml:id="works-cited-schmidt-1919">
+            J. Schmidt (1919). <sq>La valeur de l'individu à titre de générateur, appréciée suivant la méthode du croisement diallèle.</sq> <pubtitle>Comptes Rendus des travaux du laboratoire Carlsberg</pubtitle>, vol. xiv, No. 6, pp. 1<ndash/>33.
+        </p>
+        <p xml:id="works-cited-seneca">
+            Seneca. <pubtitle>Of Consolation to Helvia</pubtitle>, 16.
+        </p>
+        <p xml:id="works-cited-smith-1885">
+            W. Robertson Smith (1885). <pubtitle>Kinship and Marriage in Early Arabia</pubtitle>, p. 157.
+        </p>
+        <p xml:id="works-cited-stevenson-1920">
+            <!-- The page prints an opening quotation mark with no closing one. -->
+            T. H. C. Stevenson (1920). <lsq/>Fertility of various classes in England and Wales from the Middle of the 19th Century to 1911. <pubtitle>Jour. Roy. Stat. Soc.</pubtitle>, vol. lxxxiii, p. 401.
+        </p>
+        <p xml:id="works-cited-sutherland-thomson-1926">
+            H. E. G. Sutherland and G. H. Thomson (1926). <sq>The Correlation between Intelligence and Size of Family.</sq> <pubtitle>Brit. Jour. of Psychology</pubtitle>, xvii, pp. 81<ndash/>92.
+        </p>
+        <p xml:id="works-cited-swynnerton-1915">
+            C. F. M. Swynnerton (1915). <sq>A Brief Preliminary Statement of a few of the Results of Five Years' Special Testing of the Theories of Mimicry.</sq> <pubtitle>Proc. Ent. Soc.</pubtitle> (1915), pp. 21<ndash/>33.
+        </p>
+        <!-- page 268 (PDF 294) -->
+        <p xml:id="works-cited-tacitus">
+            Tacitus (A.D. 98). <sq>A Treatise on the Situation, Manners and Inhabitants of Germany.</sq> <pubtitle>Bohn's Classical Library</pubtitle>, vol. ii.
+        </p>
+        <p xml:id="works-cited-thomson-1919">
+            <!-- The page shows a comma-like speck after the second initial ("G. H,"). -->
+            G. H. Thomson (1919). <sq>The Criterion of Goodness of Fit of Psychophysical Curves.</sq> <pubtitle>Biometrika</pubtitle>, xii, p. 216.
+        </p>
+        <p xml:id="works-cited-turner-1924">
+            <!-- The page prints an opening quotation mark with no closing one, and a speck
+                 between "the" and "Numerical". -->
+            H. H. Turner (1924). <lsq/>On the Numerical Aspect of Reciprocal Mimicry (Diaposematic Resemblance). <pubtitle>Trans. Ent. Soc.</pubtitle> (1924), pp. 667<ndash/>75.
+        </p>
+        <p xml:id="works-cited-wallace-1889">
+            A. R. Wallace (1889). <pubtitle>Darwinism</pubtitle>. London: Macmillan.
+        </p>
+        <p xml:id="works-cited-westermarck-1906">
+            E. A. Westermarck (1906). <pubtitle>Origin and Development of Moral Ideas</pubtitle>. Chapter, XVII.
+        </p>
+        <p xml:id="works-cited-wheeler-1923">
+            W. M. Wheeler (1923). <pubtitle>Social Life among the Insects</pubtitle>, p. 225. London: Constable.
+        </p>
+        <p xml:id="works-cited-whetham-1909">
+            <!-- The page shows a stray speck between the first two initials ("W.·C."). -->
+            W. C. D. Whetham (1909). <pubtitle>The Family and the Nation</pubtitle>, p. 140.
+        </p>
+        <p xml:id="works-cited-winge-1923">
+            O. Winge (1923). <sq>Crossing-over between the X- and Y-chromosome in <em>Lebistes</em>.</sq> <pubtitle>Comptes Rendus des travaux du laboratoire de Carlsberg</pubtitle>, vol. xiv, No. 20.
+        </p>
+        <p xml:id="works-cited-wright-1925">
+            Sewall Wright (1925). <sq>The Factors of the Albino Series of Guinea Pigs and their Effects on Black and Yellow Pigmentation.</sq> <pubtitle>Genetics</pubtitle>, vol. x, pp. 223<ndash/>60.
+        </p>
 </appendix>
