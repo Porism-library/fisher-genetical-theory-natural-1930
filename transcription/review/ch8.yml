@@ -1,0 +1,10 @@
+entry: ch8
+decisions:
+  - pdf_page: 210
+    where: "\"favours a bad market\" (printed p. 184, line 7)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the zoomed page clearly prints 'bad market' (b, not h), and it makes sense in context; the transcription is right"
+summary: "The Claude reviewer found nothing; the only finding, the checks' suspicion that 'bad' was OCR damage for 'had', is rejected: the page clearly prints 'a bad market'. No changes to ch8.ptx."
