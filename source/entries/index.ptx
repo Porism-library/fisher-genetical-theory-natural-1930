@@ -75,7 +75,7 @@
             <li>Conscience, 173, 199.</li>
             <li>Constantine, 204.</li>
             <li>Contraception, 192.</li>
-            <li><pubtitle>Contributions to the study of Variation</pubtitle>, 124.</li>
+            <li><sq>Contributions to the study of Variation</sq>, 124.</li>
             <!-- The page shows a speck over the comma after 33, so that it looks like a semicolon; read as a comma. -->
             <li>Correlation, 4, 17, 33, 198.</li>
             <li>Correns, vi.</li>
@@ -95,11 +95,11 @@
             <li>Danaine butterflies, 161.</li>
             <li>Darwin, vii and ix, 1, 4, 5, 6, 10, 12, 20, 22, 44, 66, 67, 97, 98, 131, 138, 139, 141, 170, 178.</li>
             <li>Darwin, Major L., 185, 229.</li>
-            <li><pubtitle>Darwinism</pubtitle>, 134.</li>
+            <li><sq>Darwinism</sq>, 134.</li>
             <li>Deaf-mutism, 19.</li>
             <li>Death-rate, 23, 25.</li>
             <li>De Candolle, 7, 231, 233, 253.</li>
-            <li><pubtitle>Descent of Man</pubtitle>, 141.</li>
+            <li><sq>Descent of Man</sq>, 141.</li>
             <li>Destructive selection, 40, 251.</li>
             <li>De Vries, viii.</li>
             <li>Diffusion, 127, 211.</li>
@@ -151,7 +151,7 @@
             <li>Ford, E. B., 55, 97.</li>
             <li>Forel, 252, 253, 255.</li>
             <li>Forked, 65.</li>
-            <li><pubtitle>Foundations of the Origin of Species</pubtitle>, 3, 6.</li>
+            <li><sq>Foundations of the Origin of Species</sq>, 3, 6.</li>
             <li>France, 214, 259, 260, 261.</li>
             <li>Fryer, 166, 167.</li>
             <li>Fundamental Theorem of Natural Selection, Chap. II<!-- XREF: ch2 -->, 22, 35.</li>
@@ -191,7 +191,7 @@
             <li>Heiresses, 229.</li>
             <li><em>Heliconius erato erato</em>, Linn., Plate I<!-- XREF: ch7, Plate I -->.</li>
             <li>Helvia, 203.</li>
-            <li><pubtitle>Hereditary genius</pubtitle>, 229.</li>
+            <li><sq>Hereditary genius</sq>, 229.</li>
             <li>Heroism, 162, 245.</li>
             <li>Heron, D., 190, 213, 214, 219.</li>
             <li>Herring, 114.</li>
@@ -288,7 +288,7 @@
         <ul marker="">
             <li>Nasturtium, 55.</li>
             <li>Neck, 113, 115.</li>
-            <li><pubtitle>Need for Eugenic Reform</pubtitle>, 229.</li>
+            <li><sq>Need for Eugenic Reform</sq>, 229.</li>
             <li>Negroes, 17.</li>
             <li><em>Neptis imitans</em>, Oberth., Plate II<!-- XREF: ch7, Plate II -->.</li>
             <li>Nest, 133.</li>
@@ -301,7 +301,7 @@
         <ul marker="">
             <li><em>Oenothera</em>, 129.</li>
             <li><em>Onethocampa processionea</em>, 161.</li>
-            <li><pubtitle>Origin of species</pubtitle>, 2, 97.</li>
+            <li><sq>Origin of species</sq>, 2, 97.</li>
         </ul>
     </p>
     <p xml:id="index-p">
@@ -381,7 +381,7 @@
             <li>Selection value, 15.</li>
             <li>Selective advantage, 19.</li>
             <!-- page 272 (PDF 298) -->
-            <li><pubtitle>Selective Fertilization</pubtitle>, 129.</li>
+            <li><sq>Selective Fertilization</sq>, 129.</li>
             <li>Self-fertilization, 101, 102, 112, 118, 119.</li>
             <li>Semi-forked, 65.</li>
             <li>Seneca, 203.</li>
@@ -445,7 +445,7 @@
             <li>Variability, 97, 98.</li>
             <li>Variance, 4, 9, 10, 11, 18, 30, 97, 98.</li>
             <li>Variance, genetic, 30.</li>
-            <li><pubtitle>Variation of Animals and Plants under Domestication</pubtitle>, 2, 3, 7.</li>
+            <li><sq>Variation of Animals and Plants under Domestication</sq>, 2, 3, 7.</li>
             <li>Varieties, 127.</li>
             <li>Vertebrae, 111, 112, 113, 114, 115.</li>
         </ul>
@@ -459,7 +459,7 @@
             <li>Wheeler, 156, 181.</li>
             <li>Whetham, W. C. Dampier, 215.</li>
             <li>Whitney and Huntington, 220, 235, 236.</li>
-            <li><pubtitle>Who's Who</pubtitle>, 215, 235, 236.</li>
+            <li><sq>Who's Who</sq>, 215, 235, 236.</li>
             <li>Wing-colour, 97.</li>
             <li>Wright, S., 53, 87.</li>
             <li>Wrinkled leaf, 59.</li>
